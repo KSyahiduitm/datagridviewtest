@@ -1,12 +1,4 @@
 ﻿Public Class Form1
-    Private Sub DataGridView1_CellContentClick(sender As Object, e As DataGridViewCellEventArgs) Handles LedgerDataGridView.CellContentClick
-
-    End Sub
-
-    Private Sub txtParticulars_TextChanged(sender As Object, e As EventArgs) Handles txtParticulars.TextChanged
-
-    End Sub
-
     Private Sub btnEnterEntry_Click(sender As Object, e As EventArgs) Handles btnEnterEntry.Click
         Dim amount As Decimal = 0
 
@@ -20,10 +12,23 @@
             Return
         End If
 
+
         Dim folio As String = Date.Today().ToString("yyyyMMdd") & count.ToString()
 
-        ' insertion
-        LedgerDataGridView.Rows.Add(count.ToString(), Date.Today().ToString(), folio, txtParticulars.Text, amount.ToString())
+        Dim newEntry As New AccountingLineEntry With {
+            .decAmount = amount,
+            .strAmount = "RM " & txtAmount.Text,
+            .dtDate = Date.Today(),
+            .strDate = Date.Today().ToString("yyyyMMdd"),
+            .strFolio = folio,
+            .strParticulars = txtParticulars.Text
+            }
+
+        Dim newDrawable As DrawableALE = New DrawableALE(newEntry)
+        newEntry.drawable = newDrawable
+
+        ' insertion to internal state
+        DataManagerCore.newEntryAndVerify(newEntry)
 
         UpdateFolioLabel()
     End Sub
@@ -31,6 +36,10 @@
     Public count As Integer = 0 ' keep it zero because this will update by Loaded()
 
     Private Sub Loaded() Handles Me.Load
+        dgvLedger.AutoGenerateColumns = False
+        loadDataFromCSV()
+        dgvLedger.Columns("HeaderAmount").DataPropertyName = NameOf(DrawableALE.strAmount)
+        dgvLedger.DataSource = DataManagerCore.drawableEntry
         UpdateFolioLabel()
     End Sub
 
@@ -38,5 +47,21 @@
         count += 1
         Dim folio As String = Date.Today().ToString("yyyyMMdd") & count.ToString()
         lblFolioOutput.Text = folio
+    End Sub
+
+    Public Sub DrawDGVLedger(ByRef drawables As List(Of DrawableALE))
+
+    End Sub
+
+    Dim lastSearchTerm As String
+    Dim lastCategory As String
+    Private Sub btnSearch_Click(sender As Object, e As EventArgs) Handles btnSearch.Click
+        ' avoid unnecessary 
+        If txtSearch.Text <> lastSearchTerm Or lastCategory <> lstCategory.SelectedItem Then
+            lastSearchTerm = txtSearch.Text
+            lastCategory = lstCategory.SelectedItem
+            DataManagerCore.updateUserSearchCriteria(lastCategory, lastSearchTerm)
+            DataManagerCore.updateDrawableEntry()
+        End If
     End Sub
 End Class

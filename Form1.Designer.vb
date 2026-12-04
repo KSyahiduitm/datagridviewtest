@@ -23,27 +23,37 @@ Partial Class Form1
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Dim DataGridViewCellStyle1 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle2 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle3 As DataGridViewCellStyle = New DataGridViewCellStyle()
         FlowLayoutPanel1 = New FlowLayoutPanel()
-        LedgerDataGridView = New DataGridView()
+        Panel2 = New Panel()
+        TableLayoutPanel1 = New TableLayoutPanel()
+        txtSearch = New TextBox()
+        txtParticulars = New TextBox()
+        lblFolio = New Label()
+        lblAmount = New Label()
+        btnEnterEntry = New Button()
+        lblFolioOutput = New Label()
+        txtAmount = New TextBox()
+        lblSearch = New Label()
+        btnSearch = New Button()
+        lstCategory = New ComboBox()
+        lblParticulars = New Label()
+        TableLayoutPanel2 = New TableLayoutPanel()
+        dgvLedger = New DataGridView()
         HeaderNo = New DataGridViewTextBoxColumn()
         HeaderDate = New DataGridViewTextBoxColumn()
         HeaderFolio = New DataGridViewTextBoxColumn()
         HeaderParticular = New DataGridViewTextBoxColumn()
         HeaderAmount = New DataGridViewTextBoxColumn()
-        lblParticulars = New Label()
-        lblFolio = New Label()
-        lblFolioOutput = New Label()
-        btnEnterEntry = New Button()
-        lblAmount = New Label()
-        txtAmount = New TextBox()
-        txtParticulars = New TextBox()
-        TableLayoutPanel1 = New TableLayoutPanel()
-        Panel2 = New Panel()
-        TableLayoutPanel2 = New TableLayoutPanel()
-        CType(LedgerDataGridView, ComponentModel.ISupportInitialize).BeginInit()
-        TableLayoutPanel1.SuspendLayout()
+        Panel1 = New Panel()
+        Panel3 = New Panel()
+        Panel4 = New Panel()
+        Panel5 = New Panel()
         Panel2.SuspendLayout()
+        TableLayoutPanel1.SuspendLayout()
         TableLayoutPanel2.SuspendLayout()
+        CType(dgvLedger, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
         ' FlowLayoutPanel1
@@ -51,73 +61,145 @@ Partial Class Form1
         FlowLayoutPanel1.Dock = DockStyle.Fill
         FlowLayoutPanel1.Location = New Point(0, 0)
         FlowLayoutPanel1.Name = "FlowLayoutPanel1"
-        FlowLayoutPanel1.Size = New Size(1231, 644)
+        FlowLayoutPanel1.Size = New Size(1231, 761)
         FlowLayoutPanel1.TabIndex = 0
         ' 
-        ' LedgerDataGridView
+        ' Panel2
         ' 
-        LedgerDataGridView.AllowUserToAddRows = False
-        LedgerDataGridView.AllowUserToDeleteRows = False
-        LedgerDataGridView.AllowUserToResizeColumns = False
-        LedgerDataGridView.AllowUserToResizeRows = False
-        LedgerDataGridView.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
-        LedgerDataGridView.BackgroundColor = SystemColors.ButtonFace
-        LedgerDataGridView.CellBorderStyle = DataGridViewCellBorderStyle.SingleVertical
-        DataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle1.BackColor = SystemColors.Control
-        DataGridViewCellStyle1.Font = New Font("Segoe UI", 9F)
-        DataGridViewCellStyle1.ForeColor = SystemColors.WindowText
-        DataGridViewCellStyle1.NullValue = "NONE"
-        DataGridViewCellStyle1.SelectionBackColor = SystemColors.Highlight
-        DataGridViewCellStyle1.SelectionForeColor = SystemColors.HighlightText
-        DataGridViewCellStyle1.WrapMode = DataGridViewTriState.True
-        LedgerDataGridView.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle1
-        LedgerDataGridView.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing
-        LedgerDataGridView.Columns.AddRange(New DataGridViewColumn() {HeaderNo, HeaderDate, HeaderFolio, HeaderParticular, HeaderAmount})
-        LedgerDataGridView.Dock = DockStyle.Fill
-        LedgerDataGridView.Location = New Point(139, 3)
-        LedgerDataGridView.Name = "LedgerDataGridView"
-        LedgerDataGridView.ReadOnly = True
-        LedgerDataGridView.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing
-        LedgerDataGridView.Size = New Size(953, 494)
-        LedgerDataGridView.TabIndex = 2
+        Panel2.Controls.Add(TableLayoutPanel1)
+        Panel2.Location = New Point(116, 569)
+        Panel2.Name = "Panel2"
+        Panel2.Size = New Size(932, 158)
+        Panel2.TabIndex = 18
         ' 
-        ' HeaderNo
+        ' TableLayoutPanel1
         ' 
-        HeaderNo.FillWeight = 39.0643539F
-        HeaderNo.HeaderText = "No"
-        HeaderNo.Name = "HeaderNo"
-        HeaderNo.ReadOnly = True
-        HeaderNo.SortMode = DataGridViewColumnSortMode.Programmatic
+        TableLayoutPanel1.ColumnCount = 3
+        TableLayoutPanel1.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 12.1720877F))
+        TableLayoutPanel1.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 15.0052462F))
+        TableLayoutPanel1.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 72.82266F))
+        TableLayoutPanel1.Controls.Add(txtSearch, 2, 2)
+        TableLayoutPanel1.Controls.Add(txtParticulars, 1, 0)
+        TableLayoutPanel1.Controls.Add(lblFolio, 0, 2)
+        TableLayoutPanel1.Controls.Add(lblAmount, 0, 1)
+        TableLayoutPanel1.Controls.Add(btnEnterEntry, 0, 3)
+        TableLayoutPanel1.Controls.Add(lblFolioOutput, 1, 2)
+        TableLayoutPanel1.Controls.Add(txtAmount, 1, 1)
+        TableLayoutPanel1.Controls.Add(lblSearch, 2, 0)
+        TableLayoutPanel1.Controls.Add(btnSearch, 2, 3)
+        TableLayoutPanel1.Controls.Add(lstCategory, 2, 1)
+        TableLayoutPanel1.Controls.Add(lblParticulars, 0, 0)
+        TableLayoutPanel1.Dock = DockStyle.Fill
+        TableLayoutPanel1.Location = New Point(0, 0)
+        TableLayoutPanel1.Name = "TableLayoutPanel1"
+        TableLayoutPanel1.RowCount = 4
+        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Percent, 25.0000038F))
+        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Percent, 24.9999981F))
+        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Percent, 24.9999981F))
+        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Percent, 25.0000038F))
+        TableLayoutPanel1.Size = New Size(932, 158)
+        TableLayoutPanel1.TabIndex = 0
         ' 
-        ' HeaderDate
+        ' txtSearch
         ' 
-        HeaderDate.FillWeight = 96.19596F
-        HeaderDate.HeaderText = "Date"
-        HeaderDate.Name = "HeaderDate"
-        HeaderDate.ReadOnly = True
+        txtSearch.Font = New Font("Segoe UI", 14F)
+        txtSearch.Location = New Point(255, 80)
+        txtSearch.Margin = New Padding(3, 2, 3, 2)
+        txtSearch.Name = "txtSearch"
+        txtSearch.PlaceholderText = "Item"
+        txtSearch.Size = New Size(274, 32)
+        txtSearch.TabIndex = 22
         ' 
-        ' HeaderFolio
+        ' txtParticulars
         ' 
-        HeaderFolio.FillWeight = 69.1244354F
-        HeaderFolio.HeaderText = "Folio"
-        HeaderFolio.Name = "HeaderFolio"
-        HeaderFolio.ReadOnly = True
+        txtParticulars.Font = New Font("Segoe UI", 14F)
+        txtParticulars.Location = New Point(116, 2)
+        txtParticulars.Margin = New Padding(3, 2, 3, 2)
+        txtParticulars.Name = "txtParticulars"
+        txtParticulars.PlaceholderText = "Particulars"
+        txtParticulars.Size = New Size(119, 32)
+        txtParticulars.TabIndex = 17
         ' 
-        ' HeaderParticular
+        ' lblFolio
         ' 
-        HeaderParticular.FillWeight = 147.807678F
-        HeaderParticular.HeaderText = "Particular"
-        HeaderParticular.Name = "HeaderParticular"
-        HeaderParticular.ReadOnly = True
-        HeaderParticular.SortMode = DataGridViewColumnSortMode.NotSortable
+        lblFolio.Font = New Font("Segoe UI", 14F)
+        lblFolio.Location = New Point(3, 78)
+        lblFolio.Name = "lblFolio"
+        lblFolio.Size = New Size(60, 33)
+        lblFolio.TabIndex = 16
+        lblFolio.Text = "Folio"
         ' 
-        ' HeaderAmount
+        ' lblAmount
         ' 
-        HeaderAmount.FillWeight = 147.807678F
-        HeaderAmount.HeaderText = "Amount"
-        HeaderAmount.Name = "HeaderAmount"
-        HeaderAmount.ReadOnly = True
+        lblAmount.Font = New Font("Segoe UI", 14F)
+        lblAmount.Location = New Point(3, 39)
+        lblAmount.Name = "lblAmount"
+        lblAmount.Size = New Size(82, 29)
+        lblAmount.TabIndex = 13
+        lblAmount.Text = "Amount"
+        ' 
+        ' btnEnterEntry
+        ' 
+        btnEnterEntry.Font = New Font("Segoe UI", 14F)
+        btnEnterEntry.Location = New Point(3, 119)
+        btnEnterEntry.Margin = New Padding(3, 2, 3, 2)
+        btnEnterEntry.Name = "btnEnterEntry"
+        btnEnterEntry.Size = New Size(84, 31)
+        btnEnterEntry.TabIndex = 14
+        btnEnterEntry.Text = "Enter"
+        btnEnterEntry.UseVisualStyleBackColor = True
+        ' 
+        ' lblFolioOutput
+        ' 
+        lblFolioOutput.AutoSize = True
+        lblFolioOutput.BackColor = SystemColors.ControlDark
+        lblFolioOutput.BorderStyle = BorderStyle.Fixed3D
+        lblFolioOutput.Font = New Font("Segoe UI", 14F)
+        lblFolioOutput.Location = New Point(116, 78)
+        lblFolioOutput.Name = "lblFolioOutput"
+        lblFolioOutput.Size = New Size(100, 27)
+        lblFolioOutput.TabIndex = 19
+        lblFolioOutput.Text = "Automatic"
+        ' 
+        ' txtAmount
+        ' 
+        txtAmount.Font = New Font("Segoe UI", 14F)
+        txtAmount.Location = New Point(116, 41)
+        txtAmount.Margin = New Padding(3, 2, 3, 2)
+        txtAmount.Name = "txtAmount"
+        txtAmount.PlaceholderText = "RM"
+        txtAmount.Size = New Size(119, 32)
+        txtAmount.TabIndex = 18
+        ' 
+        ' lblSearch
+        ' 
+        lblSearch.Font = New Font("Segoe UI", 14F)
+        lblSearch.Location = New Point(255, 0)
+        lblSearch.Name = "lblSearch"
+        lblSearch.Size = New Size(98, 32)
+        lblSearch.TabIndex = 20
+        lblSearch.Text = "Search"
+        ' 
+        ' btnSearch
+        ' 
+        btnSearch.Font = New Font("Segoe UI", 14F)
+        btnSearch.Location = New Point(255, 119)
+        btnSearch.Margin = New Padding(3, 2, 3, 2)
+        btnSearch.Name = "btnSearch"
+        btnSearch.Size = New Size(84, 31)
+        btnSearch.TabIndex = 23
+        btnSearch.Text = "Search"
+        btnSearch.UseVisualStyleBackColor = True
+        ' 
+        ' lstCategory
+        ' 
+        lstCategory.DropDownStyle = ComboBoxStyle.DropDownList
+        lstCategory.FormattingEnabled = True
+        lstCategory.Items.AddRange(New Object() {"Date", "Folio", "Particulars"})
+        lstCategory.Location = New Point(255, 42)
+        lstCategory.Name = "lstCategory"
+        lstCategory.Size = New Size(121, 23)
+        lstCategory.TabIndex = 21
         ' 
         ' lblParticulars
         ' 
@@ -128,145 +210,179 @@ Partial Class Form1
         lblParticulars.TabIndex = 12
         lblParticulars.Text = "Particulars"
         ' 
-        ' lblFolio
-        ' 
-        lblFolio.Font = New Font("Segoe UI", 14F)
-        lblFolio.Location = New Point(3, 66)
-        lblFolio.Name = "lblFolio"
-        lblFolio.Size = New Size(60, 33)
-        lblFolio.TabIndex = 16
-        lblFolio.Text = "Folio"
-        ' 
-        ' lblFolioOutput
-        ' 
-        lblFolioOutput.AutoSize = True
-        lblFolioOutput.BackColor = SystemColors.ControlDark
-        lblFolioOutput.BorderStyle = BorderStyle.Fixed3D
-        lblFolioOutput.Font = New Font("Segoe UI", 14F)
-        lblFolioOutput.Location = New Point(213, 66)
-        lblFolioOutput.Name = "lblFolioOutput"
-        lblFolioOutput.Size = New Size(100, 27)
-        lblFolioOutput.TabIndex = 15
-        lblFolioOutput.Text = "Automatic"
-        ' 
-        ' btnEnterEntry
-        ' 
-        btnEnterEntry.Font = New Font("Segoe UI", 14F)
-        btnEnterEntry.Location = New Point(3, 101)
-        btnEnterEntry.Margin = New Padding(3, 2, 3, 2)
-        btnEnterEntry.Name = "btnEnterEntry"
-        btnEnterEntry.Size = New Size(84, 31)
-        btnEnterEntry.TabIndex = 14
-        btnEnterEntry.Text = "Enter"
-        btnEnterEntry.UseVisualStyleBackColor = True
-        ' 
-        ' lblAmount
-        ' 
-        lblAmount.Font = New Font("Segoe UI", 14F)
-        lblAmount.Location = New Point(3, 33)
-        lblAmount.Name = "lblAmount"
-        lblAmount.Size = New Size(82, 29)
-        lblAmount.TabIndex = 13
-        lblAmount.Text = "Amount"
-        ' 
-        ' txtAmount
-        ' 
-        txtAmount.Font = New Font("Segoe UI", 14F)
-        txtAmount.Location = New Point(213, 35)
-        txtAmount.Margin = New Padding(3, 2, 3, 2)
-        txtAmount.Name = "txtAmount"
-        txtAmount.PlaceholderText = "RM"
-        txtAmount.Size = New Size(119, 32)
-        txtAmount.TabIndex = 11
-        ' 
-        ' txtParticulars
-        ' 
-        txtParticulars.Font = New Font("Segoe UI", 14F)
-        txtParticulars.Location = New Point(213, 2)
-        txtParticulars.Margin = New Padding(3, 2, 3, 2)
-        txtParticulars.Name = "txtParticulars"
-        txtParticulars.PlaceholderText = "Particulars"
-        txtParticulars.Size = New Size(119, 32)
-        txtParticulars.TabIndex = 10
-        ' 
-        ' TableLayoutPanel1
-        ' 
-        TableLayoutPanel1.ColumnCount = 2
-        TableLayoutPanel1.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 50F))
-        TableLayoutPanel1.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 50F))
-        TableLayoutPanel1.Controls.Add(txtParticulars, 1, 0)
-        TableLayoutPanel1.Controls.Add(lblFolioOutput, 1, 2)
-        TableLayoutPanel1.Controls.Add(lblFolio, 0, 2)
-        TableLayoutPanel1.Controls.Add(lblAmount, 0, 1)
-        TableLayoutPanel1.Controls.Add(txtAmount, 1, 1)
-        TableLayoutPanel1.Controls.Add(btnEnterEntry, 0, 3)
-        TableLayoutPanel1.Controls.Add(lblParticulars, 0, 0)
-        TableLayoutPanel1.Dock = DockStyle.Fill
-        TableLayoutPanel1.Location = New Point(0, 0)
-        TableLayoutPanel1.Name = "TableLayoutPanel1"
-        TableLayoutPanel1.RowCount = 4
-        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Percent, 25.0000038F))
-        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Percent, 24.9999981F))
-        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Percent, 24.9999981F))
-        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Percent, 25.0000038F))
-        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Absolute, 20F))
-        TableLayoutPanel1.Size = New Size(421, 134)
-        TableLayoutPanel1.TabIndex = 0
-        ' 
-        ' Panel2
-        ' 
-        Panel2.Controls.Add(TableLayoutPanel1)
-        Panel2.Location = New Point(139, 503)
-        Panel2.Name = "Panel2"
-        Panel2.Size = New Size(421, 134)
-        Panel2.TabIndex = 18
-        ' 
         ' TableLayoutPanel2
         ' 
         TableLayoutPanel2.ColumnCount = 3
-        TableLayoutPanel2.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 11.0479288F))
-        TableLayoutPanel2.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 77.9853745F))
-        TableLayoutPanel2.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 10.9666939F))
-        TableLayoutPanel2.Controls.Add(LedgerDataGridView, 1, 0)
-        TableLayoutPanel2.Controls.Add(Panel2, 1, 1)
+        TableLayoutPanel2.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 9.260763F))
+        TableLayoutPanel2.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 84.15922F))
+        TableLayoutPanel2.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 6.661251F))
+        TableLayoutPanel2.Controls.Add(dgvLedger, 1, 1)
+        TableLayoutPanel2.Controls.Add(Panel2, 1, 2)
+        TableLayoutPanel2.Controls.Add(Panel1, 0, 0)
+        TableLayoutPanel2.Controls.Add(Panel3, 1, 0)
+        TableLayoutPanel2.Controls.Add(Panel4, 2, 0)
+        TableLayoutPanel2.Controls.Add(Panel5, 0, 1)
         TableLayoutPanel2.Dock = DockStyle.Fill
         TableLayoutPanel2.Location = New Point(0, 0)
         TableLayoutPanel2.Name = "TableLayoutPanel2"
-        TableLayoutPanel2.RowCount = 2
-        TableLayoutPanel2.RowStyles.Add(New RowStyle(SizeType.Percent, 77.6397552F))
-        TableLayoutPanel2.RowStyles.Add(New RowStyle(SizeType.Percent, 22.3602486F))
-        TableLayoutPanel2.Size = New Size(1231, 644)
+        TableLayoutPanel2.RowCount = 3
+        TableLayoutPanel2.RowStyles.Add(New RowStyle(SizeType.Percent, 6.70170832F))
+        TableLayoutPanel2.RowStyles.Add(New RowStyle(SizeType.Percent, 67.67411F))
+        TableLayoutPanel2.RowStyles.Add(New RowStyle(SizeType.Percent, 25.4927731F))
+        TableLayoutPanel2.Size = New Size(1231, 761)
         TableLayoutPanel2.TabIndex = 19
+        ' 
+        ' dgvLedger
+        ' 
+        dgvLedger.AllowUserToAddRows = False
+        dgvLedger.AllowUserToDeleteRows = False
+        dgvLedger.AllowUserToResizeColumns = False
+        dgvLedger.AllowUserToResizeRows = False
+        DataGridViewCellStyle1.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
+        DataGridViewCellStyle1.Font = New Font("Microsoft Sans Serif", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        DataGridViewCellStyle1.ForeColor = Color.Black
+        dgvLedger.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle1
+        dgvLedger.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
+        dgvLedger.BackgroundColor = SystemColors.ButtonFace
+        dgvLedger.CellBorderStyle = DataGridViewCellBorderStyle.RaisedVertical
+        dgvLedger.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.Sunken
+        DataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle2.BackColor = SystemColors.Control
+        DataGridViewCellStyle2.Font = New Font("Segoe UI", 9F)
+        DataGridViewCellStyle2.ForeColor = SystemColors.WindowText
+        DataGridViewCellStyle2.NullValue = "NONE"
+        DataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight
+        DataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText
+        DataGridViewCellStyle2.WrapMode = DataGridViewTriState.True
+        dgvLedger.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle2
+        dgvLedger.ColumnHeadersHeight = 35
+        dgvLedger.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing
+        dgvLedger.Columns.AddRange(New DataGridViewColumn() {HeaderNo, HeaderDate, HeaderFolio, HeaderParticular, HeaderAmount})
+        dgvLedger.Dock = DockStyle.Fill
+        dgvLedger.Location = New Point(116, 54)
+        dgvLedger.Name = "dgvLedger"
+        dgvLedger.ReadOnly = True
+        DataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle3.BackColor = SystemColors.Control
+        DataGridViewCellStyle3.Font = New Font("Microsoft Sans Serif", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        DataGridViewCellStyle3.ForeColor = SystemColors.WindowText
+        DataGridViewCellStyle3.SelectionBackColor = SystemColors.Highlight
+        DataGridViewCellStyle3.SelectionForeColor = SystemColors.HighlightText
+        DataGridViewCellStyle3.WrapMode = DataGridViewTriState.True
+        dgvLedger.RowHeadersDefaultCellStyle = DataGridViewCellStyle3
+        dgvLedger.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing
+        dgvLedger.RowTemplate.DefaultCellStyle.Font = New Font("Microsoft Sans Serif", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        dgvLedger.RowTemplate.Resizable = DataGridViewTriState.False
+        dgvLedger.Size = New Size(1029, 509)
+        dgvLedger.TabIndex = 23
+        ' 
+        ' HeaderNo
+        ' 
+        HeaderNo.DataPropertyName = "strNo"
+        HeaderNo.FillWeight = 27.3071537F
+        HeaderNo.HeaderText = "No"
+        HeaderNo.Name = "HeaderNo"
+        HeaderNo.ReadOnly = True
+        HeaderNo.SortMode = DataGridViewColumnSortMode.Programmatic
+        ' 
+        ' HeaderDate
+        ' 
+        HeaderDate.DataPropertyName = "strDate"
+        HeaderDate.FillWeight = 67.24386F
+        HeaderDate.HeaderText = "Date"
+        HeaderDate.Name = "HeaderDate"
+        HeaderDate.ReadOnly = True
+        ' 
+        ' HeaderFolio
+        ' 
+        HeaderFolio.DataPropertyName = "strFolio"
+        HeaderFolio.FillWeight = 48.3200531F
+        HeaderFolio.HeaderText = "Folio"
+        HeaderFolio.Name = "HeaderFolio"
+        HeaderFolio.ReadOnly = True
+        ' 
+        ' HeaderParticular
+        ' 
+        HeaderParticular.DataPropertyName = "strParticulars"
+        HeaderParticular.FillWeight = 253.807144F
+        HeaderParticular.HeaderText = "Particular"
+        HeaderParticular.Name = "HeaderParticular"
+        HeaderParticular.ReadOnly = True
+        HeaderParticular.SortMode = DataGridViewColumnSortMode.NotSortable
+        ' 
+        ' HeaderAmount
+        ' 
+        HeaderAmount.DataPropertyName = "strAmount "
+        HeaderAmount.FillWeight = 103.322F
+        HeaderAmount.HeaderText = "Amount"
+        HeaderAmount.Name = "HeaderAmount"
+        HeaderAmount.ReadOnly = True
+        ' 
+        ' Panel1
+        ' 
+        Panel1.Location = New Point(3, 3)
+        Panel1.Name = "Panel1"
+        Panel1.Size = New Size(107, 45)
+        Panel1.TabIndex = 19
+        ' 
+        ' Panel3
+        ' 
+        Panel3.Location = New Point(116, 3)
+        Panel3.Name = "Panel3"
+        Panel3.Size = New Size(200, 45)
+        Panel3.TabIndex = 20
+        ' 
+        ' Panel4
+        ' 
+        Panel4.Location = New Point(1151, 3)
+        Panel4.Name = "Panel4"
+        Panel4.Size = New Size(77, 45)
+        Panel4.TabIndex = 21
+        ' 
+        ' Panel5
+        ' 
+        Panel5.Location = New Point(3, 54)
+        Panel5.Name = "Panel5"
+        Panel5.Size = New Size(8, 8)
+        Panel5.TabIndex = 22
         ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(1231, 644)
+        ClientSize = New Size(1231, 761)
         Controls.Add(TableLayoutPanel2)
         Controls.Add(FlowLayoutPanel1)
         Name = "Form1"
         Text = "Form1"
-        CType(LedgerDataGridView, ComponentModel.ISupportInitialize).EndInit()
+        Panel2.ResumeLayout(False)
         TableLayoutPanel1.ResumeLayout(False)
         TableLayoutPanel1.PerformLayout()
-        Panel2.ResumeLayout(False)
         TableLayoutPanel2.ResumeLayout(False)
+        CType(dgvLedger, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
     End Sub
 
     Friend WithEvents FlowLayoutPanel1 As FlowLayoutPanel
-    Friend WithEvents LedgerDataGridView As DataGridView
-    Friend WithEvents lblParticulars As Label
-    Friend WithEvents lblFolio As Label
-    Friend WithEvents lblFolioOutput As Label
-    Friend WithEvents btnEnterEntry As Button
-    Friend WithEvents lblAmount As Label
-    Friend WithEvents txtAmount As TextBox
-    Friend WithEvents txtParticulars As TextBox
-    Friend WithEvents TableLayoutPanel1 As TableLayoutPanel
     Friend WithEvents Panel2 As Panel
+    Friend WithEvents TableLayoutPanel1 As TableLayoutPanel
+    Friend WithEvents lblFolio As Label
+    Friend WithEvents lblAmount As Label
+    Friend WithEvents btnEnterEntry As Button
+    Friend WithEvents lblParticulars As Label
     Friend WithEvents TableLayoutPanel2 As TableLayoutPanel
+    Friend WithEvents lblSearch As Label
+    Friend WithEvents txtParticulars As TextBox
+    Friend WithEvents lblFolioOutput As Label
+    Friend WithEvents txtAmount As TextBox
+    Friend WithEvents lstCategory As ComboBox
+    Friend WithEvents txtSearch As TextBox
+    Friend WithEvents btnSearch As Button
+    Friend WithEvents dgvLedger As DataGridView
+    Friend WithEvents Panel1 As Panel
+    Friend WithEvents Panel3 As Panel
+    Friend WithEvents Panel4 As Panel
+    Friend WithEvents Panel5 As Panel
     Friend WithEvents HeaderNo As DataGridViewTextBoxColumn
     Friend WithEvents HeaderDate As DataGridViewTextBoxColumn
     Friend WithEvents HeaderFolio As DataGridViewTextBoxColumn

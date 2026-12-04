@@ -1,0 +1,201 @@
+strFolio,strDate,strAmount,strParticular
+20260101001,2026-01-01,5242.02,Quality control testing materials - Lab Batch #4510
+20260101002,2026-01-01,10033.42,Contract manufacturing fee - Order #8744
+20260101003,2026-01-01,4590.07,Quality control testing materials - Lab Batch #7669
+20260101004,2026-01-01,3623.78,Packaging materials - Corrugated Boxes (Lot #8062)
+20260102001,2026-01-02,6635.22,Freight-in courier charges - Express Parts
+20260103001,2026-01-03,8706.58,Direct labor wages - Assembly Line Shift 2612
+20260103002,2026-01-03,1238.76,Warehouse receiving and handling fees - Ref #2790
+20260104001,2026-01-04,4694.06,Raw material procurement - Aluminum Sheets
+20260104002,2026-01-04,9979.25,Manufacturing supplies - Industrial Lubricants
+20260104003,2026-01-04,7877.08,Direct production overhead - Machine Power Allocation
+20260105001,2026-01-05,8625.79,Freight-in shipping charges - Inv #8260
+20260105002,2026-01-05,14972.41,Packaging supplies - Shrink Wrap and Pallets
+20260105003,2026-01-05,1924.07,Packaging supplies - Shrink Wrap and Pallets
+20260106001,2026-01-06,15487.01,Freight-in shipping charges - Inv #4872
+20260106002,2026-01-06,3180.97,Quality control testing materials - Lab Batch #8886
+20260107001,2026-01-07,4052.61,Direct labor overtime - Packaging Department
+20260108001,2026-01-08,16707.39,Subcontractor fabrication services - PO #7209
+20260108002,2026-01-08,164.61,Direct labor overtime - Packaging Department
+20260108003,2026-01-08,4998.11,Purchase of fasteners and hardware - Inv #5673
+20260109001,2026-01-09,7897.76,Packaging supplies - Shrink Wrap and Pallets
+20260109002,2026-01-09,12286.89,Quality control testing materials - Lab Batch #3536
+20260109003,2026-01-09,3614.37,Raw material procurement - Aluminum Sheets
+20260109004,2026-01-09,17925.03,Contract manufacturing fee - Order #9883
+20260109005,2026-01-09,1245.10,Warehouse receiving and handling fees - Ref #1936
+20260109006,2026-01-09,1046.37,Quality control testing materials - Lab Batch #9238
+20260110001,2026-01-10,17018.74,Raw material procurement - Copper Wiring
+20260110002,2026-01-10,3017.83,Raw material procurement - Copper Wiring
+20260110003,2026-01-10,1597.05,Subcontractor fabrication services - PO #2122
+20260111001,2026-01-11,11058.77,Customs duty and import tariffs - Shipment #7615
+20260111002,2026-01-11,2327.92,Contract manufacturing fee - Order #5033
+20260111003,2026-01-11,10762.64,Direct labor wages - Assembly Line Shift 2343
+20260111004,2026-01-11,7828.26,Contract manufacturing fee - Order #9565
+20260112001,2026-01-12,5938.30,Direct production overhead - Machine Power Allocation
+20260112002,2026-01-12,3878.26,Warehouse receiving and handling fees - Ref #4910
+20260112003,2026-01-12,5005.67,Manufacturing supplies - Industrial Lubricants
+20260112004,2026-01-12,12467.31,Purchase of electronic components - PCB Boards
+20260113001,2026-01-13,8526.50,Freight-in shipping charges - Inv #1152
+20260113002,2026-01-13,8546.00,Contract manufacturing fee - Order #2638
+20260114001,2026-01-14,1471.17,Raw material procurement - Aluminum Sheets
+20260114002,2026-01-14,9420.63,Manufacturing supplies - Industrial Lubricants
+20260114003,2026-01-14,17273.64,Freight-in shipping charges - Inv #5002
+20260115001,2026-01-15,6915.06,Subcontractor fabrication services - PO #8179
+20260115002,2026-01-15,15445.06,Purchase of electronic components - PCB Boards
+20260115003,2026-01-15,11364.58,Raw material procurement - Copper Wiring
+20260115004,2026-01-15,268.75,Packaging supplies - Shrink Wrap and Pallets
+20260115005,2026-01-15,5626.08,Packaging materials - Corrugated Boxes (Lot #3200)
+20260116001,2026-01-16,4984.56,Packaging materials - Corrugated Boxes (Lot #3546)
+20260116002,2026-01-16,5129.40,Inventory purchase - Finished Goods for Resale
+20260117001,2026-01-17,3995.32,Warehouse receiving and handling fees - Ref #4335
+20260117002,2026-01-17,12757.76,Direct production overhead - Machine Power Allocation
+20260118001,2026-01-18,9411.89,Direct production overhead - Machine Power Allocation
+20260118002,2026-01-18,16760.56,Direct labor wages - Assembly Line Shift 2512
+20260118003,2026-01-18,11779.98,Direct production overhead - Machine Power Allocation
+20260119001,2026-01-19,935.09,Warehouse receiving and handling fees - Ref #3143
+20260120001,2026-01-20,11831.96,Direct production overhead - Machine Power Allocation
+20260120002,2026-01-20,3094.07,Purchase of fasteners and hardware - Inv #8007
+20260120003,2026-01-20,10431.66,Packaging materials - Corrugated Boxes (Lot #2232)
+20260121001,2026-01-21,17490.31,Manufacturing supplies - Industrial Lubricants
+20260121002,2026-01-21,10150.22,Raw material purchase - Polymer Resins
+20260121003,2026-01-21,10828.61,Manufacturing supplies - Industrial Lubricants
+20260121004,2026-01-21,8022.33,Direct labor wages - Assembly Line Shift 6050
+20260121005,2026-01-21,6825.47,Direct labor wages - Assembly Line Shift 6862
+20260121006,2026-01-21,3985.16,Customs duty and import tariffs - Shipment #2684
+20260122001,2026-01-22,6623.84,Packaging supplies - Shrink Wrap and Pallets
+20260122002,2026-01-22,16370.98,Freight-in courier charges - Express Parts
+20260123001,2026-01-23,18019.26,Manufacturing supplies - Industrial Lubricants
+20260125001,2026-01-25,17135.91,Customs duty and import tariffs - Shipment #3662
+20260126001,2026-01-26,18062.79,Subcontractor fabrication services - PO #7755
+20260126002,2026-01-26,580.45,Warehouse receiving and handling fees - Ref #7745
+20260126003,2026-01-26,14866.07,Customs duty and import tariffs - Shipment #5371
+20260127001,2026-01-27,3050.26,Packaging materials - Corrugated Boxes (Lot #7267)
+20260128001,2026-01-28,16151.06,Quality control testing materials - Lab Batch #4644
+20260128002,2026-01-28,3792.15,Purchase of fasteners and hardware - Inv #6728
+20260128003,2026-01-28,5732.88,Customs duty and import tariffs - Shipment #4652
+20260128004,2026-01-28,559.83,Raw material procurement - Aluminum Sheets
+20260128005,2026-01-28,7446.81,Direct production overhead - Machine Power Allocation
+20260129001,2026-01-29,16007.49,Direct production overhead - Machine Power Allocation
+20260129002,2026-01-29,6577.31,Raw material procurement - Copper Wiring
+20260129003,2026-01-29,7469.09,Packaging supplies - Shrink Wrap and Pallets
+20260129004,2026-01-29,6209.88,Purchase of raw materials - Steel Rods (Batch #2889)
+20260129005,2026-01-29,16240.58,Direct production overhead - Machine Power Allocation
+20260129006,2026-01-29,3406.18,Direct production overhead - Machine Power Allocation
+20260130001,2026-01-30,827.98,Inventory purchase - Finished Goods for Resale
+20260130002,2026-01-30,8110.11,Warehouse receiving and handling fees - Ref #8149
+20260130003,2026-01-30,11264.09,Raw material procurement - Copper Wiring
+20260130004,2026-01-30,2249.99,Contract manufacturing fee - Order #4114
+20260130005,2026-01-30,4805.53,Freight-in courier charges - Express Parts
+20260130006,2026-01-30,156.08,Packaging supplies - Shrink Wrap and Pallets
+20260131001,2026-01-31,12746.00,Raw material procurement - Aluminum Sheets
+20260131002,2026-01-31,6817.57,Freight-in shipping charges - Inv #6409
+20260131003,2026-01-31,11575.48,Packaging materials - Corrugated Boxes (Lot #5920)
+20260201001,2026-02-01,9443.38,Freight-in courier charges - Express Parts
+20260201002,2026-02-01,6118.61,Purchase of electronic components - PCB Boards
+20260201003,2026-02-01,10312.33,Raw material procurement - Aluminum Sheets
+20260201004,2026-02-01,7850.70,Direct labor overtime - Packaging Department
+20260202001,2026-02-02,12570.72,Subcontractor fabrication services - PO #5930
+20260203001,2026-02-03,7586.63,Purchase of raw materials - Steel Rods (Batch #5978)
+20260203002,2026-02-03,5397.04,Freight-in courier charges - Express Parts
+20260203003,2026-02-03,14563.32,Inventory purchase - Finished Goods for Resale
+20260203004,2026-02-03,12155.22,Purchase of fasteners and hardware - Inv #8238
+20260203005,2026-02-03,8249.69,Raw material procurement - Aluminum Sheets
+20260204001,2026-02-04,9517.82,Subcontractor fabrication services - PO #2389
+20260204002,2026-02-04,5339.58,Inventory purchase - Finished Goods for Resale
+20260204003,2026-02-04,6284.08,Customs duty and import tariffs - Shipment #6085
+20260204004,2026-02-04,4252.77,Raw material procurement - Aluminum Sheets
+20260205001,2026-02-05,2832.63,Direct labor wages - Assembly Line Shift 5011
+20260205002,2026-02-05,18204.82,Inventory purchase - Finished Goods for Resale
+20260205003,2026-02-05,15738.93,Freight-in shipping charges - Inv #8461
+20260205004,2026-02-05,7740.35,Contract manufacturing fee - Order #4185
+20260207001,2026-02-07,13324.61,Direct labor overtime - Packaging Department
+20260207002,2026-02-07,9209.18,Customs duty and import tariffs - Shipment #3417
+20260207003,2026-02-07,12180.07,Purchase of raw materials - Steel Rods (Batch #2746)
+20260208001,2026-02-08,14428.47,Customs duty and import tariffs - Shipment #3881
+20260209001,2026-02-09,14900.52,Raw material procurement - Copper Wiring
+20260209002,2026-02-09,8661.10,Packaging supplies - Shrink Wrap and Pallets
+20260210001,2026-02-10,4704.02,Packaging materials - Corrugated Boxes (Lot #8478)
+20260210002,2026-02-10,2575.11,Purchase of fasteners and hardware - Inv #9702
+20260211001,2026-02-11,18277.52,Inventory purchase - Finished Goods for Resale
+20260211002,2026-02-11,5955.35,Purchase of fasteners and hardware - Inv #9270
+20260212001,2026-02-12,7966.36,Packaging supplies - Shrink Wrap and Pallets
+20260213001,2026-02-13,8318.66,Subcontractor fabrication services - PO #8777
+20260213002,2026-02-13,8395.03,Customs duty and import tariffs - Shipment #5543
+20260213003,2026-02-13,14196.83,Raw material procurement - Copper Wiring
+20260213004,2026-02-13,9029.47,Customs duty and import tariffs - Shipment #5499
+20260214001,2026-02-14,8207.66,Purchase of electronic components - PCB Boards
+20260215001,2026-02-15,4433.82,Warehouse receiving and handling fees - Ref #6238
+20260215002,2026-02-15,16534.37,Freight-in shipping charges - Inv #3267
+20260216001,2026-02-16,2896.51,Direct labor overtime - Packaging Department
+20260216002,2026-02-16,12876.33,Raw material procurement - Aluminum Sheets
+20260216003,2026-02-16,1305.21,Freight-in courier charges - Express Parts
+20260216004,2026-02-16,6204.95,Purchase of fasteners and hardware - Inv #7812
+20260217001,2026-02-17,1269.13,Freight-in courier charges - Express Parts
+20260217002,2026-02-17,7281.64,Contract manufacturing fee - Order #1320
+20260217003,2026-02-17,15867.45,Contract manufacturing fee - Order #7232
+20260218001,2026-02-18,8889.50,Raw material purchase - Polymer Resins
+20260218002,2026-02-18,5612.01,Direct labor overtime - Packaging Department
+20260218003,2026-02-18,15807.11,Freight-in courier charges - Express Parts
+20260218004,2026-02-18,10014.80,Packaging supplies - Shrink Wrap and Pallets
+20260218005,2026-02-18,14822.58,Customs duty and import tariffs - Shipment #8999
+20260219001,2026-02-19,4156.87,Freight-in courier charges - Express Parts
+20260220001,2026-02-20,9048.67,Direct labor overtime - Packaging Department
+20260221001,2026-02-21,6301.38,Direct labor overtime - Packaging Department
+20260221002,2026-02-21,13431.83,Purchase of fasteners and hardware - Inv #3091
+20260221003,2026-02-21,18145.77,Packaging supplies - Shrink Wrap and Pallets
+20260223001,2026-02-23,620.51,Direct labor overtime - Packaging Department
+20260224001,2026-02-24,11001.03,Purchase of raw materials - Steel Rods (Batch #2375)
+20260224002,2026-02-24,11935.52,Manufacturing supplies - Industrial Lubricants
+20260224003,2026-02-24,16053.39,Subcontractor fabrication services - PO #1823
+20260224004,2026-02-24,4905.37,Warehouse receiving and handling fees - Ref #4467
+20260224005,2026-02-24,8480.10,Warehouse receiving and handling fees - Ref #7211
+20260225001,2026-02-25,5237.97,Freight-in courier charges - Express Parts
+20260226001,2026-02-26,4760.49,Freight-in shipping charges - Inv #8705
+20260227001,2026-02-27,481.17,Packaging supplies - Shrink Wrap and Pallets
+20260227002,2026-02-27,1082.07,Raw material purchase - Polymer Resins
+20260228001,2026-02-28,4245.08,Freight-in shipping charges - Inv #1659
+20260228002,2026-02-28,13984.04,Customs duty and import tariffs - Shipment #4266
+20260228003,2026-02-28,15545.83,Inventory purchase - Finished Goods for Resale
+20260228004,2026-02-28,2925.03,Manufacturing supplies - Industrial Lubricants
+20260301001,2026-03-01,8826.68,Packaging materials - Corrugated Boxes (Lot #4571)
+20260301002,2026-03-01,8670.00,Direct production overhead - Machine Power Allocation
+20260302001,2026-03-02,14216.75,Subcontractor fabrication services - PO #2876
+20260304001,2026-03-04,14416.93,Subcontractor fabrication services - PO #6096
+20260304002,2026-03-04,2111.31,Purchase of raw materials - Steel Rods (Batch #6111)
+20260305001,2026-03-05,10705.26,Direct labor overtime - Packaging Department
+20260305002,2026-03-05,7413.53,Raw material procurement - Aluminum Sheets
+20260306001,2026-03-06,1521.44,Customs duty and import tariffs - Shipment #2669
+20260306002,2026-03-06,12935.92,Purchase of electronic components - PCB Boards
+20260306003,2026-03-06,15749.14,Inventory purchase - Finished Goods for Resale
+20260306004,2026-03-06,14926.58,Contract manufacturing fee - Order #1672
+20260307001,2026-03-07,6504.87,Freight-in courier charges - Express Parts
+20260307002,2026-03-07,12280.45,Freight-in shipping charges - Inv #9289
+20260308001,2026-03-08,12023.61,Purchase of raw materials - Steel Rods (Batch #7882)
+20260309001,2026-03-09,15235.33,Packaging materials - Corrugated Boxes (Lot #8102)
+20260309002,2026-03-09,17779.47,Purchase of fasteners and hardware - Inv #3506
+20260309003,2026-03-09,8127.08,Raw material procurement - Copper Wiring
+20260310001,2026-03-10,17865.58,Direct production overhead - Machine Power Allocation
+20260310002,2026-03-10,11442.39,Packaging supplies - Shrink Wrap and Pallets
+20260310003,2026-03-10,14359.04,Purchase of fasteners and hardware - Inv #8136
+20260310004,2026-03-10,15297.87,Contract manufacturing fee - Order #5397
+20260310005,2026-03-10,6047.35,Customs duty and import tariffs - Shipment #2419
+20260311001,2026-03-11,5250.31,Purchase of fasteners and hardware - Inv #4995
+20260311002,2026-03-11,13915.00,Contract manufacturing fee - Order #7209
+20260311003,2026-03-11,6306.29,Quality control testing materials - Lab Batch #6325
+20260311004,2026-03-11,3466.31,Raw material procurement - Aluminum Sheets
+20260312001,2026-03-12,6644.91,Direct production overhead - Machine Power Allocation
+20260312002,2026-03-12,6378.73,Inventory purchase - Finished Goods for Resale
+20260312003,2026-03-12,13009.25,Direct production overhead - Machine Power Allocation
+20260312004,2026-03-12,10337.66,Raw material procurement - Copper Wiring
+20260313001,2026-03-13,17545.65,Freight-in shipping charges - Inv #4954
+20260313002,2026-03-13,13356.37,Quality control testing materials - Lab Batch #4937
+20260313003,2026-03-13,12814.95,Quality control testing materials - Lab Batch #8342
+20260314001,2026-03-14,14695.14,Freight-in shipping charges - Inv #5820
+20260314002,2026-03-14,4196.83,Customs duty and import tariffs - Shipment #6016
+20260315001,2026-03-15,12325.27,Raw material purchase - Polymer Resins
+20260316001,2026-03-16,8821.16,Raw material procurement - Copper Wiring
+20260316002,2026-03-16,6441.54,Packaging supplies - Shrink Wrap and Pallets
+20260317001,2026-03-17,6203.29,Purchase of fasteners and hardware - Inv #5438
+20260317002,2026-03-17,5759.20,Customs duty and import tariffs - Shipment #2976
+20260317003,2026-03-17,13378.60,Warehouse receiving and handling fees - Ref #2958
+20260317004,2026-03-17,13775.44,Subcontractor fabrication services - PO #4138
