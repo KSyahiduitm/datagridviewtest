@@ -1,4 +1,4 @@
-﻿Public Class Form1
+﻿Public Class frmAccounting
     Private Sub btnEnterEntry_Click(sender As Object, e As EventArgs) Handles btnEnterEntry.Click
         Dim amount As Decimal = 0
 

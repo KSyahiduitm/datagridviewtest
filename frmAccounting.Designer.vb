@@ -1,5 +1,5 @@
 ﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
-Partial Class Form1
+Partial Class frmAccounting
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
@@ -24,6 +24,7 @@ Partial Class Form1
     Private Sub InitializeComponent()
         Dim DataGridViewCellStyle1 As DataGridViewCellStyle = New DataGridViewCellStyle()
         Dim DataGridViewCellStyle2 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle4 As DataGridViewCellStyle = New DataGridViewCellStyle()
         Dim DataGridViewCellStyle3 As DataGridViewCellStyle = New DataGridViewCellStyle()
         FlowLayoutPanel1 = New FlowLayoutPanel()
         Panel2 = New Panel()
@@ -50,6 +51,8 @@ Partial Class Form1
         Panel3 = New Panel()
         Panel4 = New Panel()
         Panel5 = New Panel()
+        ComboBox1 = New ComboBox()
+        btnBack = New Button()
         Panel2.SuspendLayout()
         TableLayoutPanel1.SuspendLayout()
         TableLayoutPanel2.SuspendLayout()
@@ -222,6 +225,7 @@ Partial Class Form1
         TableLayoutPanel2.Controls.Add(Panel3, 1, 0)
         TableLayoutPanel2.Controls.Add(Panel4, 2, 0)
         TableLayoutPanel2.Controls.Add(Panel5, 0, 1)
+        TableLayoutPanel2.Controls.Add(btnBack, 0, 2)
         TableLayoutPanel2.Dock = DockStyle.Fill
         TableLayoutPanel2.Location = New Point(0, 0)
         TableLayoutPanel2.Name = "TableLayoutPanel2"
@@ -242,13 +246,12 @@ Partial Class Form1
         DataGridViewCellStyle1.Font = New Font("Microsoft Sans Serif", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         DataGridViewCellStyle1.ForeColor = Color.Black
         dgvLedger.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle1
-        dgvLedger.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
         dgvLedger.BackgroundColor = SystemColors.ButtonFace
         dgvLedger.CellBorderStyle = DataGridViewCellBorderStyle.RaisedVertical
         dgvLedger.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.Sunken
         DataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft
         DataGridViewCellStyle2.BackColor = SystemColors.Control
-        DataGridViewCellStyle2.Font = New Font("Segoe UI", 9F)
+        DataGridViewCellStyle2.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         DataGridViewCellStyle2.ForeColor = SystemColors.WindowText
         DataGridViewCellStyle2.NullValue = "NONE"
         DataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight
@@ -262,14 +265,14 @@ Partial Class Form1
         dgvLedger.Location = New Point(116, 54)
         dgvLedger.Name = "dgvLedger"
         dgvLedger.ReadOnly = True
-        DataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle3.BackColor = SystemColors.Control
-        DataGridViewCellStyle3.Font = New Font("Microsoft Sans Serif", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        DataGridViewCellStyle3.ForeColor = SystemColors.WindowText
-        DataGridViewCellStyle3.SelectionBackColor = SystemColors.Highlight
-        DataGridViewCellStyle3.SelectionForeColor = SystemColors.HighlightText
-        DataGridViewCellStyle3.WrapMode = DataGridViewTriState.True
-        dgvLedger.RowHeadersDefaultCellStyle = DataGridViewCellStyle3
+        DataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle4.BackColor = SystemColors.Control
+        DataGridViewCellStyle4.Font = New Font("Microsoft Sans Serif", 72F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        DataGridViewCellStyle4.ForeColor = SystemColors.WindowText
+        DataGridViewCellStyle4.SelectionBackColor = SystemColors.Highlight
+        DataGridViewCellStyle4.SelectionForeColor = SystemColors.HighlightText
+        DataGridViewCellStyle4.WrapMode = DataGridViewTriState.True
+        dgvLedger.RowHeadersDefaultCellStyle = DataGridViewCellStyle4
         dgvLedger.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing
         dgvLedger.RowTemplate.DefaultCellStyle.Font = New Font("Microsoft Sans Serif", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         dgvLedger.RowTemplate.Resizable = DataGridViewTriState.False
@@ -279,44 +282,51 @@ Partial Class Form1
         ' HeaderNo
         ' 
         HeaderNo.DataPropertyName = "strNo"
-        HeaderNo.FillWeight = 27.3071537F
+        DataGridViewCellStyle3.Font = New Font("Microsoft Sans Serif", 24F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        HeaderNo.DefaultCellStyle = DataGridViewCellStyle3
+        HeaderNo.FillWeight = 29.9572582F
         HeaderNo.HeaderText = "No"
         HeaderNo.Name = "HeaderNo"
         HeaderNo.ReadOnly = True
         HeaderNo.SortMode = DataGridViewColumnSortMode.Programmatic
+        HeaderNo.Width = 59
         ' 
         ' HeaderDate
         ' 
         HeaderDate.DataPropertyName = "strDate"
-        HeaderDate.FillWeight = 67.24386F
+        HeaderDate.FillWeight = 81.73126F
         HeaderDate.HeaderText = "Date"
         HeaderDate.Name = "HeaderDate"
         HeaderDate.ReadOnly = True
+        HeaderDate.Width = 140
         ' 
         ' HeaderFolio
         ' 
         HeaderFolio.DataPropertyName = "strFolio"
-        HeaderFolio.FillWeight = 48.3200531F
+        HeaderFolio.FillWeight = 203.045746F
         HeaderFolio.HeaderText = "Folio"
         HeaderFolio.Name = "HeaderFolio"
         HeaderFolio.ReadOnly = True
+        HeaderFolio.Width = 200
         ' 
         ' HeaderParticular
         ' 
         HeaderParticular.DataPropertyName = "strParticulars"
-        HeaderParticular.FillWeight = 253.807144F
+        HeaderParticular.FillWeight = 131.666122F
         HeaderParticular.HeaderText = "Particular"
         HeaderParticular.Name = "HeaderParticular"
         HeaderParticular.ReadOnly = True
         HeaderParticular.SortMode = DataGridViewColumnSortMode.NotSortable
+        HeaderParticular.Width = 440
         ' 
         ' HeaderAmount
         ' 
         HeaderAmount.DataPropertyName = "strAmount "
-        HeaderAmount.FillWeight = 103.322F
+        HeaderAmount.FillWeight = 53.5997772F
         HeaderAmount.HeaderText = "Amount"
         HeaderAmount.Name = "HeaderAmount"
         HeaderAmount.ReadOnly = True
+        HeaderAmount.Width = 150
         ' 
         ' Panel1
         ' 
@@ -346,11 +356,29 @@ Partial Class Form1
         Panel5.Size = New Size(8, 8)
         Panel5.TabIndex = 22
         ' 
+        ' ComboBox1
+        ' 
+        ComboBox1.FormattingEnabled = True
+        ComboBox1.Location = New Point(1240, 32)
+        ComboBox1.Name = "ComboBox1"
+        ComboBox1.Size = New Size(121, 23)
+        ComboBox1.TabIndex = 20
+        ' 
+        ' btnBack
+        ' 
+        btnBack.Location = New Point(3, 569)
+        btnBack.Name = "btnBack"
+        btnBack.Size = New Size(96, 23)
+        btnBack.TabIndex = 24
+        btnBack.Text = "Back"
+        btnBack.UseVisualStyleBackColor = True
+        ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(1231, 761)
+        Controls.Add(ComboBox1)
         Controls.Add(TableLayoutPanel2)
         Controls.Add(FlowLayoutPanel1)
         Name = "Form1"
@@ -383,10 +411,12 @@ Partial Class Form1
     Friend WithEvents Panel3 As Panel
     Friend WithEvents Panel4 As Panel
     Friend WithEvents Panel5 As Panel
+    Friend WithEvents ComboBox1 As ComboBox
     Friend WithEvents HeaderNo As DataGridViewTextBoxColumn
     Friend WithEvents HeaderDate As DataGridViewTextBoxColumn
     Friend WithEvents HeaderFolio As DataGridViewTextBoxColumn
     Friend WithEvents HeaderParticular As DataGridViewTextBoxColumn
     Friend WithEvents HeaderAmount As DataGridViewTextBoxColumn
+    Friend WithEvents btnBack As Button
 
 End Class
