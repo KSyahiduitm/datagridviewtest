@@ -51,8 +51,8 @@ Partial Class frmAccounting
         Panel3 = New Panel()
         Panel4 = New Panel()
         Panel5 = New Panel()
-        ComboBox1 = New ComboBox()
         btnBack = New Button()
+        ComboBox1 = New ComboBox()
         Panel2.SuspendLayout()
         TableLayoutPanel1.SuspendLayout()
         TableLayoutPanel2.SuspendLayout()
@@ -356,14 +356,6 @@ Partial Class frmAccounting
         Panel5.Size = New Size(8, 8)
         Panel5.TabIndex = 22
         ' 
-        ' ComboBox1
-        ' 
-        ComboBox1.FormattingEnabled = True
-        ComboBox1.Location = New Point(1240, 32)
-        ComboBox1.Name = "ComboBox1"
-        ComboBox1.Size = New Size(121, 23)
-        ComboBox1.TabIndex = 20
-        ' 
         ' btnBack
         ' 
         btnBack.Location = New Point(3, 569)
@@ -373,7 +365,15 @@ Partial Class frmAccounting
         btnBack.Text = "Back"
         btnBack.UseVisualStyleBackColor = True
         ' 
-        ' Form1
+        ' ComboBox1
+        ' 
+        ComboBox1.FormattingEnabled = True
+        ComboBox1.Location = New Point(1240, 32)
+        ComboBox1.Name = "ComboBox1"
+        ComboBox1.Size = New Size(121, 23)
+        ComboBox1.TabIndex = 20
+        ' 
+        ' frmAccounting
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
@@ -381,7 +381,7 @@ Partial Class frmAccounting
         Controls.Add(ComboBox1)
         Controls.Add(TableLayoutPanel2)
         Controls.Add(FlowLayoutPanel1)
-        Name = "Form1"
+        Name = "frmAccounting"
         Text = "Form1"
         Panel2.ResumeLayout(False)
         TableLayoutPanel1.ResumeLayout(False)

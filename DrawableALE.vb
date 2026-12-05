@@ -1,9 +1,6 @@
-﻿Imports System.ComponentModel
-
-Public Class DrawableALE
+﻿Public Class DrawableALE
     Private ReadOnly _model As AccountingLineEntry
 
-    <Browsable(False)>
     Public ReadOnly Property Model As AccountingLineEntry
         Get
             Return _model

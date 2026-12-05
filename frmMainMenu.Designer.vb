@@ -22,40 +22,40 @@ Partial Class frmMainMenu
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        btnGoToAccounting = New Button()
         btnEmployee = New Button()
+        btnAccountingPage = New Button()
         SuspendLayout()
-        ' 
-        ' btnGoToAccounting
-        ' 
-        btnGoToAccounting.Location = New Point(456, 200)
-        btnGoToAccounting.Name = "btnGoToAccounting"
-        btnGoToAccounting.Size = New Size(128, 48)
-        btnGoToAccounting.TabIndex = 0
-        btnGoToAccounting.Text = "Accounting Ledger"
-        btnGoToAccounting.UseVisualStyleBackColor = True
         ' 
         ' btnEmployee
         ' 
-        btnEmployee.Location = New Point(248, 200)
+        btnEmployee.Location = New Point(587, 205)
         btnEmployee.Name = "btnEmployee"
-        btnEmployee.Size = New Size(128, 48)
-        btnEmployee.TabIndex = 1
-        btnEmployee.Text = "Employee Tab"
+        btnEmployee.Size = New Size(79, 60)
+        btnEmployee.TabIndex = 0
+        btnEmployee.Text = "Go To Employee Tab"
         btnEmployee.UseVisualStyleBackColor = True
+        ' 
+        ' btnAccountingPage
+        ' 
+        btnAccountingPage.Location = New Point(361, 195)
+        btnAccountingPage.Name = "btnAccountingPage"
+        btnAccountingPage.Size = New Size(79, 60)
+        btnAccountingPage.TabIndex = 1
+        btnAccountingPage.Text = "Go To Accounting Ledger"
+        btnAccountingPage.UseVisualStyleBackColor = True
         ' 
         ' frmMainMenu
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(btnAccountingPage)
         Controls.Add(btnEmployee)
-        Controls.Add(btnGoToAccounting)
         Name = "frmMainMenu"
         Text = "frmMainMenu"
         ResumeLayout(False)
     End Sub
 
-    Friend WithEvents btnGoToAccounting As Button
     Friend WithEvents btnEmployee As Button
+    Friend WithEvents btnAccountingPage As Button
 End Class
