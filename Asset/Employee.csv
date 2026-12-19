@@ -1,0 +1,16 @@
+i_strId,i_Name,i_Department,i_Status,i_kpi,i_password,i_rateHour,i_OTRate,i_StartHour,i_EndHour,i_Dob
+EMP001,Aisha Rahman,Management,Full-Time,A,Pass#101,65.00,1.50,08:30:00,17:30:00,1982-04-14
+EMP002,Daniel Tan,IT,Full-Time,A,Pass#102,50.00,1.50,09:00:00,18:00:00,1990-11-23
+EMP003,Priya Nair,Finance,Full-Time,B,Pass#103,45.50,1.50,08:30:00,17:30:00,1988-07-09
+EMP004,Farid Ismail,Service,Part-Time,B,Pass#104,22.00,1.50,08:00:00,17:00:00,1995-02-18
+EMP005,Mei Ling Wong,HR,Full-Time,A,Pass#105,40.00,1.50,08:30:00,17:30:00,1991-09-30
+EMP006,Hafiz Yusof,IT,Full-Time,B,Pass#106,42.00,1.75,10:00:00,19:00:00,1993-06-12
+EMP007,Kavitha Devi,Service,Full-Time,A,Pass#107,24.50,1.50,09:00:00,18:00:00,1996-12-05
+EMP008,Zainal Abidin,Management,Full-Time,B,Pass#108,72.00,1.25,08:00:00,17:00:00,1979-03-27
+EMP009,Chloe Lim,Finance,Full-Time,A,Pass#109,48.00,1.50,08:30:00,17:30:00,1992-08-19
+EMP010,Siti Nurhaliza,HR,Part-Time,B,Pass#110,35.00,1.50,09:00:00,18:00:00,1994-01-11
+EMP011,Rajesh Kumar,IT,Intern,C,Pass#111,38.50,2.00,14:00:00,23:00:00,1997-05-22
+EMP012,Amirul Hakim,Service,Part-Time,B,Pass#112,20.00,1.50,07:00:00,16:00:00,1998-10-03
+EMP013,Jason Goh,Finance,Full-Time,B,Pass#113,43.00,1.50,08:30:00,17:30:00,1989-12-28
+EMP014,Nurul Izzah,Management,Full-Time,A,Pass#114,68.50,1.50,08:30:00,17:30:00,1985-06-16
+EMP015,Brandon Lee,Service,Intern,C,Pass#115,21.00,1.75,13:00:00,22:00:00,1999-03-08
