@@ -2,7 +2,12 @@
     Inherits BusinessEntity
     Private i_Name, i_PhoneNo, i_IdentificationNumber, i_CustomerId As String
 
-
+    Sub New()
+        i_Name = ""
+        i_PhoneNo = ""
+        i_IdentificationNumber = ""
+        i_CustomerId = ""
+    End Sub
 
     Public Overrides Sub ParseCSVLine(ByRef values() As String)
         Throw New NotImplementedException()

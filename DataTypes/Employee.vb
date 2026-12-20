@@ -1,4 +1,6 @@
 ﻿Public Class Employee
+    Inherits BusinessEntity
+
     Private i_kpi, i_strId, i_Department, i_Name, i_password, status As String
     Private i_rateHour, i_OTRate As Decimal
     Private i_StartHour, i_EndHour As TimeOnly
@@ -22,7 +24,7 @@
         i_Dob = DateOnly.MinValue
     End Sub
 
-    Sub ParseFromCSVRow(ByRef cols As String())
+    Public Overrides Sub ParseCSVLine(ByRef cols() As String)
         i_strId = cols(0)
         i_Name = cols(1)
         i_Department = cols(2)

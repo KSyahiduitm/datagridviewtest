@@ -1,7 +1,9 @@
 ﻿Public Class Job
+    Inherits BusinessEntity
+
     Private i_JobNo As String
     Private i_Status As JobStatus
-    Private i_Date As Date
+    Private i_Date_Start, i_Date_End As Date
     Private i_Preliminary, i_JobDescription, i_FinalComments As String
 
     Public Property JobNo As String
@@ -22,12 +24,21 @@
         End Set
     End Property
 
-    Public Property JobDate As Date
+    Public Property Date_Start As Date
         Get
-            Return i_Date
+            Return i_Date_Start
         End Get
         Set(value As Date)
-            i_Date = value
+            i_Date_Start = value
+        End Set
+    End Property
+
+    Public Property Date_End As Date
+        Get
+            Return i_Date_End
+        End Get
+        Set(value As Date)
+            i_Date_End = value
         End Set
     End Property
 
@@ -58,6 +69,9 @@
         End Set
     End Property
 
+    Public Overrides Sub ParseCSVLine(ByRef values() As String)
+        Throw New NotImplementedException()
+    End Sub
 End Class
 
 

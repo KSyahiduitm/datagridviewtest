@@ -1,7 +1,10 @@
 ﻿Public Class Parts
+    Inherits BusinessEntity
+
     Private i_PartName, i_Description, i_Provider As String
     Private i_Quantity As Integer
     Private i_UnitPrice As Decimal
+
 
     'CSV header
     'i_PartName,i_Description,i_Provider,i_Quantity,i_UnitPrice
@@ -23,7 +26,9 @@
         i_UnitPrice = Decimal.Parse(cols(4))
     End Sub
 
-
+    Public Overrides Sub ParseCSVLine(ByRef values() As String)
+        Throw New NotImplementedException()
+    End Sub
 
     Public Property partName As String
         Get
