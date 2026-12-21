@@ -116,6 +116,8 @@ Module DataManagerCore
         Next
     End Sub
 
+
+
     Sub updateDrawableEntry()
         If searchCategory = "Particulars" Then
             For Each entry As AccountingLineEntry In entries

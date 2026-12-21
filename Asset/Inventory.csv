@@ -1,0 +1,21 @@
+PartID,SupplierID,PartName,PartDescription,PartQuantity,PartCostUnit
+P001,SUP002,Engine Oil 5W-30 4L,Fully synthetic motor oil,24,145.0
+P002,SUP001,Oil Filter,Standard spin-on oil filter,40,18.0
+P003,SUP001,Air Filter,Engine intake air filter,30,35.0
+P004,SUP001,Cabin Air Filter,Activated carbon cabin filter,25,42.0
+P005,SUP003,Brake Pad Set (Front),Ceramic front brake pads,15,120.0
+P006,SUP003,Brake Pad Set (Rear),Ceramic rear brake pads,12,95.0
+P007,SUP003,Brake Rotor Disc,Ventilated front brake disc,8,185.0
+P008,SUP002,Brake Fluid DOT 4 500ml,High-temp hydraulic brake fluid,20,28.0
+P009,SUP004,Spark Plug (Iridium),Long-life iridium spark plug,36,38.0
+P010,SUP004,Car Battery NS60L,12V maintenance-free battery,6,230.0
+P011,SUP004,Alternator Belt,Serpentine drive belt,10,65.0
+P012,SUP004,Headlight Bulb H4,Halogen 12V 60/55W bulb,22,24.0
+P013,SUP003,Tyre 195/55R15,All-season touring tyre,16,210.0
+P014,SUP003,Shock Absorber (Front),Gas-charged front strut,6,260.0
+P015,SUP002,Coolant Premix 4L,Anti-rust radiator coolant,18,48.0
+P016,SUP002,ATF Fluid 4L,Automatic transmission fluid,14,130.0
+P017,SUP001,Wiper Blade 22in,Silicone frameless wiper blade,20,28.0
+P018,SUP001,Radiator Fan Motor,Electric cooling fan motor,0,175.0
+P019,SUP005,Windshield Glass (Front),Laminated front windshield,3,550.0
+P020,SUP005,Side Mirror Assembly (L),Power folding left side mirror,4,290.0

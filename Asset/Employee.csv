@@ -1,16 +1,11 @@
-i_strId,i_Name,i_Department,i_Status,i_kpi,i_password,i_rateHour,i_OTRate,i_StartHour,i_EndHour,i_Dob
-EMP001,Aisha Rahman,Management,Full-Time,A,Pass#101,65.00,1.50,08:30:00,17:30:00,1982-04-14
-EMP002,Daniel Tan,IT,Full-Time,A,Pass#102,50.00,1.50,09:00:00,18:00:00,1990-11-23
-EMP003,Priya Nair,Finance,Full-Time,B,Pass#103,45.50,1.50,08:30:00,17:30:00,1988-07-09
-EMP004,Farid Ismail,Service,Part-Time,B,Pass#104,22.00,1.50,08:00:00,17:00:00,1995-02-18
-EMP005,Mei Ling Wong,HR,Full-Time,A,Pass#105,40.00,1.50,08:30:00,17:30:00,1991-09-30
-EMP006,Hafiz Yusof,IT,Full-Time,B,Pass#106,42.00,1.75,10:00:00,19:00:00,1993-06-12
-EMP007,Kavitha Devi,Service,Full-Time,A,Pass#107,24.50,1.50,09:00:00,18:00:00,1996-12-05
-EMP008,Zainal Abidin,Management,Full-Time,B,Pass#108,72.00,1.25,08:00:00,17:00:00,1979-03-27
-EMP009,Chloe Lim,Finance,Full-Time,A,Pass#109,48.00,1.50,08:30:00,17:30:00,1992-08-19
-EMP010,Siti Nurhaliza,HR,Part-Time,B,Pass#110,35.00,1.50,09:00:00,18:00:00,1994-01-11
-EMP011,Rajesh Kumar,IT,Intern,C,Pass#111,38.50,2.00,14:00:00,23:00:00,1997-05-22
-EMP012,Amirul Hakim,Service,Part-Time,B,Pass#112,20.00,1.50,07:00:00,16:00:00,1998-10-03
-EMP013,Jason Goh,Finance,Full-Time,B,Pass#113,43.00,1.50,08:30:00,17:30:00,1989-12-28
-EMP014,Nurul Izzah,Management,Full-Time,A,Pass#114,68.50,1.50,08:30:00,17:30:00,1985-06-16
-EMP015,Brandon Lee,Service,Intern,C,Pass#115,21.00,1.75,13:00:00,22:00:00,1999-03-08
+EmployeeID,EmployeeRole,EmployeeDepartment,EmployeeIC,EmployeeDOB,EmployeeLName,EmployeeFName,EmployeeStartDate,EmployeeKPI,EmployeeAddress
+EMP001,Manager,Management,850112-10-5123,1985-01-12,Ahmad,Razak,2019-03-01,Oversees daily operations,"12 Jalan Anggerik, Shah Alam"
+EMP002,Mechanic,Workshop,900425-10-6234,1990-04-25,Tan,Wei Ming,2020-06-15,Engine & transmission specialist,"45 Jalan Kenanga, Klang"
+EMP003,Mechanic,Workshop,920814-14-5345,1992-08-14,Subramaniam,Rajesh,2021-01-10,Brakes & suspension specialist,"8 Jalan Melati, Petaling Jaya"
+EMP004,Mechanic,Workshop,950303-10-7456,1995-03-03,Ismail,Hafiz,2022-02-01,Electrical & diagnostics,"23 Jalan Mawar, Subang Jaya"
+EMP005,Mechanic,Workshop,970719-08-8567,1997-07-19,Lim,Choon Kit,2023-05-01,General service & tyres,"67 Jalan Teratai, Shah Alam"
+EMP006,Mechanic,Workshop,931128-10-9678,1993-11-28,Zulkifli,Amir,2021-09-12,Air-cond & cooling systems,"19 Jalan Orkid, Puchong"
+EMP007,Receptionist,Front Desk,960506-14-4789,1996-05-06,Aisyah,Nur,2022-04-18,Customer intake & scheduling,"34 Jalan Cempaka, Shah Alam"
+EMP008,Cashier,Billing,980910-10-3890,1998-09-10,Wong,Mei Ling,2023-01-05,Invoicing & payments,"56 Jalan Dahlia, Klang"
+EMP009,Storekeeper,Inventory,940222-10-2901,1994-02-22,Harith,Daniel,2021-11-01,Stock control & suppliers,"78 Jalan Seroja, Subang Jaya"
+EMP010,Admin,Management,891201-14-1012,1989-12-01,Devi,Priya,2020-02-14,HR & payroll records,"90 Jalan Kemboja, Petaling Jaya"

@@ -1,0 +1,115 @@
+﻿Imports System.Diagnostics.Eventing
+Imports Microsoft.Data.SqlClient
+
+Public Class DebugMenu
+    Public Shared ReadOnly ConnStr As String =
+        "Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\Ku Syahid\Documents\uitm\20264\CSC301\Group Project\MultipageTest\Database\WorkshopDatabase.mdf;Integrated Security=True"
+
+    Private Sub DebugMenu_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        DataLoader.setDebugOut(lblDebug)
+        lblDebug.Text = "Debug Menu Loaded" & Environment.NewLine
+
+        Using conn As SqlConnection = New SqlConnection(ConnStr)
+            conn.Open()
+            Dim sql As String = "SELECT name FROM sys.tables;"
+            Using cmd As New SqlCommand(sql, conn)
+                lstEntities.Items.Clear()
+                Using reader As SqlDataReader = cmd.ExecuteReader()
+                    While reader.Read()
+                        lstEntities.Items.Add(reader("name").ToString())
+                    End While
+                End Using
+            End Using
+        End Using
+    End Sub
+
+    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
+        lblDebug.Text = ""
+
+        Using conn As SqlConnection = New SqlConnection(ConnStr)
+            conn.Open()
+            Dim sql As String = "SELECT TOP 20 * FROM [dbo].[" & lstEntities.SelectedItem.ToString() & "];"
+            Using cmd As New SqlCommand(sql, conn)
+                Using reader As SqlDataReader = cmd.ExecuteReader()
+                    While reader.Read()
+                        Dim rowValues As String() = New String(reader.FieldCount - 1) {}
+                        For i As Integer = 0 To reader.FieldCount - 1
+                            rowValues(i) = reader(i).ToString()
+                        Next
+                        lblDebug.Text &= String.Join(", ", rowValues) & Environment.NewLine
+                    End While
+                End Using
+            End Using
+        End Using
+    End Sub
+
+    Sub DeleteData()
+        Dim tablesLeafToRoot As String() = {
+            "ServiceEntry",
+            "PartEntry",
+            "JobBilling",
+            "MechanicJob",
+            "Job",
+            "AccountEntry",
+            "Car",
+            "EmployeeAuth",
+            "EmployeeAttendance",
+            "EmployeeCompensation",
+            "Inventory",
+            "AccountLedger",
+            "Customer",
+            "Employee",
+            "Supplier"
+        }
+
+        Using conn As New SqlConnection(ConnStr)
+            conn.Open()
+
+            ' Use a transaction so constraints are never left disabled if an error occurs
+            Using trans As SqlTransaction = conn.BeginTransaction()
+                Using cmd As New SqlCommand()
+                    cmd.Connection = conn
+                    cmd.Transaction = trans
+                    cmd.CommandTimeout = 120 ' Give it extra time for large tables
+
+                    Try
+                        ' 1. Disable all foreign keys
+                        cmd.CommandText = "EXEC sp_MSforeachtable 'ALTER TABLE ? NOCHECK CONSTRAINT ALL'"
+                        cmd.ExecuteNonQuery()
+
+                        ' 2. Delete all rows from every table
+                        cmd.CommandText = "EXEC sp_MSforeachtable 'DELETE FROM ?'"
+                        cmd.ExecuteNonQuery()
+
+                        ' 3. Re-enable and verify all constraints
+                        cmd.CommandText = "EXEC sp_MSforeachtable 'ALTER TABLE ? WITH CHECK CHECK CONSTRAINT ALL'"
+                        cmd.ExecuteNonQuery()
+
+                        Try
+                            ' 4. (Optional) Reset IDENTITY counters back to 0
+                            cmd.CommandText = "EXEC sp_MSforeachtable 'DBCC CHECKIDENT (''?'', RESEED, 0)'"
+                            cmd.ExecuteNonQuery()
+                        Catch ex As Exception
+
+                        End Try
+
+                        trans.Commit()
+                    Catch ex As Exception
+                        trans.Rollback()
+                        Throw
+                    End Try
+                End Using
+            End Using
+        End Using
+
+
+    End Sub
+
+    Private Sub btnDeleteEverything_Click(sender As Object, e As EventArgs) Handles btnDeleteEverything.Click
+        DeleteData()
+    End Sub
+
+    Private Sub btnLoadData_Click(sender As Object, e As EventArgs) Handles btnLoadData.Click
+        DbSetup.InitTestDatabase()
+    End Sub
+End Class
