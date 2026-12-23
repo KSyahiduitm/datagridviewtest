@@ -34,6 +34,7 @@ Partial Class frmDebugDashboard
         lblWorkCountLastWeek.Size = New Size(305, 32)
         lblWorkCountLastWeek.TabIndex = 0
         lblWorkCountLastWeek.Text = "Number Of Jobs This Week"
+        lblWorkCountLastWeek.TextAlign = ContentAlignment.MiddleCenter
         ' 
         ' frmDebugDashboard
         ' 

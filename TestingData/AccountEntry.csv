@@ -1,0 +1,229 @@
+Folio,AccountCode,Particular,Sides,Amount
+5001,5000,Inventory purchase from Bintang Auto Parts Sdn Bhd,Debit,2194.68
+5002,2000,Payable to Bintang Auto Parts Sdn Bhd,Credit,2194.68
+5003,5000,Inventory purchase from Waja Lubricants Trading,Debit,1897.07
+5004,2000,Payable to Waja Lubricants Trading,Credit,1897.07
+5005,5000,Inventory purchase from Mega Tyre & Rim Enterprise,Debit,1652.87
+5006,2000,Payable to Mega Tyre & Rim Enterprise,Credit,1652.87
+5007,5000,Inventory purchase from Nippon Brake & Clutch Supply,Debit,2043.21
+5008,2000,Payable to Nippon Brake & Clutch Supply,Credit,2043.21
+5009,5000,Inventory purchase from Proton & Perodua Genuine Parts,Debit,2282.8
+5010,2000,Payable to Proton & Perodua Genuine Parts,Credit,2282.8
+5011,5000,Inventory purchase from Global Car Battery Sdn Bhd,Debit,1225.51
+5012,2000,Payable to Global Car Battery Sdn Bhd,Credit,1225.51
+5013,5000,Inventory purchase from Apex Aircond & Electrical,Debit,3665.15
+5014,2000,Payable to Apex Aircond & Electrical,Credit,3665.15
+5015,5000,Inventory purchase from Continental Filters & Belts,Debit,1779.79
+5016,2000,Payable to Continental Filters & Belts,Credit,1779.79
+5017,1200,Invoice BIL001 for JOB001,Debit,252.8
+5018,4000,Revenue from BIL001 (JOB001),Credit,252.8
+5019,5000,Parts cost for BIL001 (JOB001),Debit,128.0
+5020,2000,Parts liability accrual for BIL001,Credit,128.0
+5021,1200,Invoice BIL002 for JOB002,Debit,1026.1
+5022,4000,Revenue from BIL002 (JOB002),Credit,1026.1
+5023,5000,Parts cost for BIL002 (JOB002),Debit,686.0
+5024,2000,Parts liability accrual for BIL002,Credit,686.0
+5025,1200,Invoice BIL003 for JOB003,Debit,1146.25
+5026,4000,Revenue from BIL003 (JOB003),Credit,1146.25
+5027,5000,Parts cost for BIL003 (JOB003),Debit,775.0
+5028,2000,Parts liability accrual for BIL003,Credit,775.0
+5029,1200,Invoice BIL005 for JOB005,Debit,391.05
+5030,4000,Revenue from BIL005 (JOB005),Credit,391.05
+5031,5000,Parts cost for BIL005 (JOB005),Debit,223.0
+5032,2000,Parts liability accrual for BIL005,Credit,223.0
+5033,1200,Invoice BIL006 for JOB006,Debit,155.1
+5034,4000,Revenue from BIL006 (JOB006),Credit,155.1
+5035,5000,Parts cost for BIL006 (JOB006),Debit,26.0
+5036,2000,Parts liability accrual for BIL006,Credit,26.0
+5037,1200,Invoice BIL007 for JOB007,Debit,536.5
+5038,4000,Revenue from BIL007 (JOB007),Credit,536.5
+5039,5000,Parts cost for BIL007 (JOB007),Debit,190.0
+5040,2000,Parts liability accrual for BIL007,Credit,190.0
+5041,1200,Invoice BIL009 for JOB009,Debit,960.6
+5042,4000,Revenue from BIL009 (JOB009),Credit,960.6
+5043,5000,Parts cost for BIL009 (JOB009),Debit,656.0
+5044,2000,Parts liability accrual for BIL009,Credit,656.0
+5045,1200,Invoice BIL010 for JOB010,Debit,546.15
+5046,4000,Revenue from BIL010 (JOB010),Credit,546.15
+5047,5000,Parts cost for BIL010 (JOB010),Debit,349.0
+5048,2000,Parts liability accrual for BIL010,Credit,349.0
+5049,1200,Invoice BIL013 for JOB013,Debit,206.65
+5050,4000,Revenue from BIL013 (JOB013),Credit,206.65
+5051,5000,Parts cost for BIL013 (JOB013),Debit,79.0
+5052,2000,Parts liability accrual for BIL013,Credit,79.0
+5053,1200,Invoice BIL014 for JOB014,Debit,350.2
+5054,4000,Revenue from BIL014 (JOB014),Credit,350.2
+5055,5000,Parts cost for BIL014 (JOB014),Debit,52.0
+5056,2000,Parts liability accrual for BIL014,Credit,52.0
+5057,1200,Invoice BIL018 for JOB018,Debit,998.0
+5058,4000,Revenue from BIL018 (JOB018),Credit,998.0
+5059,5000,Parts cost for BIL018 (JOB018),Debit,480.0
+5060,2000,Parts liability accrual for BIL018,Credit,480.0
+5061,1200,Invoice BIL019 for JOB019,Debit,563.3
+5062,4000,Revenue from BIL019 (JOB019),Credit,563.3
+5063,5000,Parts cost for BIL019 (JOB019),Debit,158.0
+5064,2000,Parts liability accrual for BIL019,Credit,158.0
+5065,1200,Invoice BIL020 for JOB020,Debit,509.5
+5066,4000,Revenue from BIL020 (JOB020),Credit,509.5
+5067,5000,Parts cost for BIL020 (JOB020),Debit,170.0
+5068,2000,Parts liability accrual for BIL020,Credit,170.0
+5069,1200,Invoice BIL021 for JOB021,Debit,198.3
+5070,4000,Revenue from BIL021 (JOB021),Credit,198.3
+5071,5000,Parts cost for BIL021 (JOB021),Debit,58.0
+5072,2000,Parts liability accrual for BIL021,Credit,58.0
+5073,1200,Invoice BIL022 for JOB022,Debit,998.0
+5074,4000,Revenue from BIL022 (JOB022),Credit,998.0
+5075,5000,Parts cost for BIL022 (JOB022),Debit,680.0
+5076,2000,Parts liability accrual for BIL022,Credit,680.0
+5077,1200,Invoice BIL023 for JOB023,Debit,894.6
+5078,4000,Revenue from BIL023 (JOB023),Credit,894.6
+5079,5000,Parts cost for BIL023 (JOB023),Debit,596.0
+5080,2000,Parts liability accrual for BIL023,Credit,596.0
+5081,1200,Invoice BIL024 for JOB024,Debit,1195.1
+5082,4000,Revenue from BIL024 (JOB024),Credit,1195.1
+5083,5000,Parts cost for BIL024 (JOB024),Debit,626.0
+5084,2000,Parts liability accrual for BIL024,Credit,626.0
+5085,1200,Invoice BIL027 for JOB027,Debit,146.7
+5086,4000,Revenue from BIL027 (JOB027),Credit,146.7
+5087,5000,Parts cost for BIL027 (JOB027),Debit,42.0
+5088,2000,Parts liability accrual for BIL027,Credit,42.0
+5089,1200,Invoice BIL028 for JOB028,Debit,238.5
+5090,4000,Revenue from BIL028 (JOB028),Credit,238.5
+5091,5000,Parts cost for BIL028 (JOB028),Debit,110.0
+5092,2000,Parts liability accrual for BIL028,Credit,110.0
+5093,1200,Invoice BIL029 for JOB029,Debit,593.85
+5094,4000,Revenue from BIL029 (JOB029),Credit,593.85
+5095,5000,Parts cost for BIL029 (JOB029),Debit,351.0
+5096,2000,Parts liability accrual for BIL029,Credit,351.0
+5097,1200,Invoice BIL031 for JOB031,Debit,323.4
+5098,4000,Revenue from BIL031 (JOB031),Credit,323.4
+5099,5000,Parts cost for BIL031 (JOB031),Debit,184.0
+5100,2000,Parts liability accrual for BIL031,Credit,184.0
+5101,1200,Invoice BIL032 for JOB032,Debit,176.4
+5102,4000,Revenue from BIL032 (JOB032),Credit,176.4
+5103,5000,Parts cost for BIL032 (JOB032),Debit,64.0
+5104,2000,Parts liability accrual for BIL032,Credit,64.0
+5105,1200,Invoice BIL033 for JOB033,Debit,433.45
+5106,4000,Revenue from BIL033 (JOB033),Credit,433.45
+5107,5000,Parts cost for BIL033 (JOB033),Debit,247.0
+5108,2000,Parts liability accrual for BIL033,Credit,247.0
+5109,1200,Invoice BIL034 for JOB034,Debit,228.5
+5110,4000,Revenue from BIL034 (JOB034),Credit,228.5
+5111,5000,Parts cost for BIL034 (JOB034),Debit,110.0
+5112,2000,Parts liability accrual for BIL034,Credit,110.0
+5113,1200,Invoice BIL035 for JOB035,Debit,504.0
+5114,4000,Revenue from BIL035 (JOB035),Credit,504.0
+5115,5000,Parts cost for BIL035 (JOB035),Debit,240.0
+5116,2000,Parts liability accrual for BIL035,Credit,240.0
+5117,1200,Invoice BIL037 for JOB037,Debit,625.6
+5118,4000,Revenue from BIL037 (JOB037),Credit,625.6
+5119,5000,Parts cost for BIL037 (JOB037),Debit,256.0
+5120,2000,Parts liability accrual for BIL037,Credit,256.0
+5121,1200,Invoice BIL038 for JOB038,Debit,592.2
+5122,4000,Revenue from BIL038 (JOB038),Credit,592.2
+5123,5000,Parts cost for BIL038 (JOB038),Debit,372.0
+5124,2000,Parts liability accrual for BIL038,Credit,372.0
+5125,1200,Invoice BIL039 for JOB039,Debit,684.9
+5126,4000,Revenue from BIL039 (JOB039),Credit,684.9
+5127,5000,Parts cost for BIL039 (JOB039),Debit,374.0
+5128,2000,Parts liability accrual for BIL039,Credit,374.0
+5129,1200,Invoice BIL040 for JOB040,Debit,441.9
+5130,4000,Revenue from BIL040 (JOB040),Credit,441.9
+5131,5000,Parts cost for BIL040 (JOB040),Debit,194.0
+5132,2000,Parts liability accrual for BIL040,Credit,194.0
+5133,1200,Invoice BIL043 for JOB043,Debit,780.85
+5134,4000,Revenue from BIL043 (JOB043),Credit,780.85
+5135,5000,Parts cost for BIL043 (JOB043),Debit,371.0
+5136,2000,Parts liability accrual for BIL043,Credit,371.0
+5137,1200,Invoice BIL044 for JOB044,Debit,698.3
+5138,4000,Revenue from BIL044 (JOB044),Credit,698.3
+5139,5000,Parts cost for BIL044 (JOB044),Debit,258.0
+5140,2000,Parts liability accrual for BIL044,Credit,258.0
+5141,1200,Invoice BIL045 for JOB045,Debit,333.9
+5142,4000,Revenue from BIL045 (JOB045),Credit,333.9
+5143,5000,Parts cost for BIL045 (JOB045),Debit,114.0
+5144,2000,Parts liability accrual for BIL045,Credit,114.0
+5145,1200,Invoice BIL047 for JOB047,Debit,443.25
+5146,4000,Revenue from BIL047 (JOB047),Credit,443.25
+5147,5000,Parts cost for BIL047 (JOB047),Debit,195.0
+5148,2000,Parts liability accrual for BIL047,Credit,195.0
+5149,1200,Invoice BIL048 for JOB048,Debit,739.0
+5150,4000,Revenue from BIL048 (JOB048),Credit,739.0
+5151,5000,Parts cost for BIL048 (JOB048),Debit,340.0
+5152,2000,Parts liability accrual for BIL048,Credit,340.0
+5153,1200,Invoice BIL052 for JOB052,Debit,578.25
+5154,4000,Revenue from BIL052 (JOB052),Credit,578.25
+5155,5000,Parts cost for BIL052 (JOB052),Debit,295.0
+5156,2000,Parts liability accrual for BIL052,Credit,295.0
+5157,1200,Invoice BIL053 for JOB053,Debit,150.2
+5158,4000,Revenue from BIL053 (JOB053),Credit,150.2
+5159,5000,Parts cost for BIL053 (JOB053),Debit,52.0
+5160,2000,Parts liability accrual for BIL053,Credit,52.0
+5161,1200,Invoice BIL055 for JOB055,Debit,1295.0
+5162,4000,Revenue from BIL055 (JOB055),Credit,1295.0
+5163,5000,Parts cost for BIL055 (JOB055),Debit,700.0
+5164,2000,Parts liability accrual for BIL055,Credit,700.0
+5165,1200,Invoice BIL056 for JOB056,Debit,679.5
+5166,4000,Revenue from BIL056 (JOB056),Credit,679.5
+5167,5000,Parts cost for BIL056 (JOB056),Debit,370.0
+5168,2000,Parts liability accrual for BIL056,Credit,370.0
+5169,1200,Invoice BIL059 for JOB059,Debit,328.5
+5170,4000,Revenue from BIL059 (JOB059),Credit,328.5
+5171,5000,Parts cost for BIL059 (JOB059),Debit,110.0
+5172,2000,Parts liability accrual for BIL059,Credit,110.0
+5173,1200,Invoice BIL060 for JOB060,Debit,271.2
+5174,4000,Revenue from BIL060 (JOB060),Credit,271.2
+5175,5000,Parts cost for BIL060 (JOB060),Debit,112.0
+5176,2000,Parts liability accrual for BIL060,Credit,112.0
+5177,1200,Invoice BIL061 for JOB061,Debit,453.95
+5178,4000,Revenue from BIL061 (JOB061),Credit,453.95
+5179,5000,Parts cost for BIL061 (JOB061),Debit,277.0
+5180,2000,Parts liability accrual for BIL061,Credit,277.0
+5181,1200,Invoice BIL062 for JOB062,Debit,255.9
+5182,4000,Revenue from BIL062 (JOB062),Credit,255.9
+5183,5000,Parts cost for BIL062 (JOB062),Debit,134.0
+5184,2000,Parts liability accrual for BIL062,Credit,134.0
+5185,1200,Invoice BIL065 for JOB065,Debit,814.6
+5186,4000,Revenue from BIL065 (JOB065),Credit,814.6
+5187,5000,Parts cost for BIL065 (JOB065),Debit,396.0
+5188,2000,Parts liability accrual for BIL065,Credit,396.0
+5189,1200,Invoice BIL066 for JOB066,Debit,288.0
+5190,4000,Revenue from BIL066 (JOB066),Credit,288.0
+5191,5000,Parts cost for BIL066 (JOB066),Debit,80.0
+5192,2000,Parts liability accrual for BIL066,Credit,80.0
+5193,1200,Invoice BIL067 for JOB067,Debit,1328.5
+5194,4000,Revenue from BIL067 (JOB067),Credit,1328.5
+5195,5000,Parts cost for BIL067 (JOB067),Debit,910.0
+5196,2000,Parts liability accrual for BIL067,Credit,910.0
+5197,1200,Invoice BIL069 for JOB069,Debit,1646.0
+5198,4000,Revenue from BIL069 (JOB069),Credit,1646.0
+5199,5000,Parts cost for BIL069 (JOB069),Debit,1160.0
+5200,2000,Parts liability accrual for BIL069,Credit,1160.0
+5201,1200,Invoice BIL071 for JOB071,Debit,688.35
+5202,4000,Revenue from BIL071 (JOB071),Credit,688.35
+5203,5000,Parts cost for BIL071 (JOB071),Debit,421.0
+5204,2000,Parts liability accrual for BIL071,Credit,421.0
+5205,1200,Invoice BIL072 for JOB072,Debit,339.2
+5206,4000,Revenue from BIL072 (JOB072),Credit,339.2
+5207,5000,Parts cost for BIL072 (JOB072),Debit,192.0
+5208,2000,Parts liability accrual for BIL072,Credit,192.0
+5209,1200,Invoice BIL073 for JOB073,Debit,450.0
+5210,4000,Revenue from BIL073 (JOB073),Credit,450.0
+5211,5000,Parts cost for BIL073 (JOB073),Debit,200.0
+5212,2000,Parts liability accrual for BIL073,Credit,200.0
+5213,1200,Invoice BIL074 for JOB074,Debit,1103.5
+5214,4000,Revenue from BIL074 (JOB074),Credit,1103.5
+5215,5000,Parts cost for BIL074 (JOB074),Debit,610.0
+5216,2000,Parts liability accrual for BIL074,Credit,610.0
+5217,1200,Invoice BIL075 for JOB075,Debit,193.4
+5218,4000,Revenue from BIL075 (JOB075),Credit,193.4
+5219,5000,Parts cost for BIL075 (JOB075),Debit,84.0
+5220,2000,Parts liability accrual for BIL075,Credit,84.0
+5221,1200,Invoice BIL076 for JOB076,Debit,739.0
+5222,4000,Revenue from BIL076 (JOB076),Credit,739.0
+5223,5000,Parts cost for BIL076 (JOB076),Debit,340.0
+5224,2000,Parts liability accrual for BIL076,Credit,340.0
+5225,1200,Invoice BIL078 for JOB078,Debit,490.5
+5226,4000,Revenue from BIL078 (JOB078),Credit,490.5
+5227,5000,Parts cost for BIL078 (JOB078),Debit,230.0
+5228,2000,Parts liability accrual for BIL078,Credit,230.0

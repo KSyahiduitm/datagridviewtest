@@ -2,8 +2,9 @@
 
 Public Class frmDebugDashboard
     Private Sub frmDebugDashboard_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-
-        lblWorkCountLastWeek.Text = "Number Of Jobs This Week" & System.Environment.NewLine & DatabaseManager.GetAggregateData("Job", "COUNT", "JobId", "StartDate >= DATEADD(week, -1, GETDATE())")
+        Dim calendar As String = DashboardQueryTemplate.LastSevenDay("StartDate")
+        Dim query As String = $" {calendar} AND Status = 'Completed' "
+        lblWorkCountLastWeek.Text = "Number Of Completed Jobs This Week" & System.Environment.NewLine & DatabaseManager.GetAggregateData("Job", "COUNT", "JobId", query)
     End Sub
 
     Private Sub lblWorkCountLastWeek_Click(sender As Object, e As EventArgs) Handles lblWorkCountLastWeek.Click

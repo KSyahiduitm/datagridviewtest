@@ -1,0 +1,81 @@
+JobID,CarID,Prelimary,PostMortem,Status
+JOB001,CAR025,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed
+JOB002,CAR030,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed
+JOB003,CAR026,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed
+JOB004,CAR016,Coolant level dropping; suspected radiator leak,Awaiting inspection,Pending
+JOB005,CAR006,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed
+JOB006,CAR050,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed
+JOB007,CAR017,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed
+JOB008,CAR049,Tyre tread worn out; needs replacement and alignment,Awaiting inspection,Pending
+JOB009,CAR037,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed
+JOB010,CAR038,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed
+JOB011,CAR005,Squeaking noise when braking at low speed,Awaiting inspection,Pending
+JOB012,CAR030,Tyre tread worn out; needs replacement and alignment,Awaiting inspection,Pending
+JOB013,CAR052,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed
+JOB014,CAR052,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed
+JOB015,CAR034,Clutch slipping during acceleration,Awaiting inspection,Pending
+JOB016,CAR024,Difficulty starting engine in the morning,Work in progress,In Progress
+JOB017,CAR022,Squeaking noise when braking at low speed,Awaiting inspection,Pending
+JOB018,CAR017,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed
+JOB019,CAR009,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed
+JOB020,CAR033,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed
+JOB021,CAR013,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed
+JOB022,CAR039,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed
+JOB023,CAR027,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed
+JOB024,CAR020,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed
+JOB025,CAR011,Engine check light illuminated on dashboard,Awaiting inspection,Pending
+JOB026,CAR017,"Routine 10,000km engine oil and filter service",Work in progress,In Progress
+JOB027,CAR006,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed
+JOB028,CAR053,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed
+JOB029,CAR025,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed
+JOB030,CAR003,Difficulty starting engine in the morning,Work in progress,In Progress
+JOB031,CAR017,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed
+JOB032,CAR008,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed
+JOB033,CAR046,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed
+JOB034,CAR034,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed
+JOB035,CAR041,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed
+JOB036,CAR016,Squeaking noise when braking at low speed,Awaiting inspection,Pending
+JOB037,CAR009,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed
+JOB038,CAR041,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed
+JOB039,CAR003,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed
+JOB040,CAR050,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed
+JOB041,CAR012,Front suspension clunking over speed bumps,Work in progress,In Progress
+JOB042,CAR039,Aircond blowing warm air in traffic,Awaiting inspection,Pending
+JOB043,CAR007,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed
+JOB044,CAR023,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed
+JOB045,CAR024,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed
+JOB046,CAR024,Coolant level dropping; suspected radiator leak,Awaiting inspection,Pending
+JOB047,CAR010,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed
+JOB048,CAR026,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed
+JOB049,CAR034,Coolant level dropping; suspected radiator leak,Awaiting inspection,Pending
+JOB050,CAR050,Difficulty starting engine in the morning,Work in progress,In Progress
+JOB051,CAR055,Squeaking noise when braking at low speed,Work in progress,In Progress
+JOB052,CAR036,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed
+JOB053,CAR033,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed
+JOB054,CAR024,Clutch slipping during acceleration,Awaiting inspection,Pending
+JOB055,CAR052,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed
+JOB056,CAR053,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed
+JOB057,CAR009,Clutch slipping during acceleration,Awaiting inspection,Pending
+JOB058,CAR009,Coolant level dropping; suspected radiator leak,Awaiting inspection,Pending
+JOB059,CAR008,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed
+JOB060,CAR034,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed
+JOB061,CAR038,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed
+JOB062,CAR042,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed
+JOB063,CAR042,Difficulty starting engine in the morning,Work in progress,In Progress
+JOB064,CAR029,Coolant level dropping; suspected radiator leak,Work in progress,In Progress
+JOB065,CAR026,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed
+JOB066,CAR016,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed
+JOB067,CAR037,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed
+JOB068,CAR026,Clutch slipping during acceleration,Work in progress,In Progress
+JOB069,CAR035,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed
+JOB070,CAR026,"Routine 10,000km engine oil and filter service",Awaiting inspection,Pending
+JOB071,CAR036,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed
+JOB072,CAR007,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed
+JOB073,CAR003,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed
+JOB074,CAR040,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed
+JOB075,CAR053,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed
+JOB076,CAR039,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed
+JOB077,CAR011,Clutch slipping during acceleration,Awaiting inspection,Pending
+JOB078,CAR053,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed
+JOB079,CAR027,Aircond blowing warm air in traffic,Work in progress,In Progress
+JOB080,CAR043,Front suspension clunking over speed bumps,Awaiting inspection,Pending

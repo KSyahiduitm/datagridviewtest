@@ -1,0 +1,26 @@
+PartID,SupplierID,PartName,PartDescription,PartQuantity,PartCostUnit
+PRT001,SUP002,Engine Oil 5W-30 (4L),Fully synthetic motor oil 4L bottle,85,115.0
+PRT002,SUP002,Engine Oil 10W-40 (4L),Semi-synthetic motor oil 4L bottle,90,82.0
+PRT003,SUP008,Oil Filter Standard,Spin-on oil filter for sedans,140,18.0
+PRT004,SUP008,Air Filter Element,Engine intake air filter,75,28.0
+PRT005,SUP008,Cabin AC Filter,Activated carbon cabin air filter,65,32.0
+PRT006,SUP004,Front Brake Pad Set,Ceramic front brake pads (pair),50,95.0
+PRT007,SUP004,Rear Brake Pad Set,Ceramic rear brake pads (pair),40,85.0
+PRT008,SUP004,Brake Fluid DOT4 (1L),High-temp synthetic brake fluid,60,26.0
+PRT009,SUP006,Car Battery NS60L MF,12V maintenance-free battery,25,210.0
+PRT010,SUP006,Car Battery DIN55 MF,12V European spec MF battery,20,290.0
+PRT011,SUP001,Spark Plug Iridium (Set of 4),Long-life iridium spark plugs,45,110.0
+PRT012,SUP001,Timing Belt Kit,Timing belt with tensioner and bearing,18,240.0
+PRT013,SUP001,Serpentine Drive Belt,Multi-rib alternator/AC belt,35,55.0
+PRT014,SUP001,Radiator Coolant (4L),Premixed long-life green coolant,55,42.0
+PRT015,SUP003,Tyre 195/55R15,All-season passenger car tyre,40,185.0
+PRT016,SUP003,Tyre 215/55R17,SUV/sedan touring tyre,32,310.0
+PRT017,SUP003,Wheel Alignment Shim,Camber adjustment shim pack,60,15.0
+PRT018,SUP005,Lower Arm Assembly,Front suspension lower control arm,22,165.0
+PRT019,SUP005,Shock Absorber Front,Gas-charged front strut absorber,24,195.0
+PRT020,SUP005,Wiper Blade Pair 22/16,Silicone frameless wiper blades,70,38.0
+PRT021,SUP007,AC Compressor Oil & Gas,R134a refrigerant recharge kit,50,48.0
+PRT022,SUP007,Alternator Assembly,12V 90A replacement alternator,12,380.0
+PRT023,SUP007,Starter Motor,Reconditioned 12V starter motor,14,295.0
+PRT024,SUP004,Clutch Plate Kit,"Clutch disc, cover, and release bearing",15,340.0
+PRT025,SUP002,ATF Transmission Fluid (4L),Automatic transmission fluid,48,128.0

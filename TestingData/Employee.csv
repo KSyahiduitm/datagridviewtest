@@ -1,0 +1,21 @@
+EmployeeID,EmployeeRole,EmployeeDepartment,EmployeeIC,EmployeeDOB,EmployeeLName,EmployeeFName,EmployeeStartDate,EmployeeKPI,EmployeeAddress,EmployeeStatus,EmployeePhone
+EMP001,Workshop Supervisor,Workshop,940505-05-4657,1994-05-05,Abdullah,Lee,2019-05-21,99% job completion on schedule; zero safety incidents,"No 18, Jalan Ipoh, 47400 Petaling Jaya, Selangor",Full-Time,018-8589935
+EMP002,Senior Mechanic,Workshop,811213-01-2535,1981-12-13,Raju,Michelle,2018-01-17,Specialist in engine overhauls; 96% first-time fix rate,"No 28, Jalan Tun Razak, 40150 Shah Alam, Selangor",Full-Time,017-3039928
+EMP003,Senior Mechanic,Workshop,890529-06-1106,1989-05-29,Chong,Zul,2020-10-28,Diagnostic expert; trains junior mechanics,"No 98, Jalan Cheras, 47500 Subang Jaya, Selangor",Full-Time,018-5326574
+EMP004,Mechanic,Workshop,860326-02-2519,1986-03-26,Lim,Rajesh,2021-06-22,Consistent turnaround on brake and suspension jobs,"No 49, Jalan Bukit Rahman Putra 3, 47100 Puchong, Selangor",Full-Time,019-4525333
+EMP005,Mechanic,Workshop,980206-14-3045,1998-02-06,Mansor,Nurul,2021-08-24,Strong electrical and AC troubleshooting skills,"No 119, Jalan Klang Lama, 47400 Petaling Jaya, Selangor",Full-Time,017-4006925
+EMP006,Mechanic,Workshop,921212-01-4733,1992-12-12,Othman,Aiman,2022-02-05,Reliable on routine servicing and alignments,"No 99, Jalan Ampang, 47400 Petaling Jaya, Selangor",Full-Time,019-3382654
+EMP007,Mechanic,Workshop,880710-07-3664,1988-07-10,Chong,Wei,2022-11-22,Fast turnaround on tyre and battery replacements,"No 48, Jalan Puchong 2, 41050 Klang, Selangor",Full-Time,018-3732169
+EMP008,Mechanic,Workshop,930830-04-8573,1993-08-30,Goh,Priya,2023-05-06,Good customer vehicle care and cleanliness,"No 49, Jalan Ampang, 41050 Klang, Selangor",Full-Time,018-4321916
+EMP009,Mechanic,Workshop,850219-08-5386,1985-02-19,Teoh,Nurul,2024-06-10,Covers peak weekend and afternoon bays,"No 9, Jalan Tun Razak, 47100 Puchong, Selangor",Part-Time,013-7719179
+EMP010,Mechanic,Workshop,881115-04-5040,1988-11-15,Ibrahim,Nadia,2024-05-15,Assists with transmission and clutch repairs,"No 96, Persiaran Perdana, 47000 Sungai Buloh, Selangor",Part-Time,018-6988019
+EMP011,Junior Mechanic,Workshop,050410-04-9348,2005-04-10,Nair,Chong,2026-04-23,Completing automotive diploma internship; fast learner,"No 64, Jalan Bukit Rahman Putra 3, 40150 Shah Alam, Selangor",Intern,019-2123504
+EMP012,Junior Mechanic,Workshop,050709-08-2040,2005-07-09,Teoh,Priya,2026-12-15,Assists senior mechanics with oil changes and inspections,"No 50, Jalan Klang Lama, 43200 Cheras, Selangor",Intern,017-3571188
+EMP013,Mechanic,Workshop,950404-06-6573,1995-04-04,Kamaruddin,Lee,2022-10-02,Dismissed due to repeated unexcused absences,"No 15, Jalan Ampang, 50450 Kuala Lumpur, Wilayah Persekutuan",Dismissed,013-5641053
+EMP014,Mechanic,Workshop,960312-14-2743,1996-03-12,Ong,Mei,2023-04-02,Dismissed for failing quality inspection protocol,"No 112, Jalan Meru, 47000 Sungai Buloh, Selangor",Dismissed,019-7549317
+EMP015,Mechanic,Workshop,930828-04-9837,1993-08-28,Ibrahim,Aiman,2023-07-11,Specializes in hybrid and continental diagnostics,"No 100, Jalan Bangsar, 40150 Shah Alam, Selangor",Full-Time,017-4319005
+EMP016,Service Advisor,Workshop,800608-06-4923,1980-06-08,Pillai,Lee,2021-07-05,High customer satisfaction score (4.8/5),"No 8, Jalan Tun Razak, 47400 Petaling Jaya, Selangor",Full-Time,012-8498962
+EMP017,Finance Manager,Finance,980420-04-3103,1998-04-20,Alias,Tan,2019-09-30,Maintains 100% monthly reconciliation accuracy,"No 85, Jalan Shah Alam 5, 47500 Subang Jaya, Selangor",Full-Time,014-6407932
+EMP018,Accountant,Finance,841001-05-6107,1984-10-01,Alias,Hana,2022-12-20,Manages AP/AR ledgers and supplier payments,"No 52, Jalan Meru, 47100 Puchong, Selangor",Full-Time,016-6298397
+EMP019,Accounts Clerk,Finance,820918-07-1344,1982-09-18,Wong,Hafiz,2025-02-02,Handles billing entry and invoice filing,"No 76, Persiaran Perdana, 41050 Klang, Selangor",Part-Time,017-3251117
+EMP020,Finance Intern,Finance,020526-01-6413,2002-05-26,Wong,Siti,2026-02-04,Assists with data entry and receipt matching,"No 10, Persiaran Perdana, 41050 Klang, Selangor",Intern,014-7858953

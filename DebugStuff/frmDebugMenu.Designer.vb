@@ -71,12 +71,14 @@ Partial Class frmDebugMenu
         ' 
         ' btnDeleteEverything
         ' 
+        btnDeleteEverything.BackColor = Color.LightCoral
+        btnDeleteEverything.ForeColor = Color.Navy
         btnDeleteEverything.Location = New Point(7, 391)
         btnDeleteEverything.Name = "btnDeleteEverything"
         btnDeleteEverything.Size = New Size(100, 47)
         btnDeleteEverything.TabIndex = 7
         btnDeleteEverything.Text = "DELETE EVERYTHING"
-        btnDeleteEverything.UseVisualStyleBackColor = True
+        btnDeleteEverything.UseVisualStyleBackColor = False
         ' 
         ' btnLoadData
         ' 

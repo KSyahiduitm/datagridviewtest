@@ -91,7 +91,7 @@ ORDER BY c.column_Column;", conn) ' this returns all colums row, by row, for the
     End Sub
 
     Public Function GetAggregateData(entity As String, aggregateFunction As String, columnName As String, conditions As String) As Object
-        MessageBox.Show("Entity : " & entity & System.Environment.NewLine & "Column Name : " & columnName & System.Environment.NewLine & "Conditions : " & conditions)
+        'MessageBox.Show("Entity : " & entity & System.Environment.NewLine & "Column Name : " & columnName & System.Environment.NewLine & "Conditions : " & conditions)
 
         Using conn As New SqlConnection(ConnStr)
             conn.Open()

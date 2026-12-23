@@ -1,0 +1,41 @@
+CustomerID,CustomerName,CustomerAddress,CustomerDOB,CustomerEmail
+CUST001,Nadia Othman,"No 90, Jalan Klang Lama, 47000 Sungai Buloh, Selangor",1978-08-23,nadia.othman1@email.com
+CUST002,Khairul Goh,"No 57, Jalan Bukit Rahman Putra 3, 40150 Shah Alam, Selangor",1987-02-25,khairul.goh2@email.com
+CUST003,Ravi Mansor,"No 78, Jalan Ampang, 40150 Shah Alam, Selangor",1979-06-17,ravi.mansor3@email.com
+CUST004,Lim Wong,"No 108, Jalan Kepong, 40150 Shah Alam, Selangor",1995-04-01,lim.wong4@email.com
+CUST005,Wei Yusof,"No 98, Jalan Cheras, 47500 Subang Jaya, Selangor",1966-10-22,wei.yusof5@email.com
+CUST006,Syafiq Ong,"No 57, Jalan Bangsar, 47000 Sungai Buloh, Selangor",1994-03-24,syafiq.ong6@email.com
+CUST007,Kavitha Yusof,"No 82, Jalan Kepong, 43200 Cheras, Selangor",1984-07-21,kavitha.yusof7@email.com
+CUST008,Lim Ng,"No 53, Jalan Puchong 2, 47100 Puchong, Selangor",1980-08-10,lim.ng8@email.com
+CUST009,Wong Sim,"No 43, Jalan Klang Lama, 43200 Cheras, Selangor",1972-03-19,wong.sim9@email.com
+CUST010,Jie Kamaruddin,"No 105, Jalan Cheras, 40150 Shah Alam, Selangor",1982-12-19,jie.kamaruddin10@email.com
+CUST011,Nadia Ismail,"No 33, Jalan Puchong 2, 47400 Petaling Jaya, Selangor",1979-02-10,nadia.ismail11@email.com
+CUST012,Chong Sim,"No 106, Jalan Saujana Utama 1, 43200 Cheras, Selangor",1988-02-01,chong.sim12@email.com
+CUST013,Ng Rahman,"No 67, Jalan Puchong 2, 43200 Cheras, Selangor",1973-06-01,ng.rahman13@email.com
+CUST014,Deepak Alias,"No 27, Jalan Ampang, 47500 Subang Jaya, Selangor",1967-04-26,deepak.alias14@email.com
+CUST015,Jie Chong,"No 63, Jalan Bukit Rahman Putra 3, 40150 Shah Alam, Selangor",1996-04-28,jie.chong15@email.com
+CUST016,Suresh Teoh,"No 91, Jalan SS15/4, 47000 Sungai Buloh, Selangor",1975-09-26,suresh.teoh16@email.com
+CUST017,Bryan Abdullah,"No 53, Jalan Bukit Rahman Putra 3, 41050 Klang, Selangor",1989-10-10,bryan.abdullah17@email.com
+CUST018,Lee Chong,"No 83, Jalan Kepong, 47500 Subang Jaya, Selangor",1970-04-09,lee.chong18@email.com
+CUST019,Irfan Pillai,"No 38, Persiaran Perdana, 47000 Sungai Buloh, Selangor",1997-02-22,irfan.pillai19@email.com
+CUST020,Ng Koh,"No 61, Jalan Tun Razak, 43200 Cheras, Selangor",1986-08-24,ng.koh20@email.com
+CUST021,Bryan Ibrahim,"No 25, Jalan Bangsar, 47500 Subang Jaya, Selangor",1982-03-17,bryan.ibrahim21@email.com
+CUST022,Tan Lee,"No 102, Jalan Kepong, 50450 Kuala Lumpur, Wilayah Persekutuan",1999-08-30,tan.lee22@email.com
+CUST023,Sarah Pillai,"No 65, Jalan Ampang, 40150 Shah Alam, Selangor",2000-05-02,sarah.pillai23@email.com
+CUST024,Jie Mansor,"No 108, Jalan Kebun, 43200 Cheras, Selangor",1978-05-24,jie.mansor24@email.com
+CUST025,Rajesh Chong,"No 62, Jalan Puchong 2, 47100 Puchong, Selangor",1989-02-28,rajesh.chong25@email.com
+CUST026,Bryan Alias,"No 49, Jalan Shah Alam 5, 47100 Puchong, Selangor",1989-05-18,bryan.alias26@email.com
+CUST027,Aiman Othman,"No 74, Jalan Klang Lama, 41050 Klang, Selangor",1975-09-18,aiman.othman27@email.com
+CUST028,Ng Rahman,"No 96, Jalan Shah Alam 5, 50450 Kuala Lumpur, Wilayah Persekutuan",1979-04-11,ng.rahman28@email.com
+CUST029,Aisyah Kamaruddin,"No 106, Jalan Meru, 47500 Subang Jaya, Selangor",2000-07-18,aisyah.kamaruddin29@email.com
+CUST030,Irfan Rahman,"No 65, Jalan Kebun, 47100 Puchong, Selangor",1970-08-31,irfan.rahman30@email.com
+CUST031,Wong Sim,"No 57, Jalan Bukit Rahman Putra 3, 43200 Cheras, Selangor",2002-11-28,wong.sim31@email.com
+CUST032,Ahmad Mansor,"No 53, Jalan Kepong, 47500 Subang Jaya, Selangor",1971-06-20,ahmad.mansor32@email.com
+CUST033,Tan Ng,"No 34, Jalan Puchong 2, 50450 Kuala Lumpur, Wilayah Persekutuan",2000-01-22,tan.ng33@email.com
+CUST034,Lim Sim,"No 110, Jalan Meru, 50450 Kuala Lumpur, Wilayah Persekutuan",1979-09-28,lim.sim34@email.com
+CUST035,Daniel Razak,"No 114, Jalan Cheras, 43200 Cheras, Selangor",1997-03-29,daniel.razak35@email.com
+CUST036,Hana Rahman,"No 9, Jalan Tun Razak, 47000 Sungai Buloh, Selangor",1992-09-12,hana.rahman36@email.com
+CUST037,Zul Mansor,"No 56, Jalan Bukit Rahman Putra 3, 47400 Petaling Jaya, Selangor",1969-01-20,zul.mansor37@email.com
+CUST038,Deepak Tan,"No 39, Jalan Bangsar, 40150 Shah Alam, Selangor",1996-02-18,deepak.tan38@email.com
+CUST039,Nurul Subramaniam,"No 8, Jalan Ampang, 47100 Puchong, Selangor",2000-09-18,nurul.subramaniam39@email.com
+CUST040,Amir Raju,"No 32, Persiaran Perdana, 50450 Kuala Lumpur, Wilayah Persekutuan",1971-07-14,amir.raju40@email.com

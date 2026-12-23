@@ -112,11 +112,19 @@ Public Class frmDebugMenu
     End Sub
 
     Private Sub btnDeleteEverything_Click(sender As Object, e As EventArgs) Handles btnDeleteEverything.Click
-        DeleteData()
+        Dim result As DialogResult = MessageBox.Show("This will delete all data in the database. Are you sure?", "Confirm Delete", MessageBoxButtons.YesNo, MessageBoxIcon.Warning)
+        If result = DialogResult.Yes Then
+            DeleteData()
+        End If
     End Sub
 
     Private Sub btnLoadData_Click(sender As Object, e As EventArgs) Handles btnLoadData.Click
-        DbDebugSetup.InitTestDatabase()
+        Dim result As DialogResult = MessageBox.Show("Load data? Have you deleted the preexisting data first? If not, please delete the data first to avoid primary key conflicts.", "Confirm Load", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Information)
+        If result = DialogResult.Yes Then
+            DbDebugSetup.InitTestDatabase()
+        ElseIf result = DialogResult.No Then
+            MessageBox.Show("Please delete the data first to avoid primary key conflicts.", "Action Required", MessageBoxButtons.OK, MessageBoxIcon.Information)
+        End If
     End Sub
 
     Private Sub btnGoToDebugMenu_Click(sender As Object, e As EventArgs) Handles btnGoToDebugMenu.Click
