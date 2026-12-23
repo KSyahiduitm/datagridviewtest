@@ -10,17 +10,21 @@ CREATE TABLE [dbo].[Supplier] (
 GO
 
 CREATE TABLE [dbo].[Employee] (
-    [EmployeeID]         varchar(50)  NOT NULL,
-    [EmployeeRole]       varchar(50)  NOT NULL,
-    [EmployeeDepartment] varchar(50)  NOT NULL,
-    [EmployeeIC]         varchar(20)  NOT NULL,
-    [EmployeeDOB]        date         NOT NULL,
-    [EmployeeLName]      varchar(100) NOT NULL,
-    [EmployeeFName]      varchar(100) NOT NULL,
-    [EmployeeStartDate]  date         NOT NULL,
-    [EmployeeKPI]        varchar(MAX) NULL,
-    [EmployeeAddress]    varchar(255) NULL,
-    CONSTRAINT [PK_Employee] PRIMARY KEY ([EmployeeID])
+    [EmployeeID]         VARCHAR (50)  NOT NULL,
+    [EmployeeRole]       VARCHAR (50)  NOT NULL,
+    [EmployeeDepartment] VARCHAR (50)  NOT NULL,
+    [EmployeeIC]         VARCHAR (20)  NOT NULL,
+    [EmployeeDOB]        DATE          NOT NULL,
+    [EmployeeLName]      VARCHAR (100) NOT NULL,
+    [EmployeeFName]      VARCHAR (100) NOT NULL,
+    [EmployeeStartDate]  DATE          NOT NULL,
+    [EmployeeKPI]        VARCHAR (MAX) NULL,
+    [EmployeeAddress]    VARCHAR (255) NULL,
+    [EmployeeStatus]     VARCHAR (20)  NOT NULL CONSTRAINT [DF_Employee_EmployeeStatus] DEFAULT ('full-time'),
+    [EmployeeEmail]      VARCHAR (100) NULL,
+    [EmployeePhone]      VARCHAR (20)  NOT NULL,
+    CONSTRAINT [PK_Employee] PRIMARY KEY CLUSTERED ([EmployeeID] ASC),
+    CONSTRAINT [CK_Employee_EmployeeStatus] CHECK ([EmployeeStatus] IN ('intern', 'part-time', 'full-time', 'dismissed'))
 );
 GO
 

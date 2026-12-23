@@ -2,7 +2,7 @@
 Imports Microsoft.Data.SqlClient ' Use System.Data.SqlClient if on .NET Framework
 Imports Microsoft.VisualBasic.FileIO
 
-Module DataLoader
+Module DebugDataLoader
 
     Dim frmDebug As Form
     Dim label As Label

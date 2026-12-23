@@ -1,5 +1,5 @@
 ﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
-Partial Class DebugMenu
+Partial Class frmDebugMenu
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
@@ -28,6 +28,7 @@ Partial Class DebugMenu
         lstEntities = New ListBox()
         btnDeleteEverything = New Button()
         btnLoadData = New Button()
+        btnGoToDebugMenu = New Button()
         Panel1.SuspendLayout()
         SuspendLayout()
         ' 
@@ -85,11 +86,21 @@ Partial Class DebugMenu
         btnLoadData.Text = "Load Data"
         btnLoadData.UseVisualStyleBackColor = True
         ' 
+        ' btnGoToDebugMenu
+        ' 
+        btnGoToDebugMenu.Location = New Point(32, 244)
+        btnGoToDebugMenu.Name = "btnGoToDebugMenu"
+        btnGoToDebugMenu.Size = New Size(94, 43)
+        btnGoToDebugMenu.TabIndex = 9
+        btnGoToDebugMenu.Text = "Go to debug dgv"
+        btnGoToDebugMenu.UseVisualStyleBackColor = True
+        ' 
         ' DebugMenu
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(btnGoToDebugMenu)
         Controls.Add(btnLoadData)
         Controls.Add(btnDeleteEverything)
         Controls.Add(lstEntities)
@@ -107,4 +118,5 @@ Partial Class DebugMenu
     Friend WithEvents lstEntities As ListBox
     Friend WithEvents btnDeleteEverything As Button
     Friend WithEvents btnLoadData As Button
+    Friend WithEvents btnGoToDebugMenu As Button
 End Class

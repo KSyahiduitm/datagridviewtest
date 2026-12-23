@@ -1,11 +1,11 @@
-EmployeeID,EmployeeRole,EmployeeDepartment,EmployeeIC,EmployeeDOB,EmployeeLName,EmployeeFName,EmployeeStartDate,EmployeeKPI,EmployeeAddress
-EMP001,Manager,Management,850112-10-5123,1985-01-12,Ahmad,Razak,2019-03-01,Oversees daily operations,"12 Jalan Anggerik, Shah Alam"
-EMP002,Mechanic,Workshop,900425-10-6234,1990-04-25,Tan,Wei Ming,2020-06-15,Engine & transmission specialist,"45 Jalan Kenanga, Klang"
-EMP003,Mechanic,Workshop,920814-14-5345,1992-08-14,Subramaniam,Rajesh,2021-01-10,Brakes & suspension specialist,"8 Jalan Melati, Petaling Jaya"
-EMP004,Mechanic,Workshop,950303-10-7456,1995-03-03,Ismail,Hafiz,2022-02-01,Electrical & diagnostics,"23 Jalan Mawar, Subang Jaya"
-EMP005,Mechanic,Workshop,970719-08-8567,1997-07-19,Lim,Choon Kit,2023-05-01,General service & tyres,"67 Jalan Teratai, Shah Alam"
-EMP006,Mechanic,Workshop,931128-10-9678,1993-11-28,Zulkifli,Amir,2021-09-12,Air-cond & cooling systems,"19 Jalan Orkid, Puchong"
-EMP007,Receptionist,Front Desk,960506-14-4789,1996-05-06,Aisyah,Nur,2022-04-18,Customer intake & scheduling,"34 Jalan Cempaka, Shah Alam"
-EMP008,Cashier,Billing,980910-10-3890,1998-09-10,Wong,Mei Ling,2023-01-05,Invoicing & payments,"56 Jalan Dahlia, Klang"
-EMP009,Storekeeper,Inventory,940222-10-2901,1994-02-22,Harith,Daniel,2021-11-01,Stock control & suppliers,"78 Jalan Seroja, Subang Jaya"
-EMP010,Admin,Management,891201-14-1012,1989-12-01,Devi,Priya,2020-02-14,HR & payroll records,"90 Jalan Kemboja, Petaling Jaya"
+EmployeeID,EmployeeRole,EmployeeDepartment,EmployeeIC,EmployeeDOB,EmployeeLName,EmployeeFName,EmployeeStartDate,EmployeeKPI,EmployeeAddress,EmployeeStatus,EmployeePhone,EmployeeEmail
+EMP001,Manager,Management,850112-10-5123,1985-01-12,Ahmad,Razak,2019-03-01,Oversees daily operations,"12 Jalan Anggerik, Shah Alam",full-time,012-3456789,razak.ahmad@workshop.com
+EMP002,Mechanic,Workshop,900425-10-6234,1990-04-25,Tan,Wei Ming,2020-06-15,Engine & transmission specialist,"45 Jalan Kenanga, Klang",full-time,016-2345678,weiming.tan@workshop.com
+EMP003,Mechanic,Workshop,920814-14-5345,1992-08-14,Subramaniam,Rajesh,2021-01-10,Brakes & suspension specialist,"8 Jalan Melati, Petaling Jaya",full-time,019-8765432,rajesh.subra@workshop.com
+EMP004,Mechanic,Workshop,950303-10-7456,1995-03-03,Ismail,Hafiz,2022-02-01,Electrical & diagnostics,"23 Jalan Mawar, Subang Jaya",full-time,013-4567890,hafiz.ismail@workshop.com
+EMP005,Mechanic,Workshop,970719-08-8567,1997-07-19,Lim,Choon Kit,2023-05-01,General service & tyres,"67 Jalan Teratai, Shah Alam",intern,017-6543210,choonkit.lim@workshop.com
+EMP006,Mechanic,Workshop,931128-10-9678,1993-11-28,Zulkifli,Amir,2021-09-12,Air-cond & cooling systems,"19 Jalan Orkid, Puchong",dismissed,011-23456789,amir.zulkifli@workshop.com
+EMP007,Receptionist,Front Desk,960506-14-4789,1996-05-06,Aisyah,Nur,2022-04-18,Customer intake & scheduling,"34 Jalan Cempaka, Shah Alam",full-time,014-3216549,nur.aisyah@workshop.com
+EMP008,Cashier,Billing,980910-10-3890,1998-09-10,Wong,Mei Ling,2023-01-05,Invoicing & payments,"56 Jalan Dahlia, Klang",part-time,018-7654321,meiling.wong@workshop.com
+EMP009,Storekeeper,Inventory,940222-10-2901,1994-02-22,Harith,Daniel,2021-11-01,Stock control & suppliers,"78 Jalan Seroja, Subang Jaya",full-time,012-9876543,daniel.harith@workshop.com
+EMP010,Admin,Management,891201-14-1012,1989-12-01,Devi,Priya,2020-02-14,HR & payroll records,"90 Jalan Kemboja, Petaling Jaya",full-time,016-5432109,priya.devi@workshop.com

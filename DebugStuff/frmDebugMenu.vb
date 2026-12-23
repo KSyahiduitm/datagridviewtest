@@ -1,12 +1,12 @@
 ﻿Imports System.Diagnostics.Eventing
 Imports Microsoft.Data.SqlClient
 
-Public Class DebugMenu
+Public Class frmDebugMenu
     Public Shared ReadOnly ConnStr As String =
         "Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\Ku Syahid\Documents\uitm\20264\CSC301\Group Project\MultipageTest\Database\WorkshopDatabase.mdf;Integrated Security=True"
 
     Private Sub DebugMenu_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        DataLoader.setDebugOut(lblDebug)
+        DebugDataLoader.setDebugOut(lblDebug)
         lblDebug.Text = "Debug Menu Loaded" & Environment.NewLine
 
         Using conn As SqlConnection = New SqlConnection(ConnStr)
@@ -23,12 +23,18 @@ Public Class DebugMenu
         End Using
     End Sub
 
+    ' get all the database entities
     Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
         lblDebug.Text = ""
 
+        If (lstEntities.SelectedItem Is Nothing) Then
+            lblDebug.Text = "Please select an entity from the list."
+            Return
+        End If
+
         Using conn As SqlConnection = New SqlConnection(ConnStr)
             conn.Open()
-            Dim sql As String = "SELECT TOP 20 * FROM [dbo].[" & lstEntities.SelectedItem.ToString() & "];"
+            Dim sql As String = "SELECT * FROM [dbo].[" & lstEntities.SelectedItem.ToString() & "];"
             Using cmd As New SqlCommand(sql, conn)
                 Using reader As SqlDataReader = cmd.ExecuteReader()
                     While reader.Read()
@@ -110,6 +116,10 @@ Public Class DebugMenu
     End Sub
 
     Private Sub btnLoadData_Click(sender As Object, e As EventArgs) Handles btnLoadData.Click
-        DbSetup.InitTestDatabase()
+        DbDebugSetup.InitTestDatabase()
+    End Sub
+
+    Private Sub btnGoToDebugMenu_Click(sender As Object, e As EventArgs) Handles btnGoToDebugMenu.Click
+        PageControl.OpenNewPage(frmDebugDGV)
     End Sub
 End Class

@@ -1,7 +1,7 @@
 ﻿Imports System.IO
 Imports Microsoft.Data.SqlClient
 
-Public Class DbSetup
+Public Class DbDebugSetup
     Public Shared ReadOnly ConnStr As String =
         "Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\Ku Syahid\Documents\uitm\20264\CSC301\Group Project\MultipageTest\Database\WorkshopDatabase.mdf;Integrated Security=True"
 
@@ -20,7 +20,7 @@ Public Class DbSetup
             For Each fileName In loadOrder
                 Dim fullPath As String = Path.Combine(assetFolder, fileName & ".csv")
                 If File.Exists(fullPath) Then
-                    DataLoader.SeedAllFromCsv(conn, fullPath)
+                    DebugDataLoader.SeedAllFromCsv(conn, fullPath)
                 End If
             Next
 #End If
