@@ -3,7 +3,7 @@ Imports Microsoft.Data.SqlClient
 
 Public Class DbDebugSetup
     Public Shared ReadOnly ConnStr As String =
-        "Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\Ku Syahid\Documents\uitm\20264\CSC301\Group Project\MultipageTest\Database\WorkshopDatabase.mdf;Integrated Security=True"
+        "Data Source=(LocalDB)\MSSQLLocalDB;Initial Catalog=C:\USERS\KU SYAHID\DOCUMENTS\UITM\20264\CSC301\GROUP PROJECT\MULTIPAGETEST\DATABASE\WORKSHOPDATABASE.MDF;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=False;Application Intent=ReadWrite;Multi Subnet Failover=False;Command Timeout=30"
 
     Public Shared Sub InitTestDatabase()
         Using conn As New SqlConnection(ConnStr)
@@ -47,12 +47,17 @@ Public Class DbDebugSetup
         '"AccountLedger",
         For Each tbl In tables
             Dim sql As String = $"DELETE FROM [dbo].[{tbl}];"
-            Using cmd As New SqlCommand(sql, conn)
-                cmd.ExecuteNonQuery()
-            End Using
+            Try
+                Using cmd As New SqlCommand(sql, conn)
+                    cmd.ExecuteNonQuery()
+                End Using
+            Catch ex As Exception
+                ' this is a debug utility, so we can ignore errors
+                Continue For
+            End Try
         Next
 
-        ' Reset IDENTITY counter on Entry so Folio starts back at 1
+        ''Reset IDENTITY counter on Entry so Folio starts back at 1
         'Using cmd As New SqlCommand("DBCC CHECKIDENT ('[dbo].[Entry]', RESEED, 0);", conn)
         '    cmd.ExecuteNonQuery()
         'End Using

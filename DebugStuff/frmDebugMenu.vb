@@ -120,6 +120,10 @@ Public Class frmDebugMenu
     End Sub
 
     Private Sub btnGoToDebugMenu_Click(sender As Object, e As EventArgs) Handles btnGoToDebugMenu.Click
-        PageControl.OpenNewPage(frmDebugDGV)
+        OpenNewPage(frmDebugDGV)
+    End Sub
+
+    Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
+        OpenNewPage(frmDebugDashboard)
     End Sub
 End Class

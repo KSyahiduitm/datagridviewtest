@@ -1,18 +1,18 @@
-JobID,CarID,Preliminary,PostMortem,Status
-JOB001,CAR001,Routine 10k km service,Replaced engine oil and oil filter,Completed
-JOB002,CAR002,Squeaking noise when braking,Replaced front brake pads and skimmed disc,Completed
-JOB003,CAR003,Weak air-cond and dusty cabin,Replaced cabin filter and topped up coolant,Completed
-JOB004,CAR004,Engine misfire on idle,Replaced 4 iridium spark plugs,Completed
-JOB005,CAR005,Car fails to start in morning,Replaced dead NS60L battery,Completed
-JOB006,CAR006,Front left tyre worn out,Replaced 2 front tyres and balanced,Completed
-JOB007,CAR007,Wipers streaking in rain,Replaced front wiper blades,Completed
-JOB008,CAR008,Major 60k km service,"Oil, filters, ATF fluid, spark plugs",Completed
-JOB009,CAR009,Rough ride over bumps,Replaced front shock absorbers,In Progress
-JOB010,CAR010,Cracked front windshield,Windshield glass replacement in progress,In Progress
-JOB011,CAR011,Engine overheating in traffic,Radiator fan motor faulty - awaiting part,Pending Parts
-JOB012,CAR012,Left side mirror broken,Replaced left mirror assembly,Completed
-JOB013,CAR001,Brake pedal feels soft,Flushed brake fluid DOT 4 and bled lines,Completed
-JOB014,CAR003,Belt squeal on cold start,Replaced alternator serpentine belt,In Progress
-JOB015,CAR004,Left headlight out,Replaced H4 halogen bulb,Completed
-JOB016,CAR006,Rear brake pads low,Replaced rear ceramic brake pads,Completed
-JOB017,CAR008,Routine inspection before roadtrip,"Checked fluids, brakes, tyres",Open
+JobID,CarID,Preliminary,PostMortem,Status,StartDate,EndDate
+JOB001,CAR001,Routine 10k km service,Replaced engine oil and oil filter,Completed,2026-10-02,2026-10-02
+JOB002,CAR002,Squeaking noise when braking,Replaced front brake pads and skimmed disc,Completed,2026-10-05,2026-10-06
+JOB003,CAR003,Weak air-cond and dusty cabin,Replaced cabin filter and topped up coolant,Completed,2026-10-10,2026-10-10
+JOB004,CAR004,Engine misfire on idle,Replaced 4 iridium spark plugs,Completed,2026-10-14,2026-10-15
+JOB005,CAR005,Car fails to start in morning,Replaced dead NS60L battery,Completed,2026-10-18,2026-10-18
+JOB006,CAR006,Front left tyre worn out,Replaced 2 front tyres and balanced,Completed,2026-10-22,2026-10-22
+JOB007,CAR007,Wipers streaking in rain,Replaced front wiper blades,Completed,2026-10-27,2026-10-27
+JOB008,CAR008,Major 60k km service,"Oil, filters, ATF fluid, spark plugs",Completed,2026-11-01,2026-11-02
+JOB009,CAR009,Rough ride over bumps,Replaced front shock absorbers,In Progress,2026-12-20,
+JOB010,CAR010,Cracked front windshield,Windshield glass replacement in progress,In Progress,2026-12-21,
+JOB011,CAR011,Engine overheating in traffic,Radiator fan motor faulty - awaiting part,Pending Parts,2026-12-18,
+JOB012,CAR012,Left side mirror broken,Replaced left mirror assembly,Completed,2026-11-12,2026-11-13
+JOB013,CAR001,Brake pedal feels soft,Flushed brake fluid DOT 4 and bled lines,Completed,2026-11-19,2026-11-19
+JOB014,CAR003,Belt squeal on cold start,Replaced alternator serpentine belt,In Progress,2026-12-22,
+JOB015,CAR004,Left headlight out,Replaced H4 halogen bulb,Completed,2026-11-28,2026-11-28
+JOB016,CAR006,Rear brake pads low,Replaced rear ceramic brake pads,Completed,2026-12-05,2026-12-06
+JOB017,CAR008,Routine inspection before roadtrip,"Checked fluids, brakes, tyres",Open,2026-12-23,

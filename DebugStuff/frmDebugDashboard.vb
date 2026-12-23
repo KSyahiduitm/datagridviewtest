@@ -1,0 +1,12 @@
+﻿Imports System.Runtime.InteropServices.JavaScript.JSType
+
+Public Class frmDebugDashboard
+    Private Sub frmDebugDashboard_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+
+        lblWorkCountLastWeek.Text = "Number Of Jobs This Week" & System.Environment.NewLine & DatabaseManager.GetAggregateData("Job", "COUNT", "JobId", "StartDate >= DATEADD(week, -1, GETDATE())")
+    End Sub
+
+    Private Sub lblWorkCountLastWeek_Click(sender As Object, e As EventArgs) Handles lblWorkCountLastWeek.Click
+
+    End Sub
+End Class

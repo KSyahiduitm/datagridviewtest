@@ -22,39 +22,29 @@ Partial Class frmDebugDGV
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        components = New ComponentModel.Container()
         dgvDebug = New DataGridView()
-        EmployeeBindingSource1 = New BindingSource(components)
-        EmployeeBindingSource = New BindingSource(components)
         TableLayoutPanel1 = New TableLayoutPanel()
         btnGoToDebugMenu = New Button()
+        TableLayoutPanel2 = New TableLayoutPanel()
+        btnStartSearch = New Button()
+        txtSearch = New TextBox()
+        cbxParameter = New ComboBox()
         CType(dgvDebug, ComponentModel.ISupportInitialize).BeginInit()
-        CType(EmployeeBindingSource1, ComponentModel.ISupportInitialize).BeginInit()
-        CType(EmployeeBindingSource, ComponentModel.ISupportInitialize).BeginInit()
         TableLayoutPanel1.SuspendLayout()
+        TableLayoutPanel2.SuspendLayout()
         SuspendLayout()
         ' 
         ' dgvDebug
         ' 
         dgvDebug.AllowUserToAddRows = False
         dgvDebug.AllowUserToDeleteRows = False
-        dgvDebug.AutoGenerateColumns = False
         dgvDebug.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        dgvDebug.DataSource = EmployeeBindingSource1
         dgvDebug.Dock = DockStyle.Fill
-        dgvDebug.Location = New Point(112, 143)
+        dgvDebug.Location = New Point(112, 61)
         dgvDebug.Name = "dgvDebug"
         dgvDebug.ReadOnly = True
-        dgvDebug.Size = New Size(1054, 541)
+        dgvDebug.Size = New Size(1054, 489)
         dgvDebug.TabIndex = 0
-        ' 
-        ' EmployeeBindingSource1
-        ' 
-        EmployeeBindingSource1.DataSource = GetType(Employee)
-        ' 
-        ' EmployeeBindingSource
-        ' 
-        EmployeeBindingSource.DataSource = GetType(Employee)
         ' 
         ' TableLayoutPanel1
         ' 
@@ -64,24 +54,67 @@ Partial Class frmDebugDGV
         TableLayoutPanel1.ColumnStyles.Add(New ColumnStyle(SizeType.Absolute, 96F))
         TableLayoutPanel1.Controls.Add(btnGoToDebugMenu, 0, 2)
         TableLayoutPanel1.Controls.Add(dgvDebug, 1, 1)
+        TableLayoutPanel1.Controls.Add(TableLayoutPanel2, 1, 2)
         TableLayoutPanel1.Dock = DockStyle.Fill
         TableLayoutPanel1.Location = New Point(0, 0)
         TableLayoutPanel1.Name = "TableLayoutPanel1"
         TableLayoutPanel1.RowCount = 3
-        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Percent, 20.3784561F))
-        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Percent, 79.6215439F))
-        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Absolute, 44F))
+        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Percent, 10.488246F))
+        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Percent, 89.51176F))
+        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Absolute, 178F))
         TableLayoutPanel1.Size = New Size(1266, 732)
         TableLayoutPanel1.TabIndex = 1
         ' 
         ' btnGoToDebugMenu
         ' 
-        btnGoToDebugMenu.Location = New Point(3, 690)
+        btnGoToDebugMenu.Location = New Point(3, 556)
         btnGoToDebugMenu.Name = "btnGoToDebugMenu"
         btnGoToDebugMenu.Size = New Size(94, 23)
         btnGoToDebugMenu.TabIndex = 0
         btnGoToDebugMenu.Text = "Go to debug"
         btnGoToDebugMenu.UseVisualStyleBackColor = True
+        ' 
+        ' TableLayoutPanel2
+        ' 
+        TableLayoutPanel2.ColumnCount = 1
+        TableLayoutPanel2.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 100F))
+        TableLayoutPanel2.ColumnStyles.Add(New ColumnStyle(SizeType.Absolute, 20F))
+        TableLayoutPanel2.Controls.Add(btnStartSearch, 0, 2)
+        TableLayoutPanel2.Controls.Add(txtSearch, 0, 1)
+        TableLayoutPanel2.Controls.Add(cbxParameter, 0, 0)
+        TableLayoutPanel2.Location = New Point(112, 556)
+        TableLayoutPanel2.Name = "TableLayoutPanel2"
+        TableLayoutPanel2.RowCount = 3
+        TableLayoutPanel2.RowStyles.Add(New RowStyle(SizeType.Percent, 31.5436249F))
+        TableLayoutPanel2.RowStyles.Add(New RowStyle(SizeType.Percent, 24.1610737F))
+        TableLayoutPanel2.RowStyles.Add(New RowStyle(SizeType.Percent, 44.9664421F))
+        TableLayoutPanel2.Size = New Size(258, 149)
+        TableLayoutPanel2.TabIndex = 4
+        ' 
+        ' btnStartSearch
+        ' 
+        btnStartSearch.Location = New Point(3, 84)
+        btnStartSearch.Name = "btnStartSearch"
+        btnStartSearch.Size = New Size(75, 23)
+        btnStartSearch.TabIndex = 3
+        btnStartSearch.Text = "Search"
+        btnStartSearch.UseVisualStyleBackColor = True
+        ' 
+        ' txtSearch
+        ' 
+        txtSearch.Location = New Point(3, 49)
+        txtSearch.Name = "txtSearch"
+        txtSearch.PlaceholderText = "Search"
+        txtSearch.Size = New Size(194, 23)
+        txtSearch.TabIndex = 1
+        ' 
+        ' cbxParameter
+        ' 
+        cbxParameter.FormattingEnabled = True
+        cbxParameter.Location = New Point(3, 3)
+        cbxParameter.Name = "cbxParameter"
+        cbxParameter.Size = New Size(194, 23)
+        cbxParameter.TabIndex = 4
         ' 
         ' frmDebugDGV
         ' 
@@ -92,15 +125,18 @@ Partial Class frmDebugDGV
         Name = "frmDebugDGV"
         Text = "DebugDGV"
         CType(dgvDebug, ComponentModel.ISupportInitialize).EndInit()
-        CType(EmployeeBindingSource1, ComponentModel.ISupportInitialize).EndInit()
-        CType(EmployeeBindingSource, ComponentModel.ISupportInitialize).EndInit()
         TableLayoutPanel1.ResumeLayout(False)
+        TableLayoutPanel2.ResumeLayout(False)
+        TableLayoutPanel2.PerformLayout()
         ResumeLayout(False)
     End Sub
 
     Friend WithEvents dgvDebug As DataGridView
-    Friend WithEvents EmployeeBindingSource As BindingSource
     Friend WithEvents TableLayoutPanel1 As TableLayoutPanel
     Friend WithEvents btnGoToDebugMenu As Button
-    Friend WithEvents EmployeeBindingSource1 As BindingSource
+    Friend WithEvents txtSearch As TextBox
+    Friend WithEvents ListBox1 As ListBox
+    Friend WithEvents btnStartSearch As Button
+    Friend WithEvents TableLayoutPanel2 As TableLayoutPanel
+    Friend WithEvents cbxParameter As ComboBox
 End Class

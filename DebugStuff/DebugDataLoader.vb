@@ -27,7 +27,7 @@ Module DebugDataLoader
             Dim colList As String = String.Join(", ", headers.Select(Function(h) $"[{h.Trim()}]"))
             Dim paramList As String = String.Join(", ", headers.Select(Function(h, i) $"@p{i}"))
             Dim sql As String = $"INSERT INTO [dbo].[{tableName}] ({colList}) VALUES ({paramList})"
-            label.Text = label.Text & $"Unknown table name derived from file: {tableName}" & Environment.NewLine
+            label.Text = label.Text & $"Current table name {tableName}" & Environment.NewLine
 
             ' 3. Subsequent rows = values
             While Not parser.EndOfData

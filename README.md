@@ -14,3 +14,8 @@
 1. Run app and start from frmDebugMenu
 2. Press delete everything button to clear the database
 3. Press load data button to insert the data into the database
+
+## 4. Test the inserted data
+1. choose a entity from the list
+2. press see data
+3. confirm data is there

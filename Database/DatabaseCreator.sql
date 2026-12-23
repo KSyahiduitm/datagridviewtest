@@ -122,11 +122,13 @@ GO
 -- LEVEL 2
 -- =============================================
 CREATE TABLE [dbo].[Job] (
-    [JobID]       varchar(50)  NOT NULL,
-    [CarID]       varchar(50)  NOT NULL,
-    [Preliminary] varchar(MAX) NULL,
-    [PostMortem]  varchar(MAX) NULL,
-    [Status]      varchar(50)  NOT NULL,
+    [JobID]       VARCHAR (50)  NOT NULL,
+    [CarID]       VARCHAR (50)  NOT NULL,
+    [Preliminary] VARCHAR (MAX) NULL,
+    [PostMortem]  VARCHAR (MAX) NULL,
+    [Status]      VARCHAR (50)  NOT NULL,
+    [StartDate]   DATE          NOT NULL,
+    [EndDate]     DATE          NULL,
     CONSTRAINT [PK_Job] PRIMARY KEY ([JobID]),
     CONSTRAINT [FK_Job_Car] FOREIGN KEY ([CarID]) REFERENCES [dbo].[Car]([CarID])
 );
