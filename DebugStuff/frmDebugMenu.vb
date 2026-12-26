@@ -134,4 +134,8 @@ Public Class frmDebugMenu
     Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
         OpenNewPage(frmDebugDashboard)
     End Sub
+
+    Private Sub Panel1_Paint(sender As Object, e As PaintEventArgs) Handles Panel1.Paint
+
+    End Sub
 End Class

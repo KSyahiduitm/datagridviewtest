@@ -11,11 +11,13 @@ Public Class DbDebugSetup
 #If DEBUG Then
             ClearTables(conn)
 
-            Dim assetFolder As String = "C:\Users\Ku Syahid\Documents\uitm\20264\CSC301\Group Project\MultipageTest\Asset\"
+            Dim assetFolder As String = ".\TestingData\"
             Dim loadOrder As String() = {
-        "Supplier", "Inventory", "Employee", "EmployeeCompensation", "EmployeeAttendance", "EmployeeAuth",
-        "Customer", "Car", "Job", "MechanicJob", "JobBilling", "PartEntry",
-        "ServiceEntry"}
+    "Supplier", "Inventory",
+    "Employee", "EmployeeCompensation", "EmployeeAttendance", "EmployeeAuth",
+    "Customer", "Car", "Job", "MechanicJob", "JobBilling", "PartEntry", "ServiceEntry",
+    "AccountLedger", "AccountEntry"
+}
 
             For Each fileName In loadOrder
                 Dim fullPath As String = Path.Combine(assetFolder, fileName & ".csv")
@@ -30,19 +32,11 @@ Public Class DbDebugSetup
     Private Shared Sub ClearTables(conn As SqlConnection)
         ' Child tables first, parent tables last (respects foreign keys)
         Dim tables As String() = {
-            "PartEntry",
-            "JobBilling",
-            "MechanicJob",
-            "Job",
-            "Car",
-            "Customer",
-            "EmployeeAttendance",
-            "EmployeeCompensation",
-            "Employee",
-            "Inventory",
-            "Supplier"
-        }
-
+    "Supplier", "Inventory",
+    "Employee", "EmployeeCompensation", "EmployeeAttendance", "EmployeeAuth",
+    "Customer", "Car", "Job", "MechanicJob", "JobBilling", "PartEntry", "ServiceEntry",
+    "AccountLedger", "AccountEntry"
+}
         '"Entry",
         '"AccountLedger",
         For Each tbl In tables
