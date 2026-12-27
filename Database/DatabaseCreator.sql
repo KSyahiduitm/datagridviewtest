@@ -108,7 +108,7 @@ CREATE TABLE [dbo].[Car] (
 GO
 
 CREATE TABLE [dbo].[AccountEntry] (
-    [Folio]       bigint         IDENTITY(1,1) NOT NULL,
+    [Folio]       bigint         NOT NULL,
     [AccountCode] varchar(50)    NOT NULL,
     [Particular]  varchar(255)   NOT NULL,
     [Sides]       varchar(10)    NOT NULL,
@@ -169,7 +169,7 @@ CREATE TABLE [dbo].[PartEntry] (
 GO
 
 CREATE TABLE [dbo].[ServiceEntry] (
-    [Folio]       bigint         IDENTITY(1,1) NOT NULL,
+    [Folio]       bigint         NOT NULL,
     [BillingCode] varchar(50)    NOT NULL,
     [Particular]  varchar(255)   NOT NULL,
     [Cost]        decimal(10, 2) NOT NULL,

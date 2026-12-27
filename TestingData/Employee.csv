@@ -1,21 +1,36 @@
 EmployeeID,EmployeeRole,EmployeeDepartment,EmployeeIC,EmployeeDOB,EmployeeLName,EmployeeFName,EmployeeStartDate,EmployeeKPI,EmployeeAddress,EmployeeStatus,EmployeePhone
-EMP001,Workshop Supervisor,Workshop,940505-05-4657,1994-05-05,Abdullah,Lee,2019-05-21,99% job completion on schedule; zero safety incidents,"No 18, Jalan Ipoh, 47400 Petaling Jaya, Selangor",Full-Time,018-8589935
-EMP002,Senior Mechanic,Workshop,811213-01-2535,1981-12-13,Raju,Michelle,2018-01-17,Specialist in engine overhauls; 96% first-time fix rate,"No 28, Jalan Tun Razak, 40150 Shah Alam, Selangor",Full-Time,017-3039928
-EMP003,Senior Mechanic,Workshop,890529-06-1106,1989-05-29,Chong,Zul,2020-10-28,Diagnostic expert; trains junior mechanics,"No 98, Jalan Cheras, 47500 Subang Jaya, Selangor",Full-Time,018-5326574
-EMP004,Mechanic,Workshop,860326-02-2519,1986-03-26,Lim,Rajesh,2021-06-22,Consistent turnaround on brake and suspension jobs,"No 49, Jalan Bukit Rahman Putra 3, 47100 Puchong, Selangor",Full-Time,019-4525333
-EMP005,Mechanic,Workshop,980206-14-3045,1998-02-06,Mansor,Nurul,2021-08-24,Strong electrical and AC troubleshooting skills,"No 119, Jalan Klang Lama, 47400 Petaling Jaya, Selangor",Full-Time,017-4006925
-EMP006,Mechanic,Workshop,921212-01-4733,1992-12-12,Othman,Aiman,2022-02-05,Reliable on routine servicing and alignments,"No 99, Jalan Ampang, 47400 Petaling Jaya, Selangor",Full-Time,019-3382654
-EMP007,Mechanic,Workshop,880710-07-3664,1988-07-10,Chong,Wei,2022-11-22,Fast turnaround on tyre and battery replacements,"No 48, Jalan Puchong 2, 41050 Klang, Selangor",Full-Time,018-3732169
-EMP008,Mechanic,Workshop,930830-04-8573,1993-08-30,Goh,Priya,2023-05-06,Good customer vehicle care and cleanliness,"No 49, Jalan Ampang, 41050 Klang, Selangor",Full-Time,018-4321916
-EMP009,Mechanic,Workshop,850219-08-5386,1985-02-19,Teoh,Nurul,2024-06-10,Covers peak weekend and afternoon bays,"No 9, Jalan Tun Razak, 47100 Puchong, Selangor",Part-Time,013-7719179
-EMP010,Mechanic,Workshop,881115-04-5040,1988-11-15,Ibrahim,Nadia,2024-05-15,Assists with transmission and clutch repairs,"No 96, Persiaran Perdana, 47000 Sungai Buloh, Selangor",Part-Time,018-6988019
-EMP011,Junior Mechanic,Workshop,050410-04-9348,2005-04-10,Nair,Chong,2026-04-23,Completing automotive diploma internship; fast learner,"No 64, Jalan Bukit Rahman Putra 3, 40150 Shah Alam, Selangor",Intern,019-2123504
-EMP012,Junior Mechanic,Workshop,050709-08-2040,2005-07-09,Teoh,Priya,2026-12-15,Assists senior mechanics with oil changes and inspections,"No 50, Jalan Klang Lama, 43200 Cheras, Selangor",Intern,017-3571188
-EMP013,Mechanic,Workshop,950404-06-6573,1995-04-04,Kamaruddin,Lee,2022-10-02,Dismissed due to repeated unexcused absences,"No 15, Jalan Ampang, 50450 Kuala Lumpur, Wilayah Persekutuan",Dismissed,013-5641053
-EMP014,Mechanic,Workshop,960312-14-2743,1996-03-12,Ong,Mei,2023-04-02,Dismissed for failing quality inspection protocol,"No 112, Jalan Meru, 47000 Sungai Buloh, Selangor",Dismissed,019-7549317
-EMP015,Mechanic,Workshop,930828-04-9837,1993-08-28,Ibrahim,Aiman,2023-07-11,Specializes in hybrid and continental diagnostics,"No 100, Jalan Bangsar, 40150 Shah Alam, Selangor",Full-Time,017-4319005
-EMP016,Service Advisor,Workshop,800608-06-4923,1980-06-08,Pillai,Lee,2021-07-05,High customer satisfaction score (4.8/5),"No 8, Jalan Tun Razak, 47400 Petaling Jaya, Selangor",Full-Time,012-8498962
-EMP017,Finance Manager,Finance,980420-04-3103,1998-04-20,Alias,Tan,2019-09-30,Maintains 100% monthly reconciliation accuracy,"No 85, Jalan Shah Alam 5, 47500 Subang Jaya, Selangor",Full-Time,014-6407932
-EMP018,Accountant,Finance,841001-05-6107,1984-10-01,Alias,Hana,2022-12-20,Manages AP/AR ledgers and supplier payments,"No 52, Jalan Meru, 47100 Puchong, Selangor",Full-Time,016-6298397
-EMP019,Accounts Clerk,Finance,820918-07-1344,1982-09-18,Wong,Hafiz,2025-02-02,Handles billing entry and invoice filing,"No 76, Persiaran Perdana, 41050 Klang, Selangor",Part-Time,017-3251117
-EMP020,Finance Intern,Finance,020526-01-6413,2002-05-26,Wong,Siti,2026-02-04,Assists with data entry and receipt matching,"No 10, Persiaran Perdana, 41050 Klang, Selangor",Intern,014-7858953
+EMP001,Junior Mechanic,Workshop,020901-02-4658,2002-09-01,Ong,Daniel,2026-09-20,Seniority Tier 1/20; reliable bay throughput,"No 143, Jalan Klang Lama, 43200 Cheras, Selangor",Intern,019-8918226
+EMP002,Junior Mechanic,Workshop,030507-02-5706,2003-05-07,Zainal,Ahmad,2026-02-11,Seniority Tier 2/20; reliable bay throughput,"No 26, Jalan Shah Alam 5, 40150 Shah Alam, Selangor",Intern,019-8019032
+EMP003,Junior Mechanic,Workshop,930328-06-6696,1993-03-28,Lim,Daniel,2025-07-23,Seniority Tier 3/20; reliable bay throughput,"No 92, Jalan Cheras, 50450 Kuala Lumpur, Wilayah Persekutuan",Part-Time,018-6252250
+EMP004,Junior Mechanic,Workshop,940321-14-5786,1994-03-21,Ismail,Sarah,2025-10-13,Seniority Tier 4/20; reliable bay throughput,"No 74, Jalan Shah Alam 5, 47500 Subang Jaya, Selangor",Part-Time,018-8206062
+EMP005,Junior Mechanic,Workshop,780722-10-7917,1978-07-22,Nair,Jason,2025-07-06,Seniority Tier 5/20; reliable bay throughput,"No 24, Jalan Klang Lama, 43200 Cheras, Selangor",Full-Time,019-2197970
+EMP006,Junior Mechanic,Workshop,890511-10-7523,1989-05-11,Sim,Rachel,2024-11-03,Seniority Tier 6/20; reliable bay throughput,"No 135, Jalan Ampang, 50450 Kuala Lumpur, Wilayah Persekutuan",Full-Time,017-5909404
+EMP007,Mechanic,Workshop,890814-04-1800,1989-08-14,Yusof,Muhammad,2024-04-24,Seniority Tier 7/20; reliable bay throughput,"No 134, Jalan Bangsar, 47400 Petaling Jaya, Selangor",Full-Time,018-7378035
+EMP008,Mechanic,Workshop,880717-02-8484,1988-07-17,Ng,Rajesh,2023-04-28,Seniority Tier 8/20; reliable bay throughput,"No 121, Jalan Ipoh, 47000 Sungai Buloh, Selangor",Full-Time,017-5116040
+EMP009,Mechanic,Workshop,900418-10-7585,1990-04-18,Ong,Hakim,2023-12-24,Seniority Tier 9/20; reliable bay throughput,"No 111, Jalan Tun Razak, 47000 Sungai Buloh, Selangor",Full-Time,019-3751151
+EMP010,Mechanic,Workshop,780929-10-9567,1978-09-29,Razak,Rajesh,2022-11-02,Seniority Tier 10/20; reliable bay throughput,"No 126, Jalan Puchong 2, 41050 Klang, Selangor",Full-Time,014-8098955
+EMP011,Mechanic,Workshop,880619-08-1550,1988-06-19,Alias,Khairul,2022-09-12,Seniority Tier 11/20; reliable bay throughput,"No 75, Jalan Puchong 2, 43200 Cheras, Selangor",Full-Time,019-2008183
+EMP012,Mechanic,Workshop,930618-06-8420,1993-06-18,Teoh,Jason,2021-09-21,Seniority Tier 12/20; reliable bay throughput,"No 47, Jalan Klang Lama, 43200 Cheras, Selangor",Full-Time,012-7645365
+EMP013,Mechanic,Workshop,980405-05-7738,1998-04-05,Nair,Irfan,2021-02-19,Seniority Tier 13/20; reliable bay throughput,"No 38, Jalan Shah Alam 5, 40150 Shah Alam, Selangor",Full-Time,012-1008392
+EMP014,Mechanic,Workshop,910109-05-5060,1991-01-09,Pillai,Hana,2020-02-12,Seniority Tier 14/20; reliable bay throughput,"No 31, Jalan Kebun, 40150 Shah Alam, Selangor",Full-Time,019-6595399
+EMP015,Senior Mechanic,Workshop,921229-04-1084,1992-12-29,Razak,Rachel,2020-07-01,Seniority Tier 15/20; reliable bay throughput,"No 81, Jalan Meru, 43200 Cheras, Selangor",Full-Time,018-8373209
+EMP016,Senior Mechanic,Workshop,900330-04-9269,1990-03-30,Ng,Zul,2019-10-29,Seniority Tier 16/20; reliable bay throughput,"No 75, Jalan Bukit Rahman Putra 3, 50450 Kuala Lumpur, Wilayah Persekutuan",Full-Time,018-2633217
+EMP017,Senior Mechanic,Workshop,950728-08-7396,1995-07-28,Chan,Michelle,2019-09-17,Seniority Tier 17/20; reliable bay throughput,"No 39, Persiaran Perdana, 41050 Klang, Selangor",Full-Time,016-1142738
+EMP018,Senior Mechanic,Workshop,860925-07-1422,1986-09-25,Rahman,Tan,2018-06-27,Seniority Tier 18/20; reliable bay throughput,"No 7, Persiaran Perdana, 43200 Cheras, Selangor",Full-Time,014-7995975
+EMP019,Senior Mechanic,Workshop,880205-10-8644,1988-02-05,Pillai,Daniel,2017-03-04,Seniority Tier 19/20; reliable bay throughput,"No 147, Jalan Kebun, 47500 Subang Jaya, Selangor",Full-Time,013-7059513
+EMP020,Lead Senior Mechanic,Workshop,820823-10-4822,1982-08-23,Zainal,Ravi,2016-06-21,Seniority Tier 20/20; reliable bay throughput,"No 18, Persiaran Perdana, 50450 Kuala Lumpur, Wilayah Persekutuan",Full-Time,012-3003840
+EMP021,Finance Manager,Finance,790106-10-4088,1979-01-06,Goh,Hakim,2018-01-25,Consistent Finance operations and SLA compliance,"No 124, Jalan Ipoh, 40150 Shah Alam, Selangor",Full-Time,013-7619682
+EMP022,Senior Accountant,Finance,821127-04-4047,1982-11-27,Menon,Lina,2020-03-11,Consistent Finance operations and SLA compliance,"No 100, Jalan Ampang, 50450 Kuala Lumpur, Wilayah Persekutuan",Full-Time,017-5242288
+EMP023,Accounts Receivable Clerk,Finance,860806-04-5316,1986-08-06,Tan,Arjun,2022-06-26,Consistent Finance operations and SLA compliance,"No 119, Jalan Shah Alam 5, 50450 Kuala Lumpur, Wilayah Persekutuan",Full-Time,014-5783899
+EMP024,Accounts Payable Clerk,Finance,850422-02-9638,1985-04-22,Ng,Lina,2023-08-16,Consistent Finance operations and SLA compliance,"No 135, Jalan Cheras, 47000 Sungai Buloh, Selangor",Full-Time,019-1964511
+EMP025,Finance Intern,Finance,030419-07-7684,2003-04-19,Ismail,Ahmad,2026-08-21,Consistent Finance operations and SLA compliance,"No 140, Jalan Cheras, 47500 Subang Jaya, Selangor",Intern,012-4603568
+EMP026,IT Manager,IT,851121-14-4547,1985-11-21,Kamaruddin,Bryan,2019-10-21,Consistent IT operations and SLA compliance,"No 29, Jalan Kebun, 47000 Sungai Buloh, Selangor",Full-Time,017-8694513
+EMP027,System Administrator,IT,901013-14-3172,1990-10-13,Yusof,Jie,2021-05-18,Consistent IT operations and SLA compliance,"No 26, Jalan Cheras, 47000 Sungai Buloh, Selangor",Full-Time,012-5463806
+EMP028,IT Support Technician,IT,800518-04-2741,1980-05-18,Rahman,Roslan,2024-07-01,Consistent IT operations and SLA compliance,"No 130, Jalan Puchong 2, 47000 Sungai Buloh, Selangor",Part-Time,017-9572047
+EMP029,HR Manager,HR,840712-06-2030,1984-07-12,Tan,Daniel,2019-05-14,Consistent HR operations and SLA compliance,"No 4, Jalan Klang Lama, 47000 Sungai Buloh, Selangor",Full-Time,016-1151938
+EMP030,HR Executive,HR,800301-02-2537,1980-03-01,Abdullah,Hafiz,2022-06-08,Consistent HR operations and SLA compliance,"No 144, Jalan Kebun, 47100 Puchong, Selangor",Full-Time,014-8988471
+EMP031,Procurement Manager,Procurement,910815-01-7622,1991-08-15,Razak,Faizal,2020-12-31,Consistent Procurement operations and SLA compliance,"No 81, Jalan Kebun, 41050 Klang, Selangor",Full-Time,017-5737981
+EMP032,Procurement Officer,Procurement,991217-07-9212,1999-12-17,Menon,Roslan,2023-03-03,Consistent Procurement operations and SLA compliance,"No 65, Jalan Klang Lama, 47000 Sungai Buloh, Selangor",Full-Time,019-4641944
+EMP033,Inventory Supervisor,Inventory,940630-06-6415,1994-06-30,Raju,Jason,2020-01-13,Consistent Inventory operations and SLA compliance,"No 75, Jalan Ipoh, 47400 Petaling Jaya, Selangor",Full-Time,014-8867826
+EMP034,Inventory Clerk,Inventory,850225-14-6611,1985-02-25,Menon,Michelle,2023-01-11,Consistent Inventory operations and SLA compliance,"No 51, Persiaran Perdana, 40150 Shah Alam, Selangor",Full-Time,018-2153656
+EMP035,Service Advisor,Operations,911119-04-9562,1991-11-19,Hassan,Lee,2021-01-20,Consistent Operations operations and SLA compliance,"No 91, Jalan Kebun, 47000 Sungai Buloh, Selangor",Full-Time,012-5343069

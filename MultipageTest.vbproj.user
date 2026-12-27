@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="DebugStuff\frmDebugDashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DebugStuff\frmDebugDGV.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DebugStuff\frmDebugMenu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmAccounting.Designer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmAccounting.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmEmployee.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmMainMenu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\NewJob.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

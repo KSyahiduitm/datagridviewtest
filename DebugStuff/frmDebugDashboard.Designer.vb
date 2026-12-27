@@ -25,15 +25,17 @@ Partial Class frmDebugDashboard
         lblWorkCountLastWeek = New Label()
         lblDistinctAccLedgerCount = New Label()
         btnGoToDebugMenu = New Button()
+        Panel1 = New Panel()
+        Panel1.SuspendLayout()
         SuspendLayout()
         ' 
         ' lblWorkCountLastWeek
         ' 
         lblWorkCountLastWeek.AutoSize = True
-        lblWorkCountLastWeek.Font = New Font("Segoe UI", 18F)
-        lblWorkCountLastWeek.Location = New Point(12, 9)
+        lblWorkCountLastWeek.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold)
+        lblWorkCountLastWeek.Location = New Point(3, 19)
         lblWorkCountLastWeek.Name = "lblWorkCountLastWeek"
-        lblWorkCountLastWeek.Size = New Size(305, 32)
+        lblWorkCountLastWeek.Size = New Size(177, 17)
         lblWorkCountLastWeek.TabIndex = 0
         lblWorkCountLastWeek.Text = "Number Of Jobs This Week"
         lblWorkCountLastWeek.TextAlign = ContentAlignment.MiddleCenter
@@ -41,10 +43,10 @@ Partial Class frmDebugDashboard
         ' lblDistinctAccLedgerCount
         ' 
         lblDistinctAccLedgerCount.AutoSize = True
-        lblDistinctAccLedgerCount.Font = New Font("Segoe UI", 18F)
-        lblDistinctAccLedgerCount.Location = New Point(323, 9)
+        lblDistinctAccLedgerCount.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold)
+        lblDistinctAccLedgerCount.Location = New Point(186, 19)
         lblDistinctAccLedgerCount.Name = "lblDistinctAccLedgerCount"
-        lblDistinctAccLedgerCount.Size = New Size(278, 32)
+        lblDistinctAccLedgerCount.Size = New Size(162, 17)
         lblDistinctAccLedgerCount.TabIndex = 1
         lblDistinctAccLedgerCount.Text = "Distinct Account Ledgers"
         lblDistinctAccLedgerCount.TextAlign = ContentAlignment.MiddleCenter
@@ -58,21 +60,31 @@ Partial Class frmDebugDashboard
         btnGoToDebugMenu.Text = "Go to debug"
         btnGoToDebugMenu.UseVisualStyleBackColor = True
         ' 
+        ' Panel1
+        ' 
+        Panel1.Controls.Add(lblWorkCountLastWeek)
+        Panel1.Controls.Add(lblDistinctAccLedgerCount)
+        Panel1.Location = New Point(130, 71)
+        Panel1.Name = "Panel1"
+        Panel1.Size = New Size(530, 259)
+        Panel1.TabIndex = 3
+        ' 
         ' frmDebugDashboard
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(Panel1)
         Controls.Add(btnGoToDebugMenu)
-        Controls.Add(lblDistinctAccLedgerCount)
-        Controls.Add(lblWorkCountLastWeek)
         Name = "frmDebugDashboard"
         Text = "frmDashboard"
+        Panel1.ResumeLayout(False)
+        Panel1.PerformLayout()
         ResumeLayout(False)
-        PerformLayout()
     End Sub
 
     Friend WithEvents lblWorkCountLastWeek As Label
     Friend WithEvents lblDistinctAccLedgerCount As Label
     Friend WithEvents btnGoToDebugMenu As Button
+    Friend WithEvents Panel1 As Panel
 End Class

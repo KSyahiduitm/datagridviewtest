@@ -44,7 +44,12 @@ Module DebugDataLoader
                         ' Convert empty strings to SQL NULL so nullable/numeric/date columns don't crash
                         cmd.Parameters.AddWithValue($"@p{i}", If(String.IsNullOrEmpty(val), DBNull.Value, CObj(val)))
                     Next
-                    Dim bruh As Integer = cmd.ExecuteNonQuery()
+                    Try
+                        Dim bruh As Integer = cmd.ExecuteNonQuery()
+                    Catch ex As Exception
+                        My.Application.Log.WriteEntry(Environment.NewLine & $"Entity [{tableName}] " & Environment.NewLine & $"Columns: ({colList})" & Environment.NewLine & $"VALUES ({values}", TraceEventType.Information, 1)
+                        My.Application.Log.WriteException(ex)
+                    End Try
 
                 End Using
             End While

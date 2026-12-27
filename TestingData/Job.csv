@@ -1,81 +1,549 @@
 JobID,CarID,Preliminary,PostMortem,Status,StartDate,EndDate
-JOB001,CAR025,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-12-17,2026-12-19
-JOB002,CAR030,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-12-15,2026-12-18
-JOB003,CAR026,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-12-03,2026-12-03
-JOB004,CAR016,Coolant level dropping; suspected radiator leak,Work in progress,In-Progress,2026-12-23,
-JOB005,CAR006,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-11-26,2026-11-30
-JOB006,CAR050,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-11-15,2026-11-17
-JOB007,CAR017,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-11-29,2026-11-29
-JOB008,CAR049,Tyre tread worn out; needs replacement and alignment,Job terminated by customer prior to completion.,Terminated,2026-11-27,2026-12-01
-JOB009,CAR037,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-11-29,2026-12-04
-JOB010,CAR038,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-12-05,2026-12-06
-JOB011,CAR005,Squeaking noise when braking at low speed,Job terminated by customer prior to completion.,Terminated,2026-11-21,2026-11-21
-JOB012,CAR030,Tyre tread worn out; needs replacement and alignment,Work in progress,In-Progress,2026-12-17,
-JOB013,CAR052,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-12-16,2026-12-16
-JOB014,CAR052,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-11-30,2026-12-05
-JOB015,CAR034,Clutch slipping during acceleration,Job terminated by customer prior to completion.,Terminated,2026-12-16,2026-12-16
-JOB016,CAR024,Difficulty starting engine in the morning,Work in progress,In-Progress,2026-12-13,
-JOB017,CAR022,Squeaking noise when braking at low speed,Job terminated by customer prior to completion.,Terminated,2026-12-17,2026-12-19
-JOB018,CAR017,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-11-23,2026-11-27
-JOB019,CAR009,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-11-20,2026-11-22
-JOB020,CAR033,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-11-20,2026-11-20
-JOB021,CAR013,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-11-01,2026-11-03
-JOB022,CAR039,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-11-29,2026-12-03
-JOB023,CAR027,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-10-30,2026-11-02
-JOB024,CAR020,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-12-07,2026-12-11
-JOB025,CAR011,Engine check light illuminated on dashboard,Work in progress,In-Progress,2026-12-18,
-JOB026,CAR017,"Routine 10,000km engine oil and filter service",Work in progress,In-Progress,2026-12-23,
-JOB027,CAR006,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-11-25,2026-11-30
-JOB028,CAR053,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-11-18,2026-11-21
-JOB029,CAR025,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-11-07,2026-11-11
-JOB030,CAR003,Difficulty starting engine in the morning,Work in progress,In-Progress,2026-12-13,
-JOB031,CAR017,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-10-31,2026-11-05
-JOB032,CAR008,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-11-12,2026-11-15
-JOB033,CAR046,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-11-17,2026-11-22
-JOB034,CAR034,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-11-24,2026-11-26
-JOB035,CAR041,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-11-18,2026-11-18
-JOB036,CAR016,Squeaking noise when braking at low speed,Work in progress,In-Progress,2026-12-21,
-JOB037,CAR009,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-11-04,2026-11-04
-JOB038,CAR041,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-11-19,2026-11-24
-JOB039,CAR003,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-12-04,2026-12-05
-JOB040,CAR050,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-11-29,2026-12-01
-JOB041,CAR012,Front suspension clunking over speed bumps,Work in progress,In-Progress,2026-12-15,
-JOB042,CAR039,Aircond blowing warm air in traffic,Job terminated by customer prior to completion.,Terminated,2026-12-14,2026-12-17
-JOB043,CAR007,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-11-26,2026-11-30
-JOB044,CAR023,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-11-01,2026-11-03
-JOB045,CAR024,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-12-19,2026-12-20
-JOB046,CAR024,Coolant level dropping; suspected radiator leak,Work in progress,In-Progress,2026-12-18,
-JOB047,CAR010,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-12-20,2026-12-22
-JOB048,CAR026,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-12-06,2026-12-09
-JOB049,CAR034,Coolant level dropping; suspected radiator leak,Job terminated by customer prior to completion.,Terminated,2026-12-15,2026-12-17
-JOB050,CAR050,Difficulty starting engine in the morning,Work in progress,In-Progress,2026-12-16,
-JOB051,CAR055,Squeaking noise when braking at low speed,Work in progress,In-Progress,2026-12-13,
-JOB052,CAR036,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-11-04,2026-11-05
-JOB053,CAR033,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-11-16,2026-11-19
-JOB054,CAR024,Clutch slipping during acceleration,Work in progress,In-Progress,2026-12-21,
-JOB055,CAR052,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-11-16,2026-11-19
-JOB056,CAR053,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-11-26,2026-11-29
-JOB057,CAR009,Clutch slipping during acceleration,Job terminated by customer prior to completion.,Terminated,2026-12-10,2026-12-13
-JOB058,CAR009,Coolant level dropping; suspected radiator leak,Job terminated by customer prior to completion.,Terminated,2026-12-02,2026-12-04
-JOB059,CAR008,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-11-07,2026-11-09
-JOB060,CAR034,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-11-23,2026-11-28
-JOB061,CAR038,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-11-24,2026-11-24
-JOB062,CAR042,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-12-14,2026-12-18
-JOB063,CAR042,Difficulty starting engine in the morning,Work in progress,In-Progress,2026-12-22,
-JOB064,CAR029,Coolant level dropping; suspected radiator leak,Work in progress,In-Progress,2026-12-15,
-JOB065,CAR026,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-11-28,2026-12-03
-JOB066,CAR016,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-12-15,2026-12-15
-JOB067,CAR037,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-11-23,2026-11-23
-JOB068,CAR026,Clutch slipping during acceleration,Work in progress,In-Progress,2026-12-15,
-JOB069,CAR035,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-11-26,2026-11-26
-JOB070,CAR026,"Routine 10,000km engine oil and filter service",Job terminated by customer prior to completion.,Terminated,2026-11-08,2026-11-11
-JOB071,CAR036,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-12-19,2026-12-21
-JOB072,CAR007,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-12-04,2026-12-07
-JOB073,CAR003,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-12-18,2026-12-22
-JOB074,CAR040,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-11-29,2026-12-02
-JOB075,CAR053,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-11-28,2026-11-28
-JOB076,CAR039,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-11-10,2026-11-15
-JOB077,CAR011,Clutch slipping during acceleration,Work in progress,In-Progress,2026-12-17,
-JOB078,CAR053,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-12-16,2026-12-21
-JOB079,CAR027,Aircond blowing warm air in traffic,Work in progress,In-Progress,2026-12-13,
-JOB080,CAR043,Front suspension clunking over speed bumps,Job terminated by customer prior to completion.,Terminated,2026-12-03,2026-12-03
+JOB001,CAR277,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-01-31,2026-02-03
+JOB002,CAR370,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-09-01,2026-09-01
+JOB003,CAR326,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-09-10,2026-09-14
+JOB004,CAR105,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-06-30,2026-07-03
+JOB005,CAR089,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-02-05,2026-02-06
+JOB006,CAR339,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-10-24,2026-10-28
+JOB007,CAR099,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-11-26,2026-11-27
+JOB008,CAR078,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-02-10,2026-02-11
+JOB009,CAR099,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-04-01,2026-04-03
+JOB010,CAR031,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-10-20,2026-10-21
+JOB011,CAR197,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-01-07,2026-01-09
+JOB012,CAR376,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-07-26,2026-07-30
+JOB013,CAR294,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-02-06,2026-02-06
+JOB014,CAR268,Tyre tread worn out; needs replacement and alignment,Job terminated by customer prior to completion.,Terminated,2026-05-21,2026-05-21
+JOB015,CAR286,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2025-12-27,2025-12-28
+JOB016,CAR063,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-05-11,2026-05-13
+JOB017,CAR217,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-10-03,2026-10-05
+JOB018,CAR163,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-11-22,2026-11-25
+JOB019,CAR375,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-04-13,2026-04-16
+JOB020,CAR252,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-07-11,2026-07-12
+JOB021,CAR236,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-12-07,2026-12-08
+JOB022,CAR367,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-08-22,2026-08-22
+JOB023,CAR096,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-12-04,2026-12-04
+JOB024,CAR250,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-08-01,2026-08-03
+JOB025,CAR159,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-01-31,2026-01-31
+JOB026,CAR134,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-03-22,2026-03-25
+JOB027,CAR056,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-10-13,2026-10-14
+JOB028,CAR036,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-10-22,2026-10-24
+JOB029,CAR210,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-09-13,2026-09-17
+JOB030,CAR035,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-02-23,2026-02-24
+JOB031,CAR099,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-12-08,2026-12-11
+JOB032,CAR190,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-03-17,2026-03-18
+JOB033,CAR110,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-05-06,2026-05-06
+JOB034,CAR363,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-02-15,2026-02-19
+JOB035,CAR377,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-09-16,2026-09-16
+JOB036,CAR326,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-10-30,2026-10-31
+JOB037,CAR178,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-12-20,2026-12-20
+JOB038,CAR325,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-08-06,2026-08-06
+JOB039,CAR115,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-06-24,2026-06-25
+JOB040,CAR274,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-02-10,2026-02-10
+JOB041,CAR160,Squeaking noise when braking at low speed,Job terminated by customer prior to completion.,Terminated,2026-02-09,2026-02-11
+JOB042,CAR180,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-02-02,2026-02-04
+JOB043,CAR326,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-07-10,2026-07-10
+JOB044,CAR311,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-03-29,2026-03-31
+JOB045,CAR063,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-04-14,2026-04-16
+JOB046,CAR169,Front suspension clunking over speed bumps,Work in progress,In-Progress,2026-12-26,
+JOB047,CAR266,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-07-19,2026-07-22
+JOB048,CAR082,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-11-29,2026-12-02
+JOB049,CAR072,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-06-20,2026-06-20
+JOB050,CAR094,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-03-02,2026-03-04
+JOB051,CAR341,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-04-02,2026-04-06
+JOB052,CAR001,Coolant level dropping; suspected radiator leak,Job terminated by customer prior to completion.,Terminated,2026-03-03,2026-03-04
+JOB053,CAR087,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-09-23,2026-09-27
+JOB054,CAR186,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-10-09,2026-10-11
+JOB055,CAR378,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-08-02,2026-08-05
+JOB056,CAR066,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-10-30,2026-10-31
+JOB057,CAR107,"Routine 10,000km engine oil and filter service",Job terminated by customer prior to completion.,Terminated,2026-11-08,2026-11-09
+JOB058,CAR349,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-05-15,2026-05-15
+JOB059,CAR028,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-11-29,2026-12-01
+JOB060,CAR320,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-11-17,2026-11-17
+JOB061,CAR180,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-07-14,2026-07-17
+JOB062,CAR133,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-12-14,2026-12-14
+JOB063,CAR017,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-02-18,2026-02-19
+JOB064,CAR189,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-02-19,2026-02-21
+JOB065,CAR161,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-06-20,2026-06-24
+JOB066,CAR139,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-01-28,2026-01-28
+JOB067,CAR369,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-07-26,2026-07-26
+JOB068,CAR085,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-08-15,2026-08-19
+JOB069,CAR033,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-04-14,2026-04-16
+JOB070,CAR161,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-01-11,2026-01-12
+JOB071,CAR349,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-10-06,2026-10-07
+JOB072,CAR276,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-05-30,2026-05-31
+JOB073,CAR328,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2025-12-29,2025-12-30
+JOB074,CAR371,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-07-27,2026-07-31
+JOB075,CAR185,Tyre tread worn out; needs replacement and alignment,Job terminated by customer prior to completion.,Terminated,2026-11-23,2026-11-26
+JOB076,CAR003,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-08-18,2026-08-18
+JOB077,CAR237,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-08-26,2026-08-30
+JOB078,CAR380,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-01-20,2026-01-23
+JOB079,CAR079,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-11-28,2026-11-29
+JOB080,CAR269,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-09-24,2026-09-25
+JOB081,CAR304,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-08-01,2026-08-01
+JOB082,CAR177,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-09-17,2026-09-17
+JOB083,CAR175,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-04-25,2026-04-28
+JOB084,CAR169,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-05-14,2026-05-14
+JOB085,CAR091,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-03-01,2026-03-01
+JOB086,CAR211,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-02-11,2026-02-15
+JOB087,CAR179,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-09-26,2026-09-27
+JOB088,CAR049,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-09-23,2026-09-23
+JOB089,CAR360,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-03-05,2026-03-08
+JOB090,CAR035,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-11-27,2026-11-29
+JOB091,CAR018,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-09-29,2026-10-03
+JOB092,CAR328,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-08-10,2026-08-11
+JOB093,CAR086,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-08-20,2026-08-24
+JOB094,CAR278,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2025-12-28,2025-12-29
+JOB095,CAR357,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-05-26,2026-05-30
+JOB096,CAR056,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-04-06,2026-04-09
+JOB097,CAR230,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-11-05,2026-11-09
+JOB098,CAR147,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-04-16,2026-04-19
+JOB099,CAR118,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-04-28,2026-04-29
+JOB100,CAR112,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-02-19,2026-02-22
+JOB101,CAR021,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-11-15,2026-11-19
+JOB102,CAR082,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-07-09,2026-07-11
+JOB103,CAR010,Tyre tread worn out; needs replacement and alignment,Job terminated by customer prior to completion.,Terminated,2026-01-27,2026-01-29
+JOB104,CAR008,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-02-20,2026-02-22
+JOB105,CAR339,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-04-03,2026-04-03
+JOB106,CAR303,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-07-25,2026-07-25
+JOB107,CAR301,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-05-21,2026-05-24
+JOB108,CAR059,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-03-05,2026-03-05
+JOB109,CAR161,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-08-12,2026-08-16
+JOB110,CAR209,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-01-28,2026-01-28
+JOB111,CAR191,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-02-01,2026-02-03
+JOB112,CAR337,Front suspension clunking over speed bumps,Job terminated by customer prior to completion.,Terminated,2026-03-09,2026-03-10
+JOB113,CAR001,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-01-06,2026-01-09
+JOB114,CAR003,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-07-17,2026-07-18
+JOB115,CAR140,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-08-05,2026-08-06
+JOB116,CAR084,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-01-06,2026-01-06
+JOB117,CAR121,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-06-09,2026-06-09
+JOB118,CAR328,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-12-12,2026-12-12
+JOB119,CAR252,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-12-06,2026-12-10
+JOB120,CAR232,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-09-16,2026-09-16
+JOB121,CAR083,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-07-19,2026-07-22
+JOB122,CAR353,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-07-10,2026-07-11
+JOB123,CAR083,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-08-13,2026-08-16
+JOB124,CAR159,Steering vibration above 90 km/h,Job terminated by customer prior to completion.,Terminated,2026-09-25,2026-09-25
+JOB125,CAR194,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-10-23,2026-10-24
+JOB126,CAR335,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-09-16,2026-09-20
+JOB127,CAR117,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-07-27,2026-07-31
+JOB128,CAR245,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-11-29,2026-11-30
+JOB129,CAR139,"Routine 10,000km engine oil and filter service",Work in progress,In-Progress,2026-12-26,
+JOB130,CAR286,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-10-08,2026-10-12
+JOB131,CAR262,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-09-12,2026-09-16
+JOB132,CAR146,Clutch slipping during acceleration,Job terminated by customer prior to completion.,Terminated,2026-02-16,2026-02-18
+JOB133,CAR368,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-10-16,2026-10-19
+JOB134,CAR188,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-10-03,2026-10-03
+JOB135,CAR018,Aircond blowing warm air in traffic,Job terminated by customer prior to completion.,Terminated,2026-10-30,2026-11-02
+JOB136,CAR096,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-06-21,2026-06-24
+JOB137,CAR002,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-11-14,2026-11-17
+JOB138,CAR346,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-09-08,2026-09-11
+JOB139,CAR062,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-08-27,2026-08-28
+JOB140,CAR023,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-10-02,2026-10-04
+JOB141,CAR346,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-10-19,2026-10-20
+JOB142,CAR061,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-04-19,2026-04-21
+JOB143,CAR295,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-02-05,2026-02-07
+JOB144,CAR198,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-01-12,2026-01-16
+JOB145,CAR256,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-11-14,2026-11-15
+JOB146,CAR329,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-07-20,2026-07-20
+JOB147,CAR036,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-04-25,2026-04-29
+JOB148,CAR147,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-08-25,2026-08-25
+JOB149,CAR194,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-11-12,2026-11-15
+JOB150,CAR109,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-09-08,2026-09-12
+JOB151,CAR280,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-01-29,2026-02-01
+JOB152,CAR136,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-10-25,2026-10-27
+JOB153,CAR018,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-07-06,2026-07-07
+JOB154,CAR370,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-09-21,2026-09-23
+JOB155,CAR320,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-10-07,2026-10-08
+JOB156,CAR077,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-03-28,2026-04-01
+JOB157,CAR343,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-02-18,2026-02-19
+JOB158,CAR206,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-07-10,2026-07-12
+JOB159,CAR129,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-02-01,2026-02-01
+JOB160,CAR163,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-11-08,2026-11-10
+JOB161,CAR214,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-02-17,2026-02-19
+JOB162,CAR272,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-01-16,2026-01-20
+JOB163,CAR131,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-06-27,2026-07-01
+JOB164,CAR265,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-11-05,2026-11-08
+JOB165,CAR139,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-11-22,2026-11-22
+JOB166,CAR098,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-03-15,2026-03-16
+JOB167,CAR005,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-08-28,2026-08-30
+JOB168,CAR031,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-10-31,2026-10-31
+JOB169,CAR165,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-05-27,2026-05-29
+JOB170,CAR150,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-02-01,2026-02-04
+JOB171,CAR188,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-11-03,2026-11-03
+JOB172,CAR058,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-12-16,2026-12-20
+JOB173,CAR066,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-12-16,2026-12-17
+JOB174,CAR053,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-11-22,2026-11-22
+JOB175,CAR023,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-08-17,2026-08-18
+JOB176,CAR001,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-06-26,2026-06-26
+JOB177,CAR299,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-05-26,2026-05-27
+JOB178,CAR030,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-05-27,2026-05-28
+JOB179,CAR062,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-08-01,2026-08-03
+JOB180,CAR292,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-02-12,2026-02-13
+JOB181,CAR091,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-11-13,2026-11-17
+JOB182,CAR378,Clutch slipping during acceleration,Job terminated by customer prior to completion.,Terminated,2026-07-09,2026-07-11
+JOB183,CAR042,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-08-12,2026-08-12
+JOB184,CAR184,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-08-25,2026-08-26
+JOB185,CAR024,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-10-31,2026-11-01
+JOB186,CAR186,Front suspension clunking over speed bumps,Job terminated by customer prior to completion.,Terminated,2026-08-30,2026-09-01
+JOB187,CAR373,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-08-14,2026-08-17
+JOB188,CAR237,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-01-01,2026-01-05
+JOB189,CAR074,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-05-06,2026-05-08
+JOB190,CAR113,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-02-28,2026-03-01
+JOB191,CAR274,Aircond blowing warm air in traffic,Job terminated by customer prior to completion.,Terminated,2026-08-01,2026-08-01
+JOB192,CAR376,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-09-20,2026-09-20
+JOB193,CAR281,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-08-04,2026-08-07
+JOB194,CAR201,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-05-03,2026-05-04
+JOB195,CAR027,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-04-29,2026-04-30
+JOB196,CAR023,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-05-30,2026-06-02
+JOB197,CAR332,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-11-09,2026-11-09
+JOB198,CAR322,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-07-30,2026-07-31
+JOB199,CAR123,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-03-09,2026-03-11
+JOB200,CAR012,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-07-17,2026-07-18
+JOB201,CAR101,Front suspension clunking over speed bumps,Job terminated by customer prior to completion.,Terminated,2026-12-13,2026-12-15
+JOB202,CAR193,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-09-15,2026-09-16
+JOB203,CAR206,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-09-30,2026-10-01
+JOB204,CAR232,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-05-16,2026-05-16
+JOB205,CAR033,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-10-04,2026-10-05
+JOB206,CAR012,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-02-11,2026-02-14
+JOB207,CAR281,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-12-24,2026-12-26
+JOB208,CAR177,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-10-05,2026-10-07
+JOB209,CAR110,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-05-13,2026-05-15
+JOB210,CAR175,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-10-25,2026-10-28
+JOB211,CAR350,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-07-29,2026-07-29
+JOB212,CAR107,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-10-09,2026-10-12
+JOB213,CAR190,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-06-19,2026-06-19
+JOB214,CAR038,Tyre tread worn out; needs replacement and alignment,Job terminated by customer prior to completion.,Terminated,2026-06-13,2026-06-16
+JOB215,CAR180,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-01-10,2026-01-11
+JOB216,CAR033,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-05-12,2026-05-14
+JOB217,CAR287,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-06-03,2026-06-06
+JOB218,CAR272,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-11-18,2026-11-22
+JOB219,CAR022,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-09-27,2026-09-30
+JOB220,CAR198,Front suspension clunking over speed bumps,Job terminated by customer prior to completion.,Terminated,2026-09-15,2026-09-16
+JOB221,CAR334,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-03-19,2026-03-21
+JOB222,CAR164,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-11-10,2026-11-10
+JOB223,CAR130,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-10-12,2026-10-14
+JOB224,CAR020,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-05-01,2026-05-03
+JOB225,CAR354,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-01-26,2026-01-27
+JOB226,CAR250,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-02-18,2026-02-21
+JOB227,CAR137,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-08-20,2026-08-20
+JOB228,CAR093,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-09-07,2026-09-10
+JOB229,CAR371,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-12-06,2026-12-06
+JOB230,CAR301,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-09-09,2026-09-11
+JOB231,CAR034,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-12-20,2026-12-24
+JOB232,CAR359,Clutch slipping during acceleration,Job terminated by customer prior to completion.,Terminated,2026-09-17,2026-09-19
+JOB233,CAR327,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-08-19,2026-08-21
+JOB234,CAR251,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-05-04,2026-05-05
+JOB235,CAR014,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-11-02,2026-11-06
+JOB236,CAR137,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-10-29,2026-11-01
+JOB237,CAR095,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-05-08,2026-05-08
+JOB238,CAR356,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-11-16,2026-11-19
+JOB239,CAR034,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-07-22,2026-07-26
+JOB240,CAR053,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-11-03,2026-11-04
+JOB241,CAR152,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-12-06,2026-12-10
+JOB242,CAR152,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-12-08,2026-12-10
+JOB243,CAR319,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-02-08,2026-02-10
+JOB244,CAR168,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-05-20,2026-05-24
+JOB245,CAR123,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-02-13,2026-02-13
+JOB246,CAR291,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-11-27,2026-11-28
+JOB247,CAR234,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-06-29,2026-07-03
+JOB248,CAR155,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-05-01,2026-05-04
+JOB249,CAR181,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-01-13,2026-01-14
+JOB250,CAR215,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-11-19,2026-11-23
+JOB251,CAR348,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-04-19,2026-04-20
+JOB252,CAR062,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-11-08,2026-11-11
+JOB253,CAR129,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-06-03,2026-06-04
+JOB254,CAR316,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-02-08,2026-02-10
+JOB255,CAR017,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-04-14,2026-04-17
+JOB256,CAR157,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-09-09,2026-09-11
+JOB257,CAR092,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-01-22,2026-01-26
+JOB258,CAR144,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-01-08,2026-01-11
+JOB259,CAR365,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-10-20,2026-10-24
+JOB260,CAR091,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-12-24,2026-12-26
+JOB261,CAR318,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-05-19,2026-05-21
+JOB262,CAR031,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-05-08,2026-05-08
+JOB263,CAR365,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-08-23,2026-08-25
+JOB264,CAR173,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-02-22,2026-02-23
+JOB265,CAR348,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-09-07,2026-09-07
+JOB266,CAR014,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-11-15,2026-11-18
+JOB267,CAR276,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-08-01,2026-08-04
+JOB268,CAR221,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-07-21,2026-07-21
+JOB269,CAR182,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-05-26,2026-05-29
+JOB270,CAR030,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-08-05,2026-08-05
+JOB271,CAR300,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2025-12-29,2025-12-31
+JOB272,CAR307,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-10-02,2026-10-02
+JOB273,CAR297,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-08-24,2026-08-27
+JOB274,CAR365,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-08-02,2026-08-03
+JOB275,CAR082,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-10-30,2026-10-30
+JOB276,CAR277,Front suspension clunking over speed bumps,Job terminated by customer prior to completion.,Terminated,2026-02-09,2026-02-10
+JOB277,CAR150,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-07-14,2026-07-14
+JOB278,CAR007,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-11-22,2026-11-23
+JOB279,CAR099,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-03-15,2026-03-15
+JOB280,CAR262,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-02-12,2026-02-14
+JOB281,CAR143,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-12-20,2026-12-21
+JOB282,CAR143,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-10-16,2026-10-20
+JOB283,CAR246,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-07-07,2026-07-08
+JOB284,CAR075,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-07-15,2026-07-15
+JOB285,CAR359,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-07-21,2026-07-21
+JOB286,CAR070,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-12-18,2026-12-19
+JOB287,CAR131,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-02-27,2026-03-02
+JOB288,CAR345,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-07-28,2026-07-28
+JOB289,CAR213,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-11-06,2026-11-06
+JOB290,CAR206,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-04-20,2026-04-21
+JOB291,CAR169,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-12-20,2026-12-21
+JOB292,CAR076,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-12-08,2026-12-08
+JOB293,CAR149,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-09-16,2026-09-17
+JOB294,CAR246,Difficulty starting engine in the morning,Job terminated by customer prior to completion.,Terminated,2026-08-31,2026-09-03
+JOB295,CAR073,Clutch slipping during acceleration,Job terminated by customer prior to completion.,Terminated,2026-03-03,2026-03-05
+JOB296,CAR333,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-03-11,2026-03-12
+JOB297,CAR267,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-07-24,2026-07-27
+JOB298,CAR272,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-04-30,2026-05-03
+JOB299,CAR283,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-03-05,2026-03-06
+JOB300,CAR036,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-07-21,2026-07-25
+JOB301,CAR260,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-03-02,2026-03-06
+JOB302,CAR076,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-06-10,2026-06-10
+JOB303,CAR372,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-07-12,2026-07-15
+JOB304,CAR023,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-08-22,2026-08-25
+JOB305,CAR102,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-08-20,2026-08-22
+JOB306,CAR113,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-06-17,2026-06-18
+JOB307,CAR241,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-03-29,2026-04-01
+JOB308,CAR164,Clutch slipping during acceleration,Job terminated by customer prior to completion.,Terminated,2026-10-03,2026-10-05
+JOB309,CAR378,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-07-04,2026-07-08
+JOB310,CAR205,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-02-12,2026-02-14
+JOB311,CAR365,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-03-22,2026-03-24
+JOB312,CAR104,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-01-28,2026-01-30
+JOB313,CAR021,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-04-06,2026-04-07
+JOB314,CAR079,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-03-31,2026-04-04
+JOB315,CAR200,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-01-24,2026-01-27
+JOB316,CAR039,Front suspension clunking over speed bumps,Job terminated by customer prior to completion.,Terminated,2026-08-28,2026-08-31
+JOB317,CAR019,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-06-13,2026-06-15
+JOB318,CAR223,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-12-06,2026-12-08
+JOB319,CAR326,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-09-06,2026-09-09
+JOB320,CAR130,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-07-25,2026-07-27
+JOB321,CAR107,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-10-08,2026-10-08
+JOB322,CAR118,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-12-06,2026-12-07
+JOB323,CAR192,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-02-08,2026-02-10
+JOB324,CAR219,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-02-08,2026-02-11
+JOB325,CAR367,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-06-23,2026-06-23
+JOB326,CAR341,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-12-15,2026-12-17
+JOB327,CAR056,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-07-28,2026-07-28
+JOB328,CAR140,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-09-19,2026-09-23
+JOB329,CAR063,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-02-20,2026-02-22
+JOB330,CAR118,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-01-31,2026-02-03
+JOB331,CAR116,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-11-23,2026-11-26
+JOB332,CAR005,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-03-27,2026-03-30
+JOB333,CAR298,"Routine 10,000km engine oil and filter service",Job terminated by customer prior to completion.,Terminated,2026-04-07,2026-04-07
+JOB334,CAR179,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-06-12,2026-06-16
+JOB335,CAR110,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-08-03,2026-08-06
+JOB336,CAR300,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-01-31,2026-02-01
+JOB337,CAR043,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-05-10,2026-05-13
+JOB338,CAR082,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-02-25,2026-02-27
+JOB339,CAR015,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-05-10,2026-05-11
+JOB340,CAR222,Tyre tread worn out; needs replacement and alignment,Job terminated by customer prior to completion.,Terminated,2026-08-19,2026-08-21
+JOB341,CAR245,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-02-22,2026-02-24
+JOB342,CAR192,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-08-11,2026-08-14
+JOB343,CAR024,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-11-10,2026-11-13
+JOB344,CAR178,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-03-18,2026-03-19
+JOB345,CAR180,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-10-06,2026-10-07
+JOB346,CAR273,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-03-12,2026-03-14
+JOB347,CAR171,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-03-23,2026-03-27
+JOB348,CAR342,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-10-08,2026-10-11
+JOB349,CAR327,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-01-22,2026-01-23
+JOB350,CAR007,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-05-04,2026-05-05
+JOB351,CAR356,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-02-05,2026-02-08
+JOB352,CAR055,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-01-04,2026-01-07
+JOB353,CAR272,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-05-14,2026-05-17
+JOB354,CAR082,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2025-12-30,2026-01-02
+JOB355,CAR123,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-06-29,2026-07-02
+JOB356,CAR335,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-09-11,2026-09-15
+JOB357,CAR107,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-11-03,2026-11-06
+JOB358,CAR076,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-07-24,2026-07-25
+JOB359,CAR269,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-03-28,2026-03-29
+JOB360,CAR363,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-06-24,2026-06-26
+JOB361,CAR184,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-10-14,2026-10-16
+JOB362,CAR281,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-06-22,2026-06-23
+JOB363,CAR090,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-09-14,2026-09-16
+JOB364,CAR167,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-11-17,2026-11-17
+JOB365,CAR065,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-09-21,2026-09-22
+JOB366,CAR378,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-06-25,2026-06-28
+JOB367,CAR144,"Routine 10,000km engine oil and filter service",Job terminated by customer prior to completion.,Terminated,2026-03-24,2026-03-24
+JOB368,CAR050,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-04-15,2026-04-19
+JOB369,CAR146,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-11-26,2026-11-27
+JOB370,CAR303,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-11-06,2026-11-10
+JOB371,CAR353,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-10-29,2026-10-30
+JOB372,CAR134,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-02-07,2026-02-11
+JOB373,CAR084,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-05-07,2026-05-09
+JOB374,CAR292,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-05-25,2026-05-25
+JOB375,CAR338,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-06-06,2026-06-08
+JOB376,CAR201,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-05-31,2026-05-31
+JOB377,CAR312,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-02-05,2026-02-08
+JOB378,CAR251,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-05-27,2026-05-28
+JOB379,CAR103,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-03-27,2026-03-31
+JOB380,CAR240,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-09-12,2026-09-16
+JOB381,CAR209,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-06-01,2026-06-03
+JOB382,CAR333,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-02-28,2026-03-04
+JOB383,CAR189,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-01-04,2026-01-06
+JOB384,CAR118,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-05-09,2026-05-09
+JOB385,CAR287,Front suspension clunking over speed bumps,Job terminated by customer prior to completion.,Terminated,2026-03-25,2026-03-26
+JOB386,CAR106,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-02-22,2026-02-25
+JOB387,CAR288,Engine check light illuminated on dashboard,Job terminated by customer prior to completion.,Terminated,2026-11-07,2026-11-09
+JOB388,CAR294,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-05-27,2026-05-31
+JOB389,CAR140,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-10-01,2026-10-04
+JOB390,CAR113,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-03-21,2026-03-22
+JOB391,CAR182,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-09-03,2026-09-05
+JOB392,CAR028,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-05-15,2026-05-19
+JOB393,CAR133,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-11-17,2026-11-19
+JOB394,CAR143,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-12-03,2026-12-06
+JOB395,CAR318,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-03-15,2026-03-16
+JOB396,CAR204,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-06-29,2026-07-01
+JOB397,CAR141,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-01-18,2026-01-22
+JOB398,CAR010,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-04-23,2026-04-24
+JOB399,CAR087,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-06-30,2026-07-04
+JOB400,CAR250,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-09-17,2026-09-21
+JOB401,CAR293,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-05-07,2026-05-07
+JOB402,CAR225,"Routine 10,000km engine oil and filter service",Job terminated by customer prior to completion.,Terminated,2026-06-14,2026-06-17
+JOB403,CAR162,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-04-14,2026-04-15
+JOB404,CAR103,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2025-12-28,2026-01-01
+JOB405,CAR221,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-09-14,2026-09-14
+JOB406,CAR342,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-07-13,2026-07-13
+JOB407,CAR374,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-05-10,2026-05-13
+JOB408,CAR081,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-04-03,2026-04-06
+JOB409,CAR310,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-01-29,2026-02-01
+JOB410,CAR298,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-03-29,2026-03-31
+JOB411,CAR092,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-07-21,2026-07-24
+JOB412,CAR216,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-10-12,2026-10-15
+JOB413,CAR236,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-04-13,2026-04-15
+JOB414,CAR030,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-03-26,2026-03-30
+JOB415,CAR311,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-01-06,2026-01-08
+JOB416,CAR300,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-12-04,2026-12-08
+JOB417,CAR022,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-06-16,2026-06-19
+JOB418,CAR016,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-09-10,2026-09-13
+JOB419,CAR242,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-06-18,2026-06-22
+JOB420,CAR073,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-08-30,2026-09-03
+JOB421,CAR100,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-08-11,2026-08-15
+JOB422,CAR018,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-10-31,2026-10-31
+JOB423,CAR366,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-04-14,2026-04-14
+JOB424,CAR323,Aircond blowing warm air in traffic,Job terminated by customer prior to completion.,Terminated,2026-01-10,2026-01-10
+JOB425,CAR105,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-06-21,2026-06-25
+JOB426,CAR089,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-06-06,2026-06-06
+JOB427,CAR355,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-08-03,2026-08-07
+JOB428,CAR185,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-04-23,2026-04-23
+JOB429,CAR250,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-04-11,2026-04-14
+JOB430,CAR270,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-02-17,2026-02-19
+JOB431,CAR305,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-11-16,2026-11-17
+JOB432,CAR334,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-03-09,2026-03-13
+JOB433,CAR079,Engine check light illuminated on dashboard,Job terminated by customer prior to completion.,Terminated,2026-11-12,2026-11-15
+JOB434,CAR276,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-06-10,2026-06-12
+JOB435,CAR349,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-07-02,2026-07-06
+JOB436,CAR292,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-08-11,2026-08-13
+JOB437,CAR304,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-05-07,2026-05-08
+JOB438,CAR200,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-08-14,2026-08-18
+JOB439,CAR299,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-09-15,2026-09-17
+JOB440,CAR310,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-02-09,2026-02-09
+JOB441,CAR366,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-09-30,2026-10-02
+JOB442,CAR126,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-09-21,2026-09-24
+JOB443,CAR306,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-04-17,2026-04-18
+JOB444,CAR258,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-12-12,2026-12-14
+JOB445,CAR275,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-06-26,2026-06-30
+JOB446,CAR376,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-06-23,2026-06-26
+JOB447,CAR157,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-11-06,2026-11-08
+JOB448,CAR075,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-07-16,2026-07-19
+JOB449,CAR118,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-09-11,2026-09-14
+JOB450,CAR002,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-04-19,2026-04-22
+JOB451,CAR186,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-03-14,2026-03-15
+JOB452,CAR354,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-01-26,2026-01-26
+JOB453,CAR308,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-12-06,2026-12-07
+JOB454,CAR230,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-05-12,2026-05-14
+JOB455,CAR314,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-08-16,2026-08-17
+JOB456,CAR175,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-11-21,2026-11-22
+JOB457,CAR325,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-09-23,2026-09-24
+JOB458,CAR164,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-12-08,2026-12-08
+JOB459,CAR035,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-03-30,2026-03-30
+JOB460,CAR248,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-09-14,2026-09-14
+JOB461,CAR351,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-03-05,2026-03-08
+JOB462,CAR218,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-07-17,2026-07-21
+JOB463,CAR321,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-07-12,2026-07-14
+JOB464,CAR015,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-08-20,2026-08-21
+JOB465,CAR229,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-12-24,2026-12-26
+JOB466,CAR001,Front suspension clunking over speed bumps,Work in progress,In-Progress,2026-12-21,
+JOB467,CAR029,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-03-06,2026-03-07
+JOB468,CAR006,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-06-21,2026-06-24
+JOB469,CAR255,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-04-20,2026-04-23
+JOB470,CAR197,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-08-16,2026-08-18
+JOB471,CAR303,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-09-01,2026-09-03
+JOB472,CAR298,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-01-04,2026-01-05
+JOB473,CAR137,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-01-26,2026-01-28
+JOB474,CAR075,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-02-12,2026-02-13
+JOB475,CAR001,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-06-14,2026-06-16
+JOB476,CAR308,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-09-07,2026-09-09
+JOB477,CAR348,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-08-21,2026-08-21
+JOB478,CAR236,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-10-07,2026-10-11
+JOB479,CAR100,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-01-28,2026-01-29
+JOB480,CAR003,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-02-03,2026-02-07
+JOB481,CAR177,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-07-30,2026-07-31
+JOB482,CAR329,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-08-30,2026-08-31
+JOB483,CAR283,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-08-09,2026-08-10
+JOB484,CAR338,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-12-22,2026-12-25
+JOB485,CAR360,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-05-03,2026-05-07
+JOB486,CAR073,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-06-05,2026-06-07
+JOB487,CAR009,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-02-27,2026-03-02
+JOB488,CAR046,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-05-14,2026-05-18
+JOB489,CAR211,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-07-17,2026-07-17
+JOB490,CAR281,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-09-12,2026-09-14
+JOB491,CAR275,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-04-16,2026-04-17
+JOB492,CAR115,Squeaking noise when braking at low speed,Job terminated by customer prior to completion.,Terminated,2026-05-20,2026-05-20
+JOB493,CAR260,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-07-15,2026-07-18
+JOB494,CAR363,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-02-27,2026-03-02
+JOB495,CAR085,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-03-18,2026-03-22
+JOB496,CAR097,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-04-09,2026-04-11
+JOB497,CAR373,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-03-25,2026-03-25
+JOB498,CAR316,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-04-07,2026-04-08
+JOB499,CAR320,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-08-13,2026-08-16
+JOB500,CAR162,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-09-08,2026-09-10
+JOB501,CAR158,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-08-16,2026-08-16
+JOB502,CAR043,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-02-07,2026-02-07
+JOB503,CAR305,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-07-11,2026-07-14
+JOB504,CAR022,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-03-06,2026-03-06
+JOB505,CAR362,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-02-11,2026-02-13
+JOB506,CAR173,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-02-27,2026-03-01
+JOB507,CAR149,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-08-25,2026-08-26
+JOB508,CAR282,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-04-24,2026-04-26
+JOB509,CAR015,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-05-03,2026-05-07
+JOB510,CAR260,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-08-09,2026-08-10
+JOB511,CAR283,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-01-07,2026-01-10
+JOB512,CAR236,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-03-15,2026-03-15
+JOB513,CAR071,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-03-02,2026-03-04
+JOB514,CAR333,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-04-18,2026-04-20
+JOB515,CAR128,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-02-28,2026-03-01
+JOB516,CAR345,Aircond blowing warm air in traffic,Recharged R134a refrigerant and replaced cabin AC filter.,Completed,2026-07-28,2026-08-01
+JOB517,CAR243,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-11-02,2026-11-05
+JOB518,CAR151,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-05-23,2026-05-26
+JOB519,CAR353,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-12-05,2026-12-06
+JOB520,CAR164,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-07-09,2026-07-11
+JOB521,CAR207,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-06-19,2026-06-23
+JOB522,CAR144,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-09-20,2026-09-23
+JOB523,CAR237,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-08-02,2026-08-02
+JOB524,CAR194,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-01-18,2026-01-21
+JOB525,CAR186,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-06-19,2026-06-21
+JOB526,CAR311,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-07-30,2026-08-02
+JOB527,CAR373,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-07-29,2026-07-31
+JOB528,CAR155,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-02-12,2026-02-12
+JOB529,CAR115,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-12-11,2026-12-12
+JOB530,CAR153,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-11-29,2026-12-03
+JOB531,CAR269,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-07-05,2026-07-07
+JOB532,CAR082,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-01-26,2026-01-29
+JOB533,CAR331,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-04-18,2026-04-18
+JOB534,CAR020,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-09-19,2026-09-19
+JOB535,CAR263,Tyre tread worn out; needs replacement and alignment,Fitted new tyres and rotated existing set.,Completed,2026-11-09,2026-11-10
+JOB536,CAR079,Clutch slipping during acceleration,Installed new clutch plate kit and adjusted cable tension.,Completed,2026-02-13,2026-02-13
+JOB537,CAR211,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-05-11,2026-05-12
+JOB538,CAR256,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-08-07,2026-08-10
+JOB539,CAR215,Engine check light illuminated on dashboard,Replaced faulty spark plugs and cleared ECU error codes.,Completed,2026-09-25,2026-09-27
+JOB540,CAR054,Squeaking noise when braking at low speed,Installed new ceramic brake pads and flushed DOT4 brake fluid.,Completed,2026-04-06,2026-04-10
+JOB541,CAR141,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-11-01,2026-11-05
+JOB542,CAR060,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-08-25,2026-08-26
+JOB543,CAR132,Steering vibration above 90 km/h,Balanced wheels and performed 4-wheel alignment.,Completed,2026-09-08,2026-09-12
+JOB544,CAR137,"Routine 10,000km engine oil and filter service","Replaced oil, oil filter, and checked fluid levels. Road tested OK.",Completed,2026-10-19,2026-10-19
+JOB545,CAR139,Coolant level dropping; suspected radiator leak,Topped up coolant and tightened hose clamps; pressure test passed.,Completed,2026-11-26,2026-11-26
+JOB546,CAR231,Aircond blowing warm air in traffic,Job terminated by customer prior to completion.,Terminated,2026-03-10,2026-03-11
+JOB547,CAR135,Difficulty starting engine in the morning,Replaced weak 12V battery and tested alternator charging output.,Completed,2026-04-09,2026-04-10
+JOB548,CAR108,Front suspension clunking over speed bumps,Replaced worn front lower arms and shock absorbers.,Completed,2026-02-04,2026-02-07

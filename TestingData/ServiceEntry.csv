@@ -1,64 +1,517 @@
 Folio,BillingCode,Particular,Cost
-1001,BIL001,Labour - Minor Service,80.0
+1001,BIL001,Labour - Computer Diagnostics,90.0
 1002,BIL002,Labour - Brake Pad Replacement,100.0
-1003,BIL003,Labour - Brake Pad Replacement,100.0
-1004,BIL005,Labour - Computer Diagnostics,90.0
-1005,BIL006,Labour - AC Service & Recharge,120.0
-1006,BIL007,Labour - Timing Belt Replacement,280.0
-1007,BIL009,Labour - Wheel Alignment & Balancing,75.0
-1008,BIL010,Labour - Wheel Alignment & Balancing,75.0
-1009,BIL013,Labour - Brake Pad Replacement,100.0
-1010,BIL014,Labour - Timing Belt Replacement,280.0
-1011,BIL016,Labour - Brake Pad Replacement,100.0
-1012,BIL018,Labour - Clutch Replacement,350.0
-1013,BIL019,Labour - Clutch Replacement,350.0
-1014,BIL020,Labour - Timing Belt Replacement,280.0
-1015,BIL021,Labour - AC Service & Recharge,120.0
-1016,BIL022,Labour - Minor Service,80.0
-1017,BIL023,Labour - Computer Diagnostics,90.0
-1018,BIL024,Labour - Clutch Replacement,350.0
-1019,BIL026,Labour - Wheel Alignment & Balancing,75.0
-1020,BIL027,Labour - Computer Diagnostics,90.0
-1021,BIL028,Labour - Computer Diagnostics,90.0
-1022,BIL029,Labour - AC Service & Recharge,120.0
-1023,BIL030,Labour - Minor Service,80.0
-1024,BIL031,Labour - Wheel Alignment & Balancing,75.0
-1025,BIL032,Labour - Computer Diagnostics,90.0
-1026,BIL033,Labour - Brake Pad Replacement,100.0
-1027,BIL034,Labour - Minor Service,80.0
-1028,BIL035,Labour - Suspension Replacement,180.0
-1029,BIL037,Labour - Timing Belt Replacement,280.0
-1030,BIL038,Labour - Computer Diagnostics,90.0
-1031,BIL039,Labour - Suspension Replacement,180.0
-1032,BIL040,Labour - Suspension Replacement,180.0
-1033,BIL041,Labour - Clutch Replacement,350.0
-1034,BIL043,Labour - Timing Belt Replacement,280.0
-1035,BIL044,Labour - Clutch Replacement,350.0
-1036,BIL045,Labour - Suspension Replacement,180.0
-1037,BIL047,Labour - Suspension Replacement,180.0
-1038,BIL048,Labour - Timing Belt Replacement,280.0
-1039,BIL050,Labour - AC Service & Recharge,120.0
-1040,BIL051,Labour - Brake Pad Replacement,100.0
-1041,BIL052,Labour - Suspension Replacement,180.0
-1042,BIL053,Labour - Minor Service,80.0
-1043,BIL055,Labour - Clutch Replacement,350.0
-1044,BIL056,Labour - Suspension Replacement,180.0
-1045,BIL059,Labour - Suspension Replacement,180.0
-1046,BIL060,Labour - AC Service & Recharge,120.0
-1047,BIL061,Labour - Minor Service,80.0
-1048,BIL062,Labour - Wheel Alignment & Balancing,75.0
-1049,BIL063,Labour - AC Service & Recharge,120.0
-1050,BIL064,Labour - Suspension Replacement,180.0
-1051,BIL065,Labour - Timing Belt Replacement,280.0
-1052,BIL066,Labour - Suspension Replacement,180.0
-1053,BIL067,Labour - Brake Pad Replacement,100.0
-1054,BIL068,Labour - Wheel Alignment & Balancing,75.0
-1055,BIL069,Labour - Minor Service,80.0
-1056,BIL071,Labour - AC Service & Recharge,120.0
-1057,BIL072,Labour - Minor Service,80.0
-1058,BIL073,Labour - Suspension Replacement,180.0
-1059,BIL074,Labour - Timing Belt Replacement,280.0
-1060,BIL075,Labour - Minor Service,80.0
-1061,BIL076,Labour - Timing Belt Replacement,280.0
-1062,BIL078,Labour - Suspension Replacement,180.0
-1063,BIL079,Labour - Suspension Replacement,180.0
+1003,BIL003,Labour - Computer Diagnostics,90.0
+1004,BIL004,Labour - AC Service & Recharge,120.0
+1005,BIL005,Labour - AC Service & Recharge,120.0
+1006,BIL006,Labour - Timing Belt Replacement,280.0
+1007,BIL007,Labour - AC Service & Recharge,120.0
+1008,BIL008,Labour - Wheel Alignment & Balancing,75.0
+1009,BIL009,Labour - Wheel Alignment & Balancing,75.0
+1010,BIL010,Labour - Clutch Replacement,350.0
+1011,BIL011,Labour - Computer Diagnostics,90.0
+1012,BIL012,Labour - Timing Belt Replacement,280.0
+1013,BIL013,Labour - Wheel Alignment & Balancing,75.0
+1014,BIL015,Labour - Minor Service,80.0
+1015,BIL016,Labour - Computer Diagnostics,90.0
+1016,BIL017,Labour - Wheel Alignment & Balancing,75.0
+1017,BIL018,Labour - Timing Belt Replacement,280.0
+1018,BIL019,Labour - Brake Pad Replacement,100.0
+1019,BIL020,Labour - AC Service & Recharge,120.0
+1020,BIL021,Labour - Brake Pad Replacement,100.0
+1021,BIL022,Labour - Minor Service,80.0
+1022,BIL023,Labour - Clutch Replacement,350.0
+1023,BIL024,Labour - Suspension Replacement,180.0
+1024,BIL025,Labour - Clutch Replacement,350.0
+1025,BIL026,Labour - Brake Pad Replacement,100.0
+1026,BIL027,Labour - Timing Belt Replacement,280.0
+1027,BIL028,Labour - Computer Diagnostics,90.0
+1028,BIL029,Labour - Timing Belt Replacement,280.0
+1029,BIL030,Labour - Wheel Alignment & Balancing,75.0
+1030,BIL031,Labour - AC Service & Recharge,120.0
+1031,BIL032,Labour - Clutch Replacement,350.0
+1032,BIL033,Labour - Timing Belt Replacement,280.0
+1033,BIL034,Labour - Timing Belt Replacement,280.0
+1034,BIL035,Labour - Brake Pad Replacement,100.0
+1035,BIL036,Labour - Suspension Replacement,180.0
+1036,BIL037,Labour - Clutch Replacement,350.0
+1037,BIL038,Labour - Suspension Replacement,180.0
+1038,BIL039,Labour - Clutch Replacement,350.0
+1039,BIL040,Labour - Wheel Alignment & Balancing,75.0
+1040,BIL042,Labour - Minor Service,80.0
+1041,BIL043,Labour - Computer Diagnostics,90.0
+1042,BIL044,Labour - Suspension Replacement,180.0
+1043,BIL045,Labour - Wheel Alignment & Balancing,75.0
+1044,BIL046,Labour - Timing Belt Replacement,280.0
+1045,BIL047,Labour - Wheel Alignment & Balancing,75.0
+1046,BIL048,Labour - Computer Diagnostics,90.0
+1047,BIL049,Labour - Brake Pad Replacement,100.0
+1048,BIL050,Labour - Suspension Replacement,180.0
+1049,BIL051,Labour - AC Service & Recharge,120.0
+1050,BIL053,Labour - Minor Service,80.0
+1051,BIL054,Labour - Timing Belt Replacement,280.0
+1052,BIL055,Labour - Minor Service,80.0
+1053,BIL056,Labour - Wheel Alignment & Balancing,75.0
+1054,BIL058,Labour - Brake Pad Replacement,100.0
+1055,BIL059,Labour - Clutch Replacement,350.0
+1056,BIL060,Labour - Suspension Replacement,180.0
+1057,BIL061,Labour - Clutch Replacement,350.0
+1058,BIL062,Labour - Minor Service,80.0
+1059,BIL063,Labour - Wheel Alignment & Balancing,75.0
+1060,BIL064,Labour - Wheel Alignment & Balancing,75.0
+1061,BIL065,Labour - AC Service & Recharge,120.0
+1062,BIL066,Labour - Brake Pad Replacement,100.0
+1063,BIL067,Labour - Suspension Replacement,180.0
+1064,BIL068,Labour - AC Service & Recharge,120.0
+1065,BIL069,Labour - Minor Service,80.0
+1066,BIL070,Labour - Computer Diagnostics,90.0
+1067,BIL071,Labour - AC Service & Recharge,120.0
+1068,BIL072,Labour - Suspension Replacement,180.0
+1069,BIL073,Labour - AC Service & Recharge,120.0
+1070,BIL074,Labour - Timing Belt Replacement,280.0
+1071,BIL076,Labour - Minor Service,80.0
+1072,BIL077,Labour - AC Service & Recharge,120.0
+1073,BIL078,Labour - Suspension Replacement,180.0
+1074,BIL079,Labour - Clutch Replacement,350.0
+1075,BIL080,Labour - AC Service & Recharge,120.0
+1076,BIL081,Labour - AC Service & Recharge,120.0
+1077,BIL082,Labour - Brake Pad Replacement,100.0
+1078,BIL083,Labour - Minor Service,80.0
+1079,BIL084,Labour - Timing Belt Replacement,280.0
+1080,BIL085,Labour - Clutch Replacement,350.0
+1081,BIL086,Labour - AC Service & Recharge,120.0
+1082,BIL087,Labour - Wheel Alignment & Balancing,75.0
+1083,BIL088,Labour - AC Service & Recharge,120.0
+1084,BIL089,Labour - Brake Pad Replacement,100.0
+1085,BIL090,Labour - Wheel Alignment & Balancing,75.0
+1086,BIL091,Labour - Suspension Replacement,180.0
+1087,BIL092,Labour - Timing Belt Replacement,280.0
+1088,BIL093,Labour - Computer Diagnostics,90.0
+1089,BIL094,Labour - Computer Diagnostics,90.0
+1090,BIL095,Labour - Suspension Replacement,180.0
+1091,BIL096,Labour - Suspension Replacement,180.0
+1092,BIL097,Labour - Computer Diagnostics,90.0
+1093,BIL098,Labour - Wheel Alignment & Balancing,75.0
+1094,BIL099,Labour - Timing Belt Replacement,280.0
+1095,BIL100,Labour - Minor Service,80.0
+1096,BIL101,Labour - Clutch Replacement,350.0
+1097,BIL102,Labour - Minor Service,80.0
+1098,BIL104,Labour - Clutch Replacement,350.0
+1099,BIL105,Labour - Suspension Replacement,180.0
+1100,BIL106,Labour - Clutch Replacement,350.0
+1101,BIL107,Labour - Computer Diagnostics,90.0
+1102,BIL108,Labour - Wheel Alignment & Balancing,75.0
+1103,BIL109,Labour - Timing Belt Replacement,280.0
+1104,BIL110,Labour - Computer Diagnostics,90.0
+1105,BIL111,Labour - Timing Belt Replacement,280.0
+1106,BIL113,Labour - Clutch Replacement,350.0
+1107,BIL114,Labour - Timing Belt Replacement,280.0
+1108,BIL115,Labour - Wheel Alignment & Balancing,75.0
+1109,BIL116,Labour - Minor Service,80.0
+1110,BIL117,Labour - AC Service & Recharge,120.0
+1111,BIL118,Labour - Wheel Alignment & Balancing,75.0
+1112,BIL119,Labour - Suspension Replacement,180.0
+1113,BIL120,Labour - Clutch Replacement,350.0
+1114,BIL121,Labour - Brake Pad Replacement,100.0
+1115,BIL122,Labour - AC Service & Recharge,120.0
+1116,BIL123,Labour - Suspension Replacement,180.0
+1117,BIL125,Labour - Computer Diagnostics,90.0
+1118,BIL126,Labour - Wheel Alignment & Balancing,75.0
+1119,BIL127,Labour - Computer Diagnostics,90.0
+1120,BIL128,Labour - Computer Diagnostics,90.0
+1121,BIL129,Labour - Suspension Replacement,180.0
+1122,BIL130,Labour - Minor Service,80.0
+1123,BIL131,Labour - Minor Service,80.0
+1124,BIL133,Labour - Minor Service,80.0
+1125,BIL134,Labour - Minor Service,80.0
+1126,BIL136,Labour - Wheel Alignment & Balancing,75.0
+1127,BIL137,Labour - Clutch Replacement,350.0
+1128,BIL138,Labour - Computer Diagnostics,90.0
+1129,BIL139,Labour - Timing Belt Replacement,280.0
+1130,BIL140,Labour - Minor Service,80.0
+1131,BIL141,Labour - Minor Service,80.0
+1132,BIL142,Labour - Suspension Replacement,180.0
+1133,BIL143,Labour - Brake Pad Replacement,100.0
+1134,BIL144,Labour - Minor Service,80.0
+1135,BIL145,Labour - Suspension Replacement,180.0
+1136,BIL146,Labour - Timing Belt Replacement,280.0
+1137,BIL147,Labour - Suspension Replacement,180.0
+1138,BIL148,Labour - Timing Belt Replacement,280.0
+1139,BIL149,Labour - Brake Pad Replacement,100.0
+1140,BIL150,Labour - Suspension Replacement,180.0
+1141,BIL151,Labour - Brake Pad Replacement,100.0
+1142,BIL152,Labour - Minor Service,80.0
+1143,BIL153,Labour - Computer Diagnostics,90.0
+1144,BIL154,Labour - Brake Pad Replacement,100.0
+1145,BIL155,Labour - Brake Pad Replacement,100.0
+1146,BIL156,Labour - Computer Diagnostics,90.0
+1147,BIL157,Labour - Computer Diagnostics,90.0
+1148,BIL158,Labour - Timing Belt Replacement,280.0
+1149,BIL159,Labour - Suspension Replacement,180.0
+1150,BIL160,Labour - AC Service & Recharge,120.0
+1151,BIL161,Labour - Computer Diagnostics,90.0
+1152,BIL162,Labour - Timing Belt Replacement,280.0
+1153,BIL163,Labour - Computer Diagnostics,90.0
+1154,BIL164,Labour - Timing Belt Replacement,280.0
+1155,BIL165,Labour - Wheel Alignment & Balancing,75.0
+1156,BIL166,Labour - Computer Diagnostics,90.0
+1157,BIL167,Labour - Clutch Replacement,350.0
+1158,BIL168,Labour - Suspension Replacement,180.0
+1159,BIL169,Labour - Clutch Replacement,350.0
+1160,BIL170,Labour - AC Service & Recharge,120.0
+1161,BIL171,Labour - Clutch Replacement,350.0
+1162,BIL172,Labour - Clutch Replacement,350.0
+1163,BIL173,Labour - Suspension Replacement,180.0
+1164,BIL174,Labour - Wheel Alignment & Balancing,75.0
+1165,BIL175,Labour - Wheel Alignment & Balancing,75.0
+1166,BIL176,Labour - Clutch Replacement,350.0
+1167,BIL177,Labour - AC Service & Recharge,120.0
+1168,BIL178,Labour - Clutch Replacement,350.0
+1169,BIL179,Labour - Timing Belt Replacement,280.0
+1170,BIL180,Labour - Timing Belt Replacement,280.0
+1171,BIL181,Labour - Brake Pad Replacement,100.0
+1172,BIL183,Labour - Clutch Replacement,350.0
+1173,BIL184,Labour - Timing Belt Replacement,280.0
+1174,BIL185,Labour - Clutch Replacement,350.0
+1175,BIL187,Labour - Clutch Replacement,350.0
+1176,BIL188,Labour - Suspension Replacement,180.0
+1177,BIL189,Labour - Computer Diagnostics,90.0
+1178,BIL190,Labour - Suspension Replacement,180.0
+1179,BIL192,Labour - Brake Pad Replacement,100.0
+1180,BIL193,Labour - Clutch Replacement,350.0
+1181,BIL194,Labour - Minor Service,80.0
+1182,BIL195,Labour - Brake Pad Replacement,100.0
+1183,BIL196,Labour - Computer Diagnostics,90.0
+1184,BIL197,Labour - Computer Diagnostics,90.0
+1185,BIL198,Labour - Computer Diagnostics,90.0
+1186,BIL199,Labour - Timing Belt Replacement,280.0
+1187,BIL200,Labour - Computer Diagnostics,90.0
+1188,BIL202,Labour - Clutch Replacement,350.0
+1189,BIL203,Labour - Brake Pad Replacement,100.0
+1190,BIL204,Labour - Suspension Replacement,180.0
+1191,BIL205,Labour - Suspension Replacement,180.0
+1192,BIL206,Labour - Computer Diagnostics,90.0
+1193,BIL207,Labour - Wheel Alignment & Balancing,75.0
+1194,BIL208,Labour - Timing Belt Replacement,280.0
+1195,BIL209,Labour - Wheel Alignment & Balancing,75.0
+1196,BIL210,Labour - Timing Belt Replacement,280.0
+1197,BIL211,Labour - Suspension Replacement,180.0
+1198,BIL212,Labour - Wheel Alignment & Balancing,75.0
+1199,BIL213,Labour - Clutch Replacement,350.0
+1200,BIL215,Labour - Minor Service,80.0
+1201,BIL216,Labour - Clutch Replacement,350.0
+1202,BIL217,Labour - AC Service & Recharge,120.0
+1203,BIL218,Labour - Wheel Alignment & Balancing,75.0
+1204,BIL219,Labour - Minor Service,80.0
+1205,BIL221,Labour - Clutch Replacement,350.0
+1206,BIL222,Labour - Brake Pad Replacement,100.0
+1207,BIL223,Labour - Minor Service,80.0
+1208,BIL224,Labour - Timing Belt Replacement,280.0
+1209,BIL225,Labour - Minor Service,80.0
+1210,BIL226,Labour - Clutch Replacement,350.0
+1211,BIL227,Labour - Timing Belt Replacement,280.0
+1212,BIL228,Labour - Clutch Replacement,350.0
+1213,BIL229,Labour - Clutch Replacement,350.0
+1214,BIL230,Labour - Timing Belt Replacement,280.0
+1215,BIL231,Labour - Brake Pad Replacement,100.0
+1216,BIL233,Labour - Clutch Replacement,350.0
+1217,BIL234,Labour - Wheel Alignment & Balancing,75.0
+1218,BIL235,Labour - Computer Diagnostics,90.0
+1219,BIL236,Labour - Wheel Alignment & Balancing,75.0
+1220,BIL237,Labour - Timing Belt Replacement,280.0
+1221,BIL238,Labour - AC Service & Recharge,120.0
+1222,BIL239,Labour - Wheel Alignment & Balancing,75.0
+1223,BIL240,Labour - Minor Service,80.0
+1224,BIL241,Labour - AC Service & Recharge,120.0
+1225,BIL242,Labour - Wheel Alignment & Balancing,75.0
+1226,BIL243,Labour - Wheel Alignment & Balancing,75.0
+1227,BIL244,Labour - Brake Pad Replacement,100.0
+1228,BIL245,Labour - Suspension Replacement,180.0
+1229,BIL246,Labour - Timing Belt Replacement,280.0
+1230,BIL247,Labour - Brake Pad Replacement,100.0
+1231,BIL248,Labour - Clutch Replacement,350.0
+1232,BIL249,Labour - AC Service & Recharge,120.0
+1233,BIL250,Labour - Timing Belt Replacement,280.0
+1234,BIL251,Labour - Clutch Replacement,350.0
+1235,BIL252,Labour - Minor Service,80.0
+1236,BIL253,Labour - Suspension Replacement,180.0
+1237,BIL254,Labour - Computer Diagnostics,90.0
+1238,BIL255,Labour - AC Service & Recharge,120.0
+1239,BIL256,Labour - Minor Service,80.0
+1240,BIL257,Labour - Suspension Replacement,180.0
+1241,BIL258,Labour - Brake Pad Replacement,100.0
+1242,BIL259,Labour - Wheel Alignment & Balancing,75.0
+1243,BIL260,Labour - Suspension Replacement,180.0
+1244,BIL261,Labour - Timing Belt Replacement,280.0
+1245,BIL262,Labour - Brake Pad Replacement,100.0
+1246,BIL263,Labour - Minor Service,80.0
+1247,BIL264,Labour - Wheel Alignment & Balancing,75.0
+1248,BIL265,Labour - Wheel Alignment & Balancing,75.0
+1249,BIL266,Labour - Minor Service,80.0
+1250,BIL267,Labour - Minor Service,80.0
+1251,BIL268,Labour - Computer Diagnostics,90.0
+1252,BIL269,Labour - Brake Pad Replacement,100.0
+1253,BIL270,Labour - Computer Diagnostics,90.0
+1254,BIL271,Labour - AC Service & Recharge,120.0
+1255,BIL272,Labour - Minor Service,80.0
+1256,BIL273,Labour - Brake Pad Replacement,100.0
+1257,BIL274,Labour - Suspension Replacement,180.0
+1258,BIL275,Labour - Timing Belt Replacement,280.0
+1259,BIL277,Labour - Minor Service,80.0
+1260,BIL278,Labour - Clutch Replacement,350.0
+1261,BIL279,Labour - Minor Service,80.0
+1262,BIL280,Labour - Computer Diagnostics,90.0
+1263,BIL281,Labour - Brake Pad Replacement,100.0
+1264,BIL282,Labour - Timing Belt Replacement,280.0
+1265,BIL283,Labour - Clutch Replacement,350.0
+1266,BIL284,Labour - Minor Service,80.0
+1267,BIL285,Labour - Wheel Alignment & Balancing,75.0
+1268,BIL286,Labour - Brake Pad Replacement,100.0
+1269,BIL287,Labour - Clutch Replacement,350.0
+1270,BIL288,Labour - Timing Belt Replacement,280.0
+1271,BIL289,Labour - Wheel Alignment & Balancing,75.0
+1272,BIL290,Labour - AC Service & Recharge,120.0
+1273,BIL291,Labour - Clutch Replacement,350.0
+1274,BIL292,Labour - Wheel Alignment & Balancing,75.0
+1275,BIL293,Labour - Minor Service,80.0
+1276,BIL296,Labour - AC Service & Recharge,120.0
+1277,BIL297,Labour - Suspension Replacement,180.0
+1278,BIL298,Labour - Brake Pad Replacement,100.0
+1279,BIL299,Labour - Suspension Replacement,180.0
+1280,BIL300,Labour - Brake Pad Replacement,100.0
+1281,BIL301,Labour - Timing Belt Replacement,280.0
+1282,BIL302,Labour - Computer Diagnostics,90.0
+1283,BIL303,Labour - Suspension Replacement,180.0
+1284,BIL304,Labour - Clutch Replacement,350.0
+1285,BIL305,Labour - Computer Diagnostics,90.0
+1286,BIL306,Labour - AC Service & Recharge,120.0
+1287,BIL307,Labour - Wheel Alignment & Balancing,75.0
+1288,BIL309,Labour - AC Service & Recharge,120.0
+1289,BIL310,Labour - Suspension Replacement,180.0
+1290,BIL311,Labour - AC Service & Recharge,120.0
+1291,BIL312,Labour - Timing Belt Replacement,280.0
+1292,BIL313,Labour - Wheel Alignment & Balancing,75.0
+1293,BIL314,Labour - Computer Diagnostics,90.0
+1294,BIL315,Labour - Minor Service,80.0
+1295,BIL317,Labour - Clutch Replacement,350.0
+1296,BIL318,Labour - Timing Belt Replacement,280.0
+1297,BIL319,Labour - Brake Pad Replacement,100.0
+1298,BIL320,Labour - Timing Belt Replacement,280.0
+1299,BIL321,Labour - Minor Service,80.0
+1300,BIL322,Labour - Wheel Alignment & Balancing,75.0
+1301,BIL323,Labour - Clutch Replacement,350.0
+1302,BIL324,Labour - Minor Service,80.0
+1303,BIL325,Labour - Minor Service,80.0
+1304,BIL326,Labour - AC Service & Recharge,120.0
+1305,BIL327,Labour - Brake Pad Replacement,100.0
+1306,BIL328,Labour - Brake Pad Replacement,100.0
+1307,BIL329,Labour - Wheel Alignment & Balancing,75.0
+1308,BIL330,Labour - Timing Belt Replacement,280.0
+1309,BIL331,Labour - Clutch Replacement,350.0
+1310,BIL332,Labour - Minor Service,80.0
+1311,BIL334,Labour - Computer Diagnostics,90.0
+1312,BIL335,Labour - Wheel Alignment & Balancing,75.0
+1313,BIL336,Labour - AC Service & Recharge,120.0
+1314,BIL337,Labour - Brake Pad Replacement,100.0
+1315,BIL338,Labour - AC Service & Recharge,120.0
+1316,BIL339,Labour - Suspension Replacement,180.0
+1317,BIL341,Labour - Timing Belt Replacement,280.0
+1318,BIL342,Labour - AC Service & Recharge,120.0
+1319,BIL343,Labour - Suspension Replacement,180.0
+1320,BIL344,Labour - Brake Pad Replacement,100.0
+1321,BIL345,Labour - Suspension Replacement,180.0
+1322,BIL346,Labour - Suspension Replacement,180.0
+1323,BIL347,Labour - Suspension Replacement,180.0
+1324,BIL348,Labour - Suspension Replacement,180.0
+1325,BIL349,Labour - Brake Pad Replacement,100.0
+1326,BIL350,Labour - Minor Service,80.0
+1327,BIL351,Labour - Brake Pad Replacement,100.0
+1328,BIL352,Labour - Clutch Replacement,350.0
+1329,BIL353,Labour - Clutch Replacement,350.0
+1330,BIL354,Labour - Computer Diagnostics,90.0
+1331,BIL355,Labour - Timing Belt Replacement,280.0
+1332,BIL356,Labour - Brake Pad Replacement,100.0
+1333,BIL357,Labour - Timing Belt Replacement,280.0
+1334,BIL358,Labour - Brake Pad Replacement,100.0
+1335,BIL359,Labour - AC Service & Recharge,120.0
+1336,BIL360,Labour - Brake Pad Replacement,100.0
+1337,BIL361,Labour - AC Service & Recharge,120.0
+1338,BIL362,Labour - Minor Service,80.0
+1339,BIL363,Labour - Clutch Replacement,350.0
+1340,BIL364,Labour - Brake Pad Replacement,100.0
+1341,BIL365,Labour - Suspension Replacement,180.0
+1342,BIL366,Labour - Brake Pad Replacement,100.0
+1343,BIL368,Labour - Clutch Replacement,350.0
+1344,BIL369,Labour - Clutch Replacement,350.0
+1345,BIL370,Labour - Timing Belt Replacement,280.0
+1346,BIL371,Labour - Computer Diagnostics,90.0
+1347,BIL372,Labour - Minor Service,80.0
+1348,BIL373,Labour - Minor Service,80.0
+1349,BIL374,Labour - Minor Service,80.0
+1350,BIL375,Labour - Timing Belt Replacement,280.0
+1351,BIL376,Labour - AC Service & Recharge,120.0
+1352,BIL377,Labour - Brake Pad Replacement,100.0
+1353,BIL378,Labour - Timing Belt Replacement,280.0
+1354,BIL379,Labour - Computer Diagnostics,90.0
+1355,BIL380,Labour - Clutch Replacement,350.0
+1356,BIL381,Labour - Minor Service,80.0
+1357,BIL382,Labour - Wheel Alignment & Balancing,75.0
+1358,BIL383,Labour - Wheel Alignment & Balancing,75.0
+1359,BIL384,Labour - Brake Pad Replacement,100.0
+1360,BIL386,Labour - Suspension Replacement,180.0
+1361,BIL388,Labour - Minor Service,80.0
+1362,BIL389,Labour - Brake Pad Replacement,100.0
+1363,BIL390,Labour - Timing Belt Replacement,280.0
+1364,BIL391,Labour - Suspension Replacement,180.0
+1365,BIL392,Labour - Clutch Replacement,350.0
+1366,BIL393,Labour - Suspension Replacement,180.0
+1367,BIL394,Labour - Computer Diagnostics,90.0
+1368,BIL395,Labour - Wheel Alignment & Balancing,75.0
+1369,BIL396,Labour - Computer Diagnostics,90.0
+1370,BIL397,Labour - AC Service & Recharge,120.0
+1371,BIL398,Labour - Timing Belt Replacement,280.0
+1372,BIL399,Labour - AC Service & Recharge,120.0
+1373,BIL400,Labour - Wheel Alignment & Balancing,75.0
+1374,BIL401,Labour - AC Service & Recharge,120.0
+1375,BIL403,Labour - Brake Pad Replacement,100.0
+1376,BIL404,Labour - Suspension Replacement,180.0
+1377,BIL405,Labour - Brake Pad Replacement,100.0
+1378,BIL406,Labour - Computer Diagnostics,90.0
+1379,BIL407,Labour - Suspension Replacement,180.0
+1380,BIL408,Labour - Computer Diagnostics,90.0
+1381,BIL409,Labour - Clutch Replacement,350.0
+1382,BIL410,Labour - AC Service & Recharge,120.0
+1383,BIL411,Labour - Minor Service,80.0
+1384,BIL412,Labour - Computer Diagnostics,90.0
+1385,BIL413,Labour - Timing Belt Replacement,280.0
+1386,BIL414,Labour - Computer Diagnostics,90.0
+1387,BIL415,Labour - Timing Belt Replacement,280.0
+1388,BIL416,Labour - Timing Belt Replacement,280.0
+1389,BIL417,Labour - Wheel Alignment & Balancing,75.0
+1390,BIL418,Labour - Brake Pad Replacement,100.0
+1391,BIL419,Labour - Computer Diagnostics,90.0
+1392,BIL420,Labour - Suspension Replacement,180.0
+1393,BIL421,Labour - Clutch Replacement,350.0
+1394,BIL422,Labour - Timing Belt Replacement,280.0
+1395,BIL423,Labour - Minor Service,80.0
+1396,BIL425,Labour - Wheel Alignment & Balancing,75.0
+1397,BIL426,Labour - Timing Belt Replacement,280.0
+1398,BIL427,Labour - AC Service & Recharge,120.0
+1399,BIL428,Labour - Clutch Replacement,350.0
+1400,BIL429,Labour - Suspension Replacement,180.0
+1401,BIL430,Labour - Brake Pad Replacement,100.0
+1402,BIL431,Labour - Suspension Replacement,180.0
+1403,BIL432,Labour - Timing Belt Replacement,280.0
+1404,BIL434,Labour - Timing Belt Replacement,280.0
+1405,BIL435,Labour - Computer Diagnostics,90.0
+1406,BIL436,Labour - AC Service & Recharge,120.0
+1407,BIL437,Labour - Computer Diagnostics,90.0
+1408,BIL438,Labour - Minor Service,80.0
+1409,BIL439,Labour - Clutch Replacement,350.0
+1410,BIL440,Labour - Brake Pad Replacement,100.0
+1411,BIL441,Labour - Computer Diagnostics,90.0
+1412,BIL442,Labour - Suspension Replacement,180.0
+1413,BIL443,Labour - Timing Belt Replacement,280.0
+1414,BIL444,Labour - Suspension Replacement,180.0
+1415,BIL445,Labour - Clutch Replacement,350.0
+1416,BIL446,Labour - Suspension Replacement,180.0
+1417,BIL447,Labour - Wheel Alignment & Balancing,75.0
+1418,BIL448,Labour - Minor Service,80.0
+1419,BIL449,Labour - Clutch Replacement,350.0
+1420,BIL450,Labour - AC Service & Recharge,120.0
+1421,BIL451,Labour - Computer Diagnostics,90.0
+1422,BIL452,Labour - Brake Pad Replacement,100.0
+1423,BIL453,Labour - Clutch Replacement,350.0
+1424,BIL454,Labour - Computer Diagnostics,90.0
+1425,BIL455,Labour - AC Service & Recharge,120.0
+1426,BIL456,Labour - Computer Diagnostics,90.0
+1427,BIL457,Labour - Timing Belt Replacement,280.0
+1428,BIL458,Labour - AC Service & Recharge,120.0
+1429,BIL459,Labour - Wheel Alignment & Balancing,75.0
+1430,BIL460,Labour - Suspension Replacement,180.0
+1431,BIL461,Labour - Computer Diagnostics,90.0
+1432,BIL462,Labour - AC Service & Recharge,120.0
+1433,BIL463,Labour - Wheel Alignment & Balancing,75.0
+1434,BIL464,Labour - Brake Pad Replacement,100.0
+1435,BIL465,Labour - Timing Belt Replacement,280.0
+1436,BIL466,Labour - AC Service & Recharge,120.0
+1437,BIL467,Labour - AC Service & Recharge,120.0
+1438,BIL468,Labour - Clutch Replacement,350.0
+1439,BIL469,Labour - Clutch Replacement,350.0
+1440,BIL470,Labour - Computer Diagnostics,90.0
+1441,BIL471,Labour - Clutch Replacement,350.0
+1442,BIL472,Labour - Suspension Replacement,180.0
+1443,BIL473,Labour - Suspension Replacement,180.0
+1444,BIL474,Labour - Clutch Replacement,350.0
+1445,BIL475,Labour - AC Service & Recharge,120.0
+1446,BIL476,Labour - Suspension Replacement,180.0
+1447,BIL477,Labour - Clutch Replacement,350.0
+1448,BIL478,Labour - Clutch Replacement,350.0
+1449,BIL479,Labour - Wheel Alignment & Balancing,75.0
+1450,BIL480,Labour - Suspension Replacement,180.0
+1451,BIL481,Labour - Computer Diagnostics,90.0
+1452,BIL482,Labour - Wheel Alignment & Balancing,75.0
+1453,BIL483,Labour - Timing Belt Replacement,280.0
+1454,BIL484,Labour - Minor Service,80.0
+1455,BIL485,Labour - Wheel Alignment & Balancing,75.0
+1456,BIL486,Labour - AC Service & Recharge,120.0
+1457,BIL487,Labour - Clutch Replacement,350.0
+1458,BIL488,Labour - Brake Pad Replacement,100.0
+1459,BIL489,Labour - Clutch Replacement,350.0
+1460,BIL490,Labour - Minor Service,80.0
+1461,BIL491,Labour - Brake Pad Replacement,100.0
+1462,BIL493,Labour - Suspension Replacement,180.0
+1463,BIL494,Labour - Wheel Alignment & Balancing,75.0
+1464,BIL495,Labour - Minor Service,80.0
+1465,BIL496,Labour - AC Service & Recharge,120.0
+1466,BIL497,Labour - Clutch Replacement,350.0
+1467,BIL498,Labour - Computer Diagnostics,90.0
+1468,BIL499,Labour - Wheel Alignment & Balancing,75.0
+1469,BIL500,Labour - Minor Service,80.0
+1470,BIL501,Labour - Suspension Replacement,180.0
+1471,BIL502,Labour - AC Service & Recharge,120.0
+1472,BIL503,Labour - Wheel Alignment & Balancing,75.0
+1473,BIL504,Labour - Wheel Alignment & Balancing,75.0
+1474,BIL505,Labour - Suspension Replacement,180.0
+1475,BIL506,Labour - Wheel Alignment & Balancing,75.0
+1476,BIL507,Labour - Brake Pad Replacement,100.0
+1477,BIL508,Labour - AC Service & Recharge,120.0
+1478,BIL509,Labour - Wheel Alignment & Balancing,75.0
+1479,BIL510,Labour - Timing Belt Replacement,280.0
+1480,BIL511,Labour - Minor Service,80.0
+1481,BIL512,Labour - Wheel Alignment & Balancing,75.0
+1482,BIL513,Labour - Clutch Replacement,350.0
+1483,BIL514,Labour - Suspension Replacement,180.0
+1484,BIL515,Labour - Brake Pad Replacement,100.0
+1485,BIL516,Labour - Wheel Alignment & Balancing,75.0
+1486,BIL517,Labour - Brake Pad Replacement,100.0
+1487,BIL518,Labour - Brake Pad Replacement,100.0
+1488,BIL519,Labour - Wheel Alignment & Balancing,75.0
+1489,BIL520,Labour - AC Service & Recharge,120.0
+1490,BIL521,Labour - Suspension Replacement,180.0
+1491,BIL522,Labour - Suspension Replacement,180.0
+1492,BIL523,Labour - Computer Diagnostics,90.0
+1493,BIL524,Labour - Suspension Replacement,180.0
+1494,BIL525,Labour - Suspension Replacement,180.0
+1495,BIL526,Labour - AC Service & Recharge,120.0
+1496,BIL527,Labour - Minor Service,80.0
+1497,BIL528,Labour - Brake Pad Replacement,100.0
+1498,BIL529,Labour - Brake Pad Replacement,100.0
+1499,BIL530,Labour - Timing Belt Replacement,280.0
+1500,BIL531,Labour - Wheel Alignment & Balancing,75.0
+1501,BIL532,Labour - Minor Service,80.0
+1502,BIL533,Labour - Computer Diagnostics,90.0
+1503,BIL534,Labour - Wheel Alignment & Balancing,75.0
+1504,BIL535,Labour - Computer Diagnostics,90.0
+1505,BIL536,Labour - Computer Diagnostics,90.0
+1506,BIL537,Labour - Computer Diagnostics,90.0
+1507,BIL538,Labour - AC Service & Recharge,120.0
+1508,BIL539,Labour - Suspension Replacement,180.0
+1509,BIL540,Labour - AC Service & Recharge,120.0
+1510,BIL541,Labour - Minor Service,80.0
+1511,BIL542,Labour - Wheel Alignment & Balancing,75.0
+1512,BIL543,Labour - Computer Diagnostics,90.0
+1513,BIL544,Labour - Timing Belt Replacement,280.0
+1514,BIL545,Labour - Computer Diagnostics,90.0
+1515,BIL547,Labour - Minor Service,80.0
+1516,BIL548,Labour - Suspension Replacement,180.0
