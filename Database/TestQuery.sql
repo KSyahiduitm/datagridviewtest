@@ -1,5 +1,15 @@
 ﻿
--- OUTSTANDING
+-- Payment forthe month of january 2026
+SELECT 
+    ae.Folio,
+    ae.Particular,
+    ae.EntryDate,
+    ae.Sides,
+    ae.Amount
+FROM AccountEntry AS ae
+WHERE ae.AccountCode = 'AR-JOB0371';
+
+-- Payment forthe month of january 2026
 SELECT 
     ae.Folio,
     ae.Particular,
@@ -15,8 +25,7 @@ SELECT
     al.AccountName,
     al.AccountCode,
     t.TotalDebit,
-    t.TotalCredit,
-    t.TotalDebit - t.TotalCredit AS 'Outstanding Balance (or Refund)'
+    t.TotalCredit
 FROM AccountLedger AS al
 OUTER APPLY (
     SELECT 
@@ -25,6 +34,65 @@ OUTER APPLY (
     FROM AccountEntry AS ae
     WHERE ae.AccountCode = al.AccountCode
 ) AS t
-WHERE al.AccountName Like 'AR JOB%'
+WHERE al.AccountName Like 'AR JOB%' AND (t.TotalDebit - t.TotalCredit) <= 0
 ORDER BY 
     al.AccountCode;
+
+
+-- Outstanding
+SELECT
+    al.AccountName,
+    al.AccountCode,
+    t.TotalDebit,
+    t.TotalCredit,
+    t.TotalDebit - t.TotalCredit AS 'Outstanding Balance'
+FROM AccountLedger AS al
+OUTER APPLY (
+    SELECT 
+        ISNULL(SUM(CASE WHEN ae.Sides = 'Debit' THEN ae.Amount ELSE 0 END), 0) AS TotalDebit,
+        ISNULL(SUM(CASE WHEN ae.Sides = 'Credit' THEN ae.Amount ELSE 0 END), 0) AS TotalCredit
+    FROM AccountEntry AS ae
+    WHERE ae.AccountCode = al.AccountCode
+) AS t
+WHERE al.AccountName Like 'AR JOB%' AND (t.TotalDebit - t.TotalCredit) > 0
+ORDER BY 
+    al.AccountCode;
+
+-- payment made by outstanding accounts
+WITH OutstandingAccounts AS (
+    SELECT
+        al.AccountCode,
+        al.AccountName,
+        ISNULL(SUM(CASE WHEN ae.Sides = 'Debit' THEN ae.Amount ELSE 0 END), 0) AS TotalDebit,
+        ISNULL(SUM(CASE WHEN ae.Sides = 'Credit' THEN ae.Amount ELSE 0 END), 0) AS TotalCredit
+    FROM AccountLedger AS al
+    LEFT JOIN AccountEntry AS ae 
+        ON ae.AccountCode = al.AccountCode
+    WHERE al.AccountName LIKE 'AR JOB%'
+    GROUP BY 
+        al.AccountCode, 
+        al.AccountName
+    HAVING 
+        ISNULL(SUM(CASE WHEN ae.Sides = 'Debit' THEN ae.Amount ELSE 0 END), 0) - 
+        ISNULL(SUM(CASE WHEN ae.Sides = 'Credit' THEN ae.Amount ELSE 0 END), 0) > 0
+)
+SELECT
+    oa.AccountCode,
+    oa.AccountName,
+    oa.TotalDebit - oa.TotalCredit AS [Outstanding Balance],
+    ae.Folio,
+    ae.Particular,
+    ae.EntryDate,
+    ae.Sides,
+    ae.Amount
+FROM OutstandingAccounts AS oa
+INNER JOIN AccountEntry AS ae 
+    ON ae.AccountCode = oa.AccountCode
+WHERE ae.Sides = 'Credit'
+ORDER BY 
+    oa.AccountCode, 
+    ae.EntryDate;
+
+
+
+
