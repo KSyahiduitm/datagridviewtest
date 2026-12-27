@@ -29,7 +29,7 @@ Partial Class frmDebugMenu
         btnDeleteEverything = New Button()
         btnLoadData = New Button()
         btnGoToDebugMenu = New Button()
-        Button2 = New Button()
+        btnGoToDebugDashboard = New Button()
         Panel1.SuspendLayout()
         SuspendLayout()
         ' 
@@ -73,7 +73,7 @@ Partial Class frmDebugMenu
         ' 
         btnDeleteEverything.BackColor = Color.LightCoral
         btnDeleteEverything.ForeColor = Color.Navy
-        btnDeleteEverything.Location = New Point(7, 391)
+        btnDeleteEverything.Location = New Point(12, 286)
         btnDeleteEverything.Name = "btnDeleteEverything"
         btnDeleteEverything.Size = New Size(100, 47)
         btnDeleteEverything.TabIndex = 7
@@ -91,28 +91,28 @@ Partial Class frmDebugMenu
         ' 
         ' btnGoToDebugMenu
         ' 
-        btnGoToDebugMenu.Location = New Point(32, 244)
+        btnGoToDebugMenu.Location = New Point(12, 188)
         btnGoToDebugMenu.Name = "btnGoToDebugMenu"
         btnGoToDebugMenu.Size = New Size(94, 43)
         btnGoToDebugMenu.TabIndex = 9
         btnGoToDebugMenu.Text = "Go to debug dgv"
         btnGoToDebugMenu.UseVisualStyleBackColor = True
         ' 
-        ' Button2
+        ' btnGoToDebugDashboard
         ' 
-        Button2.Location = New Point(32, 313)
-        Button2.Name = "Button2"
-        Button2.Size = New Size(94, 43)
-        Button2.TabIndex = 10
-        Button2.Text = "Go to debug dashboard"
-        Button2.UseVisualStyleBackColor = True
+        btnGoToDebugDashboard.Location = New Point(12, 237)
+        btnGoToDebugDashboard.Name = "btnGoToDebugDashboard"
+        btnGoToDebugDashboard.Size = New Size(94, 43)
+        btnGoToDebugDashboard.TabIndex = 10
+        btnGoToDebugDashboard.Text = "Go to debug dashboard"
+        btnGoToDebugDashboard.UseVisualStyleBackColor = True
         ' 
         ' frmDebugMenu
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
-        Controls.Add(Button2)
+        Controls.Add(btnGoToDebugDashboard)
         Controls.Add(btnGoToDebugMenu)
         Controls.Add(btnLoadData)
         Controls.Add(btnDeleteEverything)
@@ -132,5 +132,5 @@ Partial Class frmDebugMenu
     Friend WithEvents btnDeleteEverything As Button
     Friend WithEvents btnLoadData As Button
     Friend WithEvents btnGoToDebugMenu As Button
-    Friend WithEvents Button2 As Button
+    Friend WithEvents btnGoToDebugDashboard As Button
 End Class
