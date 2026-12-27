@@ -6,8 +6,12 @@ Public Class DbDebugSetup
     Public Shared ConnStr As String
 
     Public Shared Sub StartDatabase()
-        Dim firstLine As String = File.ReadLines("./DebugStuff/Config.txt").FirstOrDefault()
-        ConnStr = firstLine
+        Try
+            Dim firstLine As String = File.ReadLines("./DebugStuff/Config.txt").FirstOrDefault()
+            ConnStr = firstLine
+        Catch ex As Exception
+            MessageBox.Show("Please create a ./DebugStuff/Config.txt, put your Connection String for the database in the first line and try again")
+        End Try
     End Sub
 
     Public Shared Sub InitTestDatabase()

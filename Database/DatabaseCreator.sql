@@ -21,8 +21,8 @@ CREATE TABLE [dbo].[Employee] (
     [EmployeeKPI]        VARCHAR (MAX) NULL,
     [EmployeeAddress]    VARCHAR (255) NULL,
     [EmployeeStatus]     VARCHAR (20)  NOT NULL CONSTRAINT [DF_Employee_EmployeeStatus] DEFAULT ('full-time'),
-    [EmployeeEmail]      VARCHAR (100) NULL,
     [EmployeePhone]      VARCHAR (20)  NOT NULL,
+    [EmployeeEmail]      VARCHAR (100) NULL,
     CONSTRAINT [PK_Employee] PRIMARY KEY CLUSTERED ([EmployeeID] ASC),
     CONSTRAINT [CK_Employee_EmployeeStatus] CHECK ([EmployeeStatus] IN ('intern', 'part-time', 'full-time', 'dismissed'))
 );
@@ -48,13 +48,15 @@ GO
 -- =============================================
 -- LEVEL 1: DIRECT CHILDREN
 -- =============================================
+
 CREATE TABLE [dbo].[Inventory] (
-    [PartId]          varchar(50)    NOT NULL,
+    [PartID]          varchar(50)    NOT NULL,
     [SupplierID]      varchar(50)    NULL,
     [PartName]        varchar(100)   NOT NULL,
     [PartDescription] varchar(MAX)   NULL,
     [PartQuantity]    int            NOT NULL CONSTRAINT [DF_Inventory_PartQuantity] DEFAULT (0),
     [PartCostUnit]    decimal(10, 2) NOT NULL,
+    [PartPriceUnit]   decimal(10, 2) NOT NULL,
     CONSTRAINT [PK_Inventory] PRIMARY KEY ([PartId]),
     CONSTRAINT [FK_Inventory_Supplier] FOREIGN KEY ([SupplierID]) REFERENCES [dbo].[Supplier]([SupplierID])
 );
@@ -108,12 +110,12 @@ CREATE TABLE [dbo].[Car] (
 GO
 
 CREATE TABLE [dbo].[AccountEntry] (
-    [Folio]       bigint         NOT NULL,
+    [Folio]       varchar(50)    NOT NULL,
     [AccountCode] varchar(50)    NOT NULL,
     [Particular]  varchar(255)   NOT NULL,
     [Sides]       varchar(10)    NOT NULL,
     [Amount]      decimal(10, 2) NOT NULL,
-    [Date]        date           NOT NULL,
+    [EntryDate]        date           NOT NULL,
     CONSTRAINT [PK_AccountEntry] PRIMARY KEY ([Folio]),
     CONSTRAINT [FK_AccountEntry_AccountLedger] FOREIGN KEY ([AccountCode]) REFERENCES [dbo].[AccountLedger]([AccountCode])
 );
@@ -170,7 +172,7 @@ CREATE TABLE [dbo].[PartEntry] (
 GO
 
 CREATE TABLE [dbo].[ServiceEntry] (
-    [Folio]       bigint         NOT NULL,
+    [Folio]       varchar(50)    NOT NULL,
     [BillingCode] varchar(50)    NOT NULL,
     [Particular]  varchar(255)   NOT NULL,
     [Cost]        decimal(10, 2) NOT NULL,
