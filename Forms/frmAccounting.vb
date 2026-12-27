@@ -28,7 +28,7 @@
         newEntry.drawable = newDrawable
 
         ' insertion to internal state
-        DataManagerCore.newEntryAndVerify(newEntry)
+        'DataManagerCore.newEntryAndVerify(newEntry)
 
         UpdateFolioLabel()
     End Sub
@@ -37,9 +37,9 @@
 
     Private Sub Loaded() Handles Me.Load
         dgvLedger.AutoGenerateColumns = False
-        loadDataFromCSV()
+        'loadDataFromCSV()
         dgvLedger.Columns("HeaderAmount").DataPropertyName = NameOf(DrawableALE.strAmount)
-        dgvLedger.DataSource = DataManagerCore.drawableEntry
+        'dgvLedger.DataSource = DataManagerCore.drawableEntry
         UpdateFolioLabel()
     End Sub
 
@@ -60,8 +60,8 @@
         If txtSearch.Text <> lastSearchTerm Or lastCategory <> lstCategory.SelectedItem Then
             lastSearchTerm = txtSearch.Text
             lastCategory = lstCategory.SelectedItem
-            DataManagerCore.updateUserSearchCriteria(lastCategory, lastSearchTerm)
-            DataManagerCore.updateDrawableEntry()
+            'DataManagerCore.updateUserSearchCriteria(lastCategory, lastSearchTerm)
+            'DataManagerCore.updateDrawableEntry()
         End If
     End Sub
 

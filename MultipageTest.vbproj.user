@@ -22,6 +22,9 @@
     <Compile Update="Forms\frmMainMenu.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Forms\LoginForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Forms\NewJob.vb">
       <SubType>Form</SubType>
     </Compile>

@@ -3,8 +3,7 @@ Imports Microsoft.Data.SqlClient
 
 Public Class frmDebugMenu
     Public Shared ReadOnly ConnStr As String =
-        "Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\Ku Syahid\Documents\uitm\20264\CSC301\Group Project\MultipageTest\Database\WorkshopDatabase.mdf;Integrated Security=True"
-
+    DbDebugSetup.ConnStr
     Private Sub DebugMenu_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         DebugDataLoader.setDebugOut(lblDebug)
         lblDebug.Text = "Debug Menu Loaded" & Environment.NewLine

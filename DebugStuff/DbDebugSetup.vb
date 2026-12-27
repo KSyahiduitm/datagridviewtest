@@ -3,8 +3,7 @@ Imports Microsoft.Data.SqlClient
 
 Public Class DbDebugSetup
     Public Shared ReadOnly ConnStr As String =
-        "Data Source=(LocalDB)\MSSQLLocalDB;Initial Catalog=C:\USERS\KU SYAHID\DOCUMENTS\UITM\20264\CSC301\GROUP PROJECT\MULTIPAGETEST\DATABASE\WORKSHOPDATABASE.MDF;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=False;Application Intent=ReadWrite;Multi Subnet Failover=False;Command Timeout=30"
-
+        "Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\LENOVO\source\repos\datagridviewtest\Database\WorkshopDatabase.mdf;Integrated Security=True;Connect Timeout=30"
     Public Shared Sub InitTestDatabase()
         Using conn As New SqlConnection(ConnStr)
             conn.Open()
