@@ -9,7 +9,7 @@ SELECT
 FROM AccountEntry AS ae
 WHERE ae.AccountCode = 'AR-JOB0371';
 
--- Payment forthe month of january 2026
+-- Salaray for the month of january 2026
 SELECT 
     ae.Folio,
     ae.Particular,
@@ -88,11 +88,22 @@ SELECT
 FROM OutstandingAccounts AS oa
 INNER JOIN AccountEntry AS ae 
     ON ae.AccountCode = oa.AccountCode
-WHERE ae.Sides = 'Credit'
+WHERE ae.Sides = 'Debit'
 ORDER BY 
     oa.AccountCode, 
     ae.EntryDate;
 
+-- dismissed employees
+SELECT 
+    *
+FROM
+    Employee AS e
+WHERE e.EmployeeStatus = 'dismissed';
 
+-- employee statuses
+SELECT DISTINCT
+    EmployeeStatus AS 'Possible statuses'
+FROM
+    Employee AS e
 
 
