@@ -6,6 +6,7 @@ Public Class frmDebugMenu
         "Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\Ku Syahid\Documents\uitm\20264\CSC301\Group Project\MultipageTest\Database\WorkshopDatabase.mdf;Integrated Security=True"
 
     Private Sub DebugMenu_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        DbDebugSetup.StartDatabase()
         DebugDataLoader.setDebugOut(lblDebug)
         lblDebug.Text = "Debug Menu Loaded" & Environment.NewLine
 

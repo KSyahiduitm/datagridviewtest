@@ -1,9 +1,15 @@
 ﻿Imports System.IO
 Imports Microsoft.Data.SqlClient
+Imports System.Linq
 
 Public Class DbDebugSetup
-    Public Shared ReadOnly ConnStr As String =
-        "Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\LENOVO\source\repos\datagridviewtest\Database\WorkshopDatabase.mdf;Integrated Security=True;Connect Timeout=30"
+    Public Shared ConnStr As String
+
+    Public Shared Sub StartDatabase()
+        Dim firstLine As String = File.ReadLines("./DebugStuff/Config.txt").FirstOrDefault()
+        ConnStr = firstLine
+    End Sub
+
     Public Shared Sub InitTestDatabase()
         Using conn As New SqlConnection(ConnStr)
             conn.Open()

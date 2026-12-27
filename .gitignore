@@ -363,3 +363,4 @@ MigrationBackup/
 FodyWeavers.xsd
 /Database/SQLQuery1.sql
 /Database/WorkshopDatabase.mdf
+/DebugStuff/Config.txt
