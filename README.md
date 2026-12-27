@@ -19,3 +19,12 @@
 1. choose a entity from the list
 2. press see data
 3. confirm data is there
+
+
+
+# IMPORTANT
+1. Go to Server Explorer
+2. Right click on database and select property
+3. Copy connection string
+4. GOTO DbDebugSetup
+5. Replace ConnStr with that paste
