@@ -29,9 +29,12 @@ Partial Class frmDebugDGV
         btnStartSearch = New Button()
         txtSearch = New TextBox()
         cbxParameter = New ComboBox()
+        FlowLayoutPanel1 = New FlowLayoutPanel()
+        btnGoBack = New Button()
         CType(dgvDebug, ComponentModel.ISupportInitialize).BeginInit()
         TableLayoutPanel1.SuspendLayout()
         TableLayoutPanel2.SuspendLayout()
+        FlowLayoutPanel1.SuspendLayout()
         SuspendLayout()
         ' 
         ' dgvDebug
@@ -52,9 +55,9 @@ Partial Class frmDebugDGV
         TableLayoutPanel1.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 9.324208F))
         TableLayoutPanel1.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 90.67579F))
         TableLayoutPanel1.ColumnStyles.Add(New ColumnStyle(SizeType.Absolute, 96F))
-        TableLayoutPanel1.Controls.Add(btnGoToDebugMenu, 0, 2)
         TableLayoutPanel1.Controls.Add(dgvDebug, 1, 1)
         TableLayoutPanel1.Controls.Add(TableLayoutPanel2, 1, 2)
+        TableLayoutPanel1.Controls.Add(FlowLayoutPanel1, 0, 2)
         TableLayoutPanel1.Dock = DockStyle.Fill
         TableLayoutPanel1.Location = New Point(0, 0)
         TableLayoutPanel1.Name = "TableLayoutPanel1"
@@ -67,7 +70,7 @@ Partial Class frmDebugDGV
         ' 
         ' btnGoToDebugMenu
         ' 
-        btnGoToDebugMenu.Location = New Point(3, 556)
+        btnGoToDebugMenu.Location = New Point(3, 3)
         btnGoToDebugMenu.Name = "btnGoToDebugMenu"
         btnGoToDebugMenu.Size = New Size(94, 23)
         btnGoToDebugMenu.TabIndex = 0
@@ -116,6 +119,24 @@ Partial Class frmDebugDGV
         cbxParameter.Size = New Size(194, 23)
         cbxParameter.TabIndex = 4
         ' 
+        ' FlowLayoutPanel1
+        ' 
+        FlowLayoutPanel1.Controls.Add(btnGoToDebugMenu)
+        FlowLayoutPanel1.Controls.Add(btnGoBack)
+        FlowLayoutPanel1.Location = New Point(3, 556)
+        FlowLayoutPanel1.Name = "FlowLayoutPanel1"
+        FlowLayoutPanel1.Size = New Size(103, 100)
+        FlowLayoutPanel1.TabIndex = 5
+        ' 
+        ' btnGoBack
+        ' 
+        btnGoBack.Location = New Point(3, 32)
+        btnGoBack.Name = "btnGoBack"
+        btnGoBack.Size = New Size(75, 23)
+        btnGoBack.TabIndex = 1
+        btnGoBack.Text = "Back"
+        btnGoBack.UseVisualStyleBackColor = True
+        ' 
         ' frmDebugDGV
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
@@ -128,6 +149,7 @@ Partial Class frmDebugDGV
         TableLayoutPanel1.ResumeLayout(False)
         TableLayoutPanel2.ResumeLayout(False)
         TableLayoutPanel2.PerformLayout()
+        FlowLayoutPanel1.ResumeLayout(False)
         ResumeLayout(False)
     End Sub
 
@@ -139,4 +161,6 @@ Partial Class frmDebugDGV
     Friend WithEvents btnStartSearch As Button
     Friend WithEvents TableLayoutPanel2 As TableLayoutPanel
     Friend WithEvents cbxParameter As ComboBox
+    Friend WithEvents FlowLayoutPanel1 As FlowLayoutPanel
+    Friend WithEvents btnGoBack As Button
 End Class

@@ -113,6 +113,7 @@ CREATE TABLE [dbo].[AccountEntry] (
     [Particular]  varchar(255)   NOT NULL,
     [Sides]       varchar(10)    NOT NULL,
     [Amount]      decimal(10, 2) NOT NULL,
+    [Date]        date           NOT NULL,
     CONSTRAINT [PK_AccountEntry] PRIMARY KEY ([Folio]),
     CONSTRAINT [FK_AccountEntry_AccountLedger] FOREIGN KEY ([AccountCode]) REFERENCES [dbo].[AccountLedger]([AccountCode])
 );

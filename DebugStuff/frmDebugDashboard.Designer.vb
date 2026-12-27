@@ -24,8 +24,8 @@ Partial Class frmDebugDashboard
     Private Sub InitializeComponent()
         lblWorkCountLastWeek = New Label()
         lblDistinctAccLedgerCount = New Label()
-        btnGoToDebugMenu = New Button()
         Panel1 = New Panel()
+        btnGoBack = New Button()
         Panel1.SuspendLayout()
         SuspendLayout()
         ' 
@@ -44,21 +44,12 @@ Partial Class frmDebugDashboard
         ' 
         lblDistinctAccLedgerCount.AutoSize = True
         lblDistinctAccLedgerCount.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold)
-        lblDistinctAccLedgerCount.Location = New Point(186, 19)
+        lblDistinctAccLedgerCount.Location = New Point(365, 19)
         lblDistinctAccLedgerCount.Name = "lblDistinctAccLedgerCount"
         lblDistinctAccLedgerCount.Size = New Size(162, 17)
         lblDistinctAccLedgerCount.TabIndex = 1
         lblDistinctAccLedgerCount.Text = "Distinct Account Ledgers"
         lblDistinctAccLedgerCount.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' btnGoToDebugMenu
-        ' 
-        btnGoToDebugMenu.Location = New Point(12, 415)
-        btnGoToDebugMenu.Name = "btnGoToDebugMenu"
-        btnGoToDebugMenu.Size = New Size(94, 23)
-        btnGoToDebugMenu.TabIndex = 2
-        btnGoToDebugMenu.Text = "Go to debug"
-        btnGoToDebugMenu.UseVisualStyleBackColor = True
         ' 
         ' Panel1
         ' 
@@ -69,13 +60,22 @@ Partial Class frmDebugDashboard
         Panel1.Size = New Size(530, 259)
         Panel1.TabIndex = 3
         ' 
+        ' btnGoBack
+        ' 
+        btnGoBack.Location = New Point(12, 415)
+        btnGoBack.Name = "btnGoBack"
+        btnGoBack.Size = New Size(75, 23)
+        btnGoBack.TabIndex = 4
+        btnGoBack.Text = "Back"
+        btnGoBack.UseVisualStyleBackColor = True
+        ' 
         ' frmDebugDashboard
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(btnGoBack)
         Controls.Add(Panel1)
-        Controls.Add(btnGoToDebugMenu)
         Name = "frmDebugDashboard"
         Text = "frmDashboard"
         Panel1.ResumeLayout(False)
@@ -85,6 +85,6 @@ Partial Class frmDebugDashboard
 
     Friend WithEvents lblWorkCountLastWeek As Label
     Friend WithEvents lblDistinctAccLedgerCount As Label
-    Friend WithEvents btnGoToDebugMenu As Button
     Friend WithEvents Panel1 As Panel
+    Friend WithEvents btnGoBack As Button
 End Class

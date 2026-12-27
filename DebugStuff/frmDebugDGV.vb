@@ -106,4 +106,8 @@ Public Class frmDebugDGV
         DatabaseManager.SearchLoadContents("Employee", $"{passedColumn} LIKE '%{searchValue}%'", dgvDebug, allowedHeader)
 
     End Sub
+
+    Private Sub btnGoBack_Click(sender As Object, e As EventArgs) Handles btnGoBack.Click
+        PageControl.GoBack()
+    End Sub
 End Class

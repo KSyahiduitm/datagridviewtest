@@ -17,4 +17,8 @@ Public Class frmDebugDashboard
     Private Sub Label1_Click(sender As Object, e As EventArgs) Handles lblDistinctAccLedgerCount.Click
 
     End Sub
+
+    Private Sub btnGoBack_Click(sender As Object, e As EventArgs) Handles btnGoBack.Click
+        PageControl.GoBack()
+    End Sub
 End Class
