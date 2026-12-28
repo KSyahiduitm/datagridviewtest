@@ -1,4 +1,6 @@
 ﻿Imports System.Windows.Forms.DataVisualization.Charting
+Imports System.Globalization
+
 Public Class FinanceReportPanel
     Private Sub FinanceReportPanel_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         ' Tetapkan pilihan default ComboBox & bulan semasa
@@ -21,6 +23,22 @@ Public Class FinanceReportPanel
 
         ' Muatkan graf bar
         LoadSalesChart()
+
+        ' start database and load the completed jobs
+#If DEBUG Then
+        DatabaseManager.StartDatabase()
+#End If
+        Dim calendarMonth As String = DashboardQueryTemplate.ThisMonth("StartDate")
+        Dim sqlJobCondition As String = $"{calendarMonth} AND Status = 'Completed'"
+        lblJobsCompleted.Text = DatabaseManager.GetAggregateData("Job", "COUNT", "JobId", sqlJobCondition)
+
+        Dim rCalendarMonth As String = DashboardQueryTemplate.ThisMonth("EntryDate")
+        Dim sqlRevenueCondition As String = $"{rCalendarMonth} AND Sides = 'Credit' AND AccountCode = 'ACC-REV'"
+        lblTotalSales.Text = CDec(DatabaseManager.GetAggregateData("AccountEntry", "SUM", "Amount", sqlRevenueCondition)).ToString("C2", CultureInfo.CreateSpecificCulture("ms-MY"))
+
+        Dim cCalendarMonth As String = DashboardQueryTemplate.ThisMonth("EntryDate")
+        Dim sqlCostCondition As String = $"{rCalendarMonth} AND Sides = 'Debit' AND AccountCode = 'ACC-COST'"
+        lblTotalCostOut.Text = CDec(DatabaseManager.GetAggregateData("AccountEntry", "SUM", "Amount", sqlCostCondition)).ToString("C2", CultureInfo.CreateSpecificCulture("ms-MY"))
     End Sub
 
     Private Sub LoadSalesChart()
@@ -75,5 +93,8 @@ Public Class FinanceReportPanel
         Dim fin As New FinanceReportPanel()
         fin.Show()
         Me.Hide()
+    End Sub
+
+    Private Sub lblJobsCompleted_Click(sender As Object, e As EventArgs) Handles lblJobsCompleted.Click
     End Sub
 End Class
