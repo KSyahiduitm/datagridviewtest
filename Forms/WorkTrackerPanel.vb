@@ -77,4 +77,8 @@
         wt.Show()
         Me.Hide()
     End Sub
+
+    Private Sub btnEditStaff_Click(sender As Object, e As EventArgs) Handles btnEditStaff.Click
+
+    End Sub
 End Class
