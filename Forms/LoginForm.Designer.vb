@@ -146,7 +146,7 @@ Partial Class LoginForm
         MaximizeBox = False
         MinimizeBox = False
         Name = "LoginForm"
-        StartPosition = FormStartPosition.CenterParent
+        StartPosition = FormStartPosition.CenterScreen
         Text = "Log In"
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)

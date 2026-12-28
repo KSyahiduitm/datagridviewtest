@@ -23,7 +23,7 @@ Partial Class Dashboard
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Dashboard))
-        Panel1 = New Panel()
+        panelMain = New Panel()
         btnWorkTracker = New Button()
         brnFinanceReport = New Button()
         btnStock = New Button()
@@ -47,7 +47,7 @@ Partial Class Dashboard
         colNoJobd = New DataGridViewTextBoxColumn()
         colCustomers = New DataGridViewTextBoxColumn()
         colStatus = New DataGridViewTextBoxColumn()
-        Panel1.SuspendLayout()
+        panelMain.SuspendLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         Panel2.SuspendLayout()
         Panel3.SuspendLayout()
@@ -55,20 +55,20 @@ Partial Class Dashboard
         CType(dgvNewJobs, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
-        ' Panel1
+        ' panelMain
         ' 
-        Panel1.BackColor = Color.Gainsboro
-        Panel1.Controls.Add(btnWorkTracker)
-        Panel1.Controls.Add(brnFinanceReport)
-        Panel1.Controls.Add(btnStock)
-        Panel1.Controls.Add(btnJob)
-        Panel1.Controls.Add(btnDashboard)
-        Panel1.Controls.Add(Label1)
-        Panel1.Controls.Add(PictureBox1)
-        Panel1.Location = New Point(0, 0)
-        Panel1.Name = "Panel1"
-        Panel1.Size = New Size(267, 711)
-        Panel1.TabIndex = 0
+        panelMain.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
+        panelMain.Controls.Add(btnWorkTracker)
+        panelMain.Controls.Add(brnFinanceReport)
+        panelMain.Controls.Add(btnStock)
+        panelMain.Controls.Add(btnJob)
+        panelMain.Controls.Add(btnDashboard)
+        panelMain.Controls.Add(Label1)
+        panelMain.Controls.Add(PictureBox1)
+        panelMain.Location = New Point(0, 0)
+        panelMain.Name = "panelMain"
+        panelMain.Size = New Size(267, 711)
+        panelMain.TabIndex = 0
         ' 
         ' btnWorkTracker
         ' 
@@ -195,7 +195,7 @@ Partial Class Dashboard
         lblTodayJobs.Name = "lblTodayJobs"
         lblTodayJobs.Size = New Size(66, 79)
         lblTodayJobs.TabIndex = 1
-        lblTodayJobs.Text = "17"
+        lblTodayJobs.Text = "-"
         ' 
         ' Label2
         ' 
@@ -224,7 +224,7 @@ Partial Class Dashboard
         lblInProgress.Name = "lblInProgress"
         lblInProgress.Size = New Size(66, 79)
         lblInProgress.TabIndex = 2
-        lblInProgress.Text = "7"
+        lblInProgress.Text = "-"
         lblInProgress.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label3
@@ -254,7 +254,7 @@ Partial Class Dashboard
         lblDone.Name = "lblDone"
         lblDone.Size = New Size(66, 79)
         lblDone.TabIndex = 3
-        lblDone.Text = "4"
+        lblDone.Text = "-"
         lblDone.TextAlign = ContentAlignment.MiddleLeft
         ' 
         ' Label4
@@ -328,13 +328,13 @@ Partial Class Dashboard
         Controls.Add(Panel2)
         Controls.Add(btnNewJob)
         Controls.Add(lblDashboard)
-        Controls.Add(Panel1)
+        Controls.Add(panelMain)
         Icon = CType(resources.GetObject("$this.Icon"), Icon)
         Name = "Dashboard"
         StartPosition = FormStartPosition.CenterScreen
         Text = "Dashboard"
-        Panel1.ResumeLayout(False)
-        Panel1.PerformLayout()
+        panelMain.ResumeLayout(False)
+        panelMain.PerformLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         Panel2.ResumeLayout(False)
         Panel3.ResumeLayout(False)
@@ -344,7 +344,7 @@ Partial Class Dashboard
         PerformLayout()
     End Sub
 
-    Friend WithEvents Panel1 As Panel
+    Friend WithEvents panelMain As Panel
     Friend WithEvents Label1 As Label
     Friend WithEvents PictureBox1 As PictureBox
     Friend WithEvents lblDashboard As Label
