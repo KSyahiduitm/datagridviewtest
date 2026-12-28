@@ -6,12 +6,14 @@ Module DatabaseManager
     Public Dim ConnStr As String
 
     Public Sub StartDatabase()
-        Try
-            Dim firstLine As String = File.ReadLines("./Config.txt").FirstOrDefault()
-            ConnStr = firstLine
-        Catch ex As Exception
-            MessageBox.Show("Please create a ./Config.txt, put your Connection String for the database in the first line and try again")
-        End Try
+        Dim builder As New SqlConnectionStringBuilder()
+        Dim dbPath As String = System.IO.Path.Combine(Application.StartupPath, "Database\WorkshopDatabase.mdf")
+        builder.DataSource = "(LocalDB)\MSSQLLocalDB"
+        builder.AttachDBFilename = dbPath
+        builder.IntegratedSecurity = True
+
+        ConnStr = builder.ConnectionString
+        MessageBox.Show(ConnStr, "Hello")
     End Sub
 
     Public Sub LoadAllowedColumns(entity As String, dgv As DataGridView, allowedHeader As List(Of (Column As String, DisplayName As String)))
