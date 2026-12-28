@@ -135,4 +135,8 @@ Public Class frmDebugMenu
     Private Sub Button2_Click(sender As Object, e As EventArgs) Handles btnGoToDebugDashboard.Click
         OpenNewPage(frmDebugDashboard)
     End Sub
+
+    Private Sub Button2_Click_1(sender As Object, e As EventArgs) Handles Button2.Click
+        OpenNewPage(frmAccountLedger)
+    End Sub
 End Class

@@ -1,6 +1,4 @@
 ﻿Imports Microsoft.Data.SqlClient
-Imports System.Data.SqlClient
-Imports Microsoft.Data
 Imports System.IO
 
 
@@ -14,23 +12,6 @@ Module DatabaseManager
         Catch ex As Exception
             MessageBox.Show("Please create a ./Config.txt, put your Connection String for the database in the first line and try again")
         End Try
-    End Sub
-    Sub GetEntityAll()
-        Using conn As New SqlConnection(ConnStr)
-            conn.Open()
-            Using cmd As New SqlCommand("SELECT c.name AS ColumnName
-FROM sys.columns AS c
-WHERE c.object_Column = OBJECT_Column(N'dbo.Employee')
-ORDER BY c.column_Column;", conn) ' this returns all colums row, by row, for the Employee table
-                Using reader As SqlDataReader = cmd.ExecuteReader()
-                    While reader.Read()
-
-                        'reader(i).ToString()
-
-                    End While
-                End Using
-            End Using
-        End Using
     End Sub
 
     Public Sub LoadAllowedColumns(entity As String, dgv As DataGridView, allowedHeader As List(Of (Column As String, DisplayName As String)))
@@ -74,7 +55,6 @@ ORDER BY c.column_Column;", conn) ' this returns all colums row, by row, for the
                 End Using
             End Using
         End Using
-
     End Sub
 
     Public Sub SearchLoadContents(entity As String, conditions As String, dgv As DataGridView, allowedHeader As List(Of (Column As String, DisplayName As String)))
@@ -99,6 +79,29 @@ ORDER BY c.column_Column;", conn) ' this returns all colums row, by row, for the
             End Using
         End Using
     End Sub
+
+    ' get singular column
+    Public Function GetVectorColumn(column As String, entity As String, condition As String) As List(Of String)
+        Dim query As String = $"SELECT {column} FROM {entity} WHERE {condition};"
+        Dim columnValues As New List(Of String)()
+
+        Using conn As New SqlConnection(ConnStr)
+            Using cmd As New SqlCommand(query, conn)
+                conn.Open()
+
+                Using reader As SqlDataReader = cmd.ExecuteReader()
+                    While reader.Read()
+                        ' Index 0 refers to the first (and only) column in your SELECT query
+                        If Not reader.IsDBNull(0) Then
+                            columnValues.Add(reader.GetString(0))
+                        End If
+                    End While
+                End Using
+            End Using
+        End Using
+
+        Return columnValues
+    End Function
 
     Public Function GetAggregateData(entity As String, aggregateFunction As String, columnName As String, conditions As String) As Object
         'MessageBox.Show("Entity : " & entity & System.Environment.NewLine & "Column Name : " & columnName & System.Environment.NewLine & "Conditions : " & conditions)
