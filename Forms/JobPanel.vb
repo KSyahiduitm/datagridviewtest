@@ -52,9 +52,7 @@
     End Sub
 
     Private Sub btnDashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
-        Dim dash As New Dashboard()
-        dash.Show()
-        Me.Hide()
+        PageControl.OpenNewPage(Dashboard)
     End Sub
 
     Private Sub btnJob_Click(sender As Object, e As EventArgs) Handles btnJob.Click

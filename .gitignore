@@ -367,3 +367,4 @@ FodyWeavers.xsd
 /Database/TestQuery.sql
 /Database/WorkshopDatabase.mdf
 /Database/WorkshopDatabase_log.ldf
+/Config.txt

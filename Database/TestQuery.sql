@@ -113,3 +113,19 @@ FROM
     Employee AS e
 
 
+-- sum of sales this calendar
+SELECT
+    ae.Particular,
+    ae.AccountCode
+FROM AccountEntry AS ae
+WHERE ae.EntryDate >= DATEADD(month, DATEDIFF(month, 0, GETDATE()), 0)
+AND ae.Sides = 'Credit' AND ae.AccountCode = 'ACC-REV';
+
+-- sum of sales this calendar
+SELECT
+    ae.Particular,
+    ae.AccountCode
+FROM AccountEntry AS ae
+WHERE ae.EntryDate >= DATEADD(month, DATEDIFF(month, 0, GETDATE()), 0)
+AND ae.Sides = 'Debit' AND ae.AccountCode = 'ACC-COST'; -- AND ae.AccountCode = 'ACC-REV';
+

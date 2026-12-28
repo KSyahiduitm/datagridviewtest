@@ -1,1 +1,0 @@
-﻿Data Source=(LocalDB)\MSSQLLocalDB;Initial Catalog="C:\USERS\KU SYAHID\DOCUMENTS\UITM\20264\CSC301\GROUP PROJECT\MULTIPAGETEST\DATABASE\WORKSHOPDATABASE.MDF";Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=False;Application Intent=ReadWrite;Multi Subnet Failover=False;Command Timeout=30

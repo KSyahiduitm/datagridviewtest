@@ -1,4 +1,19 @@
-﻿# Procedure to redo database
+﻿# Procedure to create database
+1. Create a Service based database, name it WorkshopDatabase.mdf in folder: 'Database'
+2. View > Server Explorer
+3. Add connection, select WorkshopDatabase.mdf
+4. Go to Database > DatabaseCreator.sql
+5. Run it
+6. Do insert data procedure in redo database steps
+
+# IMPORTANT
+1. Go to Server Explorer
+2. Right click on database and select property
+3. Copy connection string
+4. GOTO Config.txt
+5. Replace ConnStr with that paste
+
+# Procedure to redo database
 ## 1 Delete the intended database
 1. goto SQL Server Object Explorer
 2. choose the intended database (make sure it is WORKSHOP.mdf)
@@ -20,9 +35,3 @@
 2. press see data
 3. confirm data is there
 
-# IMPORTANT
-1. Go to Server Explorer
-2. Right click on database and select property
-3. Copy connection string
-4. GOTO DbDebugSetup
-5. Replace ConnStr with that paste
