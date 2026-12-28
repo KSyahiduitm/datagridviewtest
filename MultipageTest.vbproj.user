@@ -10,6 +10,9 @@
     <Compile Update="DebugStuff\frmDebugMenu.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Forms\Dashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Forms\frmAccounting.Designer.vb">
       <SubType>Form</SubType>
     </Compile>

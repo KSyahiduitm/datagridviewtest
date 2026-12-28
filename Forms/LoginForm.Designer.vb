@@ -114,17 +114,17 @@ Partial Class LoginForm
         PasswordLabel.Size = New Size(220, 23)
         PasswordLabel.TabIndex = 12
         PasswordLabel.Text = "Password"
-        PasswordLabel.TextAlign = ContentAlignment.MiddleLeft
+        PasswordLabel.TextAlign = ContentAlignment.MiddleCenter
         ' 
         ' UsernameLabel
         ' 
         UsernameLabel.Font = New Font("Agency FB", 10F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        UsernameLabel.Location = New Point(291, 275)
+        UsernameLabel.Location = New Point(291, 274)
         UsernameLabel.Name = "UsernameLabel"
         UsernameLabel.Size = New Size(220, 23)
         UsernameLabel.TabIndex = 10
         UsernameLabel.Text = "Username"
-        UsernameLabel.TextAlign = ContentAlignment.MiddleLeft
+        UsernameLabel.TextAlign = ContentAlignment.TopCenter
         ' 
         ' LoginForm
         ' 
@@ -146,7 +146,6 @@ Partial Class LoginForm
         MaximizeBox = False
         MinimizeBox = False
         Name = "LoginForm"
-        SizeGripStyle = SizeGripStyle.Hide
         StartPosition = FormStartPosition.CenterParent
         Text = "Log In"
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
