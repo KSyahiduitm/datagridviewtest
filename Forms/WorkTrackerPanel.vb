@@ -76,40 +76,29 @@ Public Class WorkTrackerPanel
 
     ' Navigasi Sidebar
     Private Sub btnDashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
-        Dim dash As New Dashboard()
-        dash.Show()
-        Me.Hide()
+        PageControl.OpenNewPage(Dashboard)
     End Sub
 
     Private Sub btnJob_Click(sender As Object, e As EventArgs) Handles btnJob.Click
-        Dim job As New JobPanel()
-        job.Show()
-        Me.Hide()
+        PageControl.OpenNewPage(JobPanel)
     End Sub
 
     Private Sub btnStock_Click(sender As Object, e As EventArgs) Handles btnStock.Click
-        Dim inv As New InventoryPanel()
-        inv.Show()
-        Me.Hide()
+        PageControl.OpenNewPage(InventoryPanel)
     End Sub
 
     Private Sub btnFinance_Click(sender As Object, e As EventArgs) Handles brnFinanceReport.Click
-        Dim fin As New FinanceReportPanel()
-        fin.Show()
-        Me.Hide()
+        PageControl.OpenNewPage(FinanceReportPanel)
     End Sub
+    ' this is us bro :/
+    'Private Sub btnWorkTracker_Click(sender As Object, e As EventArgs) Handles btnWorkTracker.Click
+    '    Dim wt As New WorkTrackerPanel()
+    '    wt.Show()
+    '    Me.Hide()
 
-    Private Sub btnWorkTracker_Click(sender As Object, e As EventArgs) Handles btnWorkTracker.Click
-        Dim wt As New WorkTrackerPanel()
-        wt.Show()
-        Me.Hide()
-    End Sub
+    'End Sub
 
     Private Sub btnEditStaff_Click(sender As Object, e As EventArgs) Handles btnEditStaff.Click
-
-    End Sub
-
-    Private Sub dgvStaff_CellContentClick(sender As Object, e As DataGridViewCellEventArgs) Handles dgvStaff.CellContentClick
 
     End Sub
 End Class

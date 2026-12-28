@@ -13,7 +13,6 @@ Module DatabaseManager
         builder.IntegratedSecurity = True
 
         ConnStr = builder.ConnectionString
-        MessageBox.Show(ConnStr, "Hello")
     End Sub
 
     Public Sub LoadAllowedColumns(entity As String, dgv As DataGridView, allowedHeader As List(Of (Column As String, DisplayName As String)))
