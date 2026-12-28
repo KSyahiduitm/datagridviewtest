@@ -1,0 +1,42 @@
+﻿Public Class NewJobPanel
+    Private Sub btnSaveJobs_Click(sender As Object, e As EventArgs) Handles btnSaveJobs.Click
+        ' Semak jika ruangan utama masih kosong
+        If String.IsNullOrWhiteSpace(txtCustomerName.Text) OrElse String.IsNullOrWhiteSpace(txtNoPlat.Text) Then
+            MessageBox.Show("Sila isi Customer Name dan No. plat terlebih dahulu.", "Maklumat Tidak Lengkap", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            Return
+        End If
+
+        ' Contoh notifikasi berjaya (boleh sambung ke database kemudian)
+        Dim msg As String = "Job berjaya disimpan!" & vbCrLf &
+                            "Customer: " & txtCustomerName.Text & vbCrLf &
+                            "No. Plat: " & txtNoPlat.Text
+
+        MessageBox.Show(msg, "Berjaya", MessageBoxButtons.OK, MessageBoxIcon.Information)
+
+        ' Kosongkan semula semua TextBox
+        ClearFields()
+    End Sub
+
+    Private Sub ClearFields()
+        txtCustomerName.Clear()
+        txtNoPlat.Clear()
+        txtContact.Clear()
+        txtVehicleInformation.Clear()
+        txtFinalNotes.Clear()
+        txtInitialReview.Clear()
+        txtWhatHasBeenDone.Clear()
+        txtCustomerName.Focus()
+    End Sub
+
+    Private Sub btnDashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
+        Dim dash As New Dashboard()
+        dash.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub btnJob_Click(sender As Object, e As EventArgs) Handles btnJob.Click
+        Dim job As New JobPanel()
+        job.Show()
+        Me.Hide()
+    End Sub
+End Class

@@ -38,4 +38,10 @@ Public Class Dashboard
         job.Show()
         Me.Hide()
     End Sub
+
+    Private Sub btnNewJob_Click(sender As Object, e As EventArgs) Handles btnNewJob.Click
+        Dim newJob As New NewJobPanel()
+        newJob.Show()
+        Me.Hide()
+    End Sub
 End Class

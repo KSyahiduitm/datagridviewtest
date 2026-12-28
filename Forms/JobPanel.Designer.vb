@@ -53,6 +53,7 @@ Partial Class JobPanel
         btnNewJob.Size = New Size(199, 54)
         btnNewJob.TabIndex = 10
         btnNewJob.Text = "+ New Jobs"
+        btnNewJob.UseMnemonic = False
         btnNewJob.UseVisualStyleBackColor = False
         ' 
         ' lblDashboard
@@ -230,6 +231,7 @@ Partial Class JobPanel
         Controls.Add(lblDashboard)
         Controls.Add(Panel1)
         Name = "JobPanel"
+        StartPosition = FormStartPosition.CenterScreen
         Text = "JobPanel"
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         Panel1.ResumeLayout(False)
