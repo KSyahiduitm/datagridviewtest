@@ -80,4 +80,10 @@
         fin.Show()
         Me.Hide()
     End Sub
+
+    Private Sub btnWorkTracker_Click(sender As Object, e As EventArgs) Handles btnWorkTracker.Click
+        Dim wt As New WorkTrackerPanel()
+        wt.Show()
+        Me.Hide()
+    End Sub
 End Class

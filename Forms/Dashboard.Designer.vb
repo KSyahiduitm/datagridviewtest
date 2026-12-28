@@ -24,8 +24,9 @@ Partial Class Dashboard
     Private Sub InitializeComponent()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Dashboard))
         panelMain = New Panel()
+        btnLogout = New Button()
         btnWorkTracker = New Button()
-        brnFinanceReport = New Button()
+        btnFinanceReport = New Button()
         btnStock = New Button()
         btnJob = New Button()
         btnDashboard = New Button()
@@ -58,8 +59,9 @@ Partial Class Dashboard
         ' panelMain
         ' 
         panelMain.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
+        panelMain.Controls.Add(btnLogout)
         panelMain.Controls.Add(btnWorkTracker)
-        panelMain.Controls.Add(brnFinanceReport)
+        panelMain.Controls.Add(btnFinanceReport)
         panelMain.Controls.Add(btnStock)
         panelMain.Controls.Add(btnJob)
         panelMain.Controls.Add(btnDashboard)
@@ -69,6 +71,19 @@ Partial Class Dashboard
         panelMain.Name = "panelMain"
         panelMain.Size = New Size(267, 711)
         panelMain.TabIndex = 0
+        ' 
+        ' btnLogout
+        ' 
+        btnLogout.BackColor = Color.Transparent
+        btnLogout.FlatStyle = FlatStyle.Flat
+        btnLogout.Font = New Font("Agency FB", 12F)
+        btnLogout.Location = New Point(24, 644)
+        btnLogout.Name = "btnLogout"
+        btnLogout.Size = New Size(84, 49)
+        btnLogout.TabIndex = 7
+        btnLogout.Text = "Logout"
+        btnLogout.TextAlign = ContentAlignment.MiddleLeft
+        btnLogout.UseVisualStyleBackColor = False
         ' 
         ' btnWorkTracker
         ' 
@@ -83,18 +98,18 @@ Partial Class Dashboard
         btnWorkTracker.TextAlign = ContentAlignment.MiddleLeft
         btnWorkTracker.UseVisualStyleBackColor = False
         ' 
-        ' brnFinanceReport
+        ' btnFinanceReport
         ' 
-        brnFinanceReport.BackColor = Color.Transparent
-        brnFinanceReport.FlatStyle = FlatStyle.Flat
-        brnFinanceReport.Font = New Font("Agency FB", 12F)
-        brnFinanceReport.Location = New Point(24, 454)
-        brnFinanceReport.Name = "brnFinanceReport"
-        brnFinanceReport.Size = New Size(210, 64)
-        brnFinanceReport.TabIndex = 5
-        brnFinanceReport.Text = "Finance Report"
-        brnFinanceReport.TextAlign = ContentAlignment.MiddleLeft
-        brnFinanceReport.UseVisualStyleBackColor = False
+        btnFinanceReport.BackColor = Color.Transparent
+        btnFinanceReport.FlatStyle = FlatStyle.Flat
+        btnFinanceReport.Font = New Font("Agency FB", 12F)
+        btnFinanceReport.Location = New Point(24, 454)
+        btnFinanceReport.Name = "btnFinanceReport"
+        btnFinanceReport.Size = New Size(210, 64)
+        btnFinanceReport.TabIndex = 5
+        btnFinanceReport.Text = "Finance Report"
+        btnFinanceReport.TextAlign = ContentAlignment.MiddleLeft
+        btnFinanceReport.UseVisualStyleBackColor = False
         ' 
         ' btnStock
         ' 
@@ -288,6 +303,7 @@ Partial Class Dashboard
         dgvNewJobs.Location = New Point(323, 383)
         dgvNewJobs.Name = "dgvNewJobs"
         dgvNewJobs.ReadOnly = True
+        dgvNewJobs.RowHeadersVisible = False
         dgvNewJobs.RowHeadersWidth = 62
         dgvNewJobs.SelectionMode = DataGridViewSelectionMode.FullRowSelect
         dgvNewJobs.Size = New Size(832, 285)
@@ -349,7 +365,7 @@ Partial Class Dashboard
     Friend WithEvents PictureBox1 As PictureBox
     Friend WithEvents lblDashboard As Label
     Friend WithEvents btnWorkTracker As Button
-    Friend WithEvents brnFinanceReport As Button
+    Friend WithEvents btnFinanceReport As Button
     Friend WithEvents btnStock As Button
     Friend WithEvents btnJob As Button
     Friend WithEvents btnDashboard As Button
@@ -368,4 +384,5 @@ Partial Class Dashboard
     Friend WithEvents colNoJobd As DataGridViewTextBoxColumn
     Friend WithEvents colCustomers As DataGridViewTextBoxColumn
     Friend WithEvents colStatus As DataGridViewTextBoxColumn
+    Friend WithEvents btnLogout As Button
 End Class

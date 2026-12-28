@@ -33,7 +33,7 @@ Namespace My
         
         <Global.System.Diagnostics.DebuggerStepThroughAttribute()>  _
         Protected Overrides Sub OnCreateMainForm()
-            Me.MainForm = Global.MultipageTest.FinanceReportPanel
+            Me.MainForm = Global.MultipageTest.WorkTrackerPanel
         End Sub
         
         <Global.System.Diagnostics.DebuggerStepThroughAttribute()>  _

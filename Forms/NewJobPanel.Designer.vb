@@ -31,6 +31,7 @@ Partial Class NewJobPanel
         Label1 = New Label()
         PictureBox1 = New PictureBox()
         Panel1 = New Panel()
+        btnLogout = New Button()
         Label2 = New Label()
         txtCustomerName = New TextBox()
         txtNoPlat = New TextBox()
@@ -148,6 +149,7 @@ Partial Class NewJobPanel
         ' Panel1
         ' 
         Panel1.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
+        Panel1.Controls.Add(btnLogout)
         Panel1.Controls.Add(btnWorkTracker)
         Panel1.Controls.Add(brnFinanceReport)
         Panel1.Controls.Add(btnStock)
@@ -155,10 +157,23 @@ Partial Class NewJobPanel
         Panel1.Controls.Add(btnDashboard)
         Panel1.Controls.Add(Label1)
         Panel1.Controls.Add(PictureBox1)
-        Panel1.Location = New Point(14, 0)
+        Panel1.Location = New Point(1, 0)
         Panel1.Name = "Panel1"
-        Panel1.Size = New Size(283, 711)
+        Panel1.Size = New Size(284, 711)
         Panel1.TabIndex = 13
+        ' 
+        ' btnLogout
+        ' 
+        btnLogout.BackColor = Color.Transparent
+        btnLogout.FlatStyle = FlatStyle.Flat
+        btnLogout.Font = New Font("Agency FB", 12F)
+        btnLogout.Location = New Point(24, 634)
+        btnLogout.Name = "btnLogout"
+        btnLogout.Size = New Size(84, 49)
+        btnLogout.TabIndex = 8
+        btnLogout.Text = "Logout"
+        btnLogout.TextAlign = ContentAlignment.MiddleLeft
+        btnLogout.UseVisualStyleBackColor = False
         ' 
         ' Label2
         ' 
@@ -294,6 +309,7 @@ Partial Class NewJobPanel
         ' 
         AutoScaleDimensions = New SizeF(10F, 25F)
         AutoScaleMode = AutoScaleMode.Font
+        BackColor = Color.White
         ClientSize = New Size(1183, 711)
         Controls.Add(btnSaveJobs)
         Controls.Add(txtWhatHasBeenDone)
@@ -346,4 +362,5 @@ Partial Class NewJobPanel
     Friend WithEvents txtWhatHasBeenDone As TextBox
     Friend WithEvents Label8 As Label
     Friend WithEvents btnSaveJobs As Button
+    Friend WithEvents btnLogout As Button
 End Class

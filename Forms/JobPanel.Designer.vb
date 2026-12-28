@@ -32,6 +32,7 @@ Partial Class JobPanel
         Label1 = New Label()
         PictureBox1 = New PictureBox()
         Panel1 = New Panel()
+        btnLogout = New Button()
         dgvJobs = New DataGridView()
         colNoJobs = New DataGridViewTextBoxColumn()
         colCustomers = New DataGridViewTextBoxColumn()
@@ -154,6 +155,7 @@ Partial Class JobPanel
         ' Panel1
         ' 
         Panel1.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
+        Panel1.Controls.Add(btnLogout)
         Panel1.Controls.Add(btnWorkTracker)
         Panel1.Controls.Add(brnFinanceReport)
         Panel1.Controls.Add(btnStock)
@@ -165,6 +167,19 @@ Partial Class JobPanel
         Panel1.Name = "Panel1"
         Panel1.Size = New Size(283, 711)
         Panel1.TabIndex = 8
+        ' 
+        ' btnLogout
+        ' 
+        btnLogout.BackColor = Color.Transparent
+        btnLogout.FlatStyle = FlatStyle.Flat
+        btnLogout.Font = New Font("Agency FB", 12F)
+        btnLogout.Location = New Point(24, 641)
+        btnLogout.Name = "btnLogout"
+        btnLogout.Size = New Size(84, 49)
+        btnLogout.TabIndex = 13
+        btnLogout.Text = "Logout"
+        btnLogout.TextAlign = ContentAlignment.MiddleLeft
+        btnLogout.UseVisualStyleBackColor = False
         ' 
         ' dgvJobs
         ' 
@@ -178,6 +193,7 @@ Partial Class JobPanel
         dgvJobs.Location = New Point(314, 235)
         dgvJobs.Name = "dgvJobs"
         dgvJobs.ReadOnly = True
+        dgvJobs.RowHeadersVisible = False
         dgvJobs.RowHeadersWidth = 62
         dgvJobs.SelectionMode = DataGridViewSelectionMode.FullRowSelect
         dgvJobs.Size = New Size(838, 464)
@@ -256,4 +272,5 @@ Partial Class JobPanel
     Friend WithEvents colCustomers As DataGridViewTextBoxColumn
     Friend WithEvents colWorkToDo As DataGridViewTextBoxColumn
     Friend WithEvents colStatus As DataGridViewTextBoxColumn
+    Friend WithEvents btnLogout As Button
 End Class

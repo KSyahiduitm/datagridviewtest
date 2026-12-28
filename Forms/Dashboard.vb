@@ -47,7 +47,7 @@ Public Class Dashboard
         Me.Hide()
     End Sub
 
-    Private Sub brnFinanceReport_Click(sender As Object, e As EventArgs) Handles brnFinanceReport.Click
+    Private Sub btnFinanceReport_Click(sender As Object, e As EventArgs) Handles btnFinanceReport.Click
         Dim fin As New FinanceReportPanel()
         fin.Show()
         Me.Hide()
@@ -55,5 +55,11 @@ Public Class Dashboard
 
     Private Sub dgvNewJobs_CellContentClick(sender As Object, e As DataGridViewCellEventArgs) Handles dgvNewJobs.CellContentClick
 
+    End Sub
+
+    Private Sub btnWorkTracker_Click(sender As Object, e As EventArgs) Handles btnWorkTracker.Click
+        Dim wt As New WorkTrackerPanel()
+        wt.Show()
+        Me.Hide()
     End Sub
 End Class

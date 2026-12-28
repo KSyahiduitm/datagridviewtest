@@ -26,6 +26,7 @@ Partial Class FinanceReportPanel
         Dim Legend1 As System.Windows.Forms.DataVisualization.Charting.Legend = New DataVisualization.Charting.Legend()
         Dim Series1 As System.Windows.Forms.DataVisualization.Charting.Series = New DataVisualization.Charting.Series()
         Panel1 = New Panel()
+        btnLogout = New Button()
         btnWorkTracker = New Button()
         brnFinanceReport = New Button()
         btnStock = New Button()
@@ -65,6 +66,7 @@ Partial Class FinanceReportPanel
         ' Panel1
         ' 
         Panel1.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
+        Panel1.Controls.Add(btnLogout)
         Panel1.Controls.Add(btnWorkTracker)
         Panel1.Controls.Add(brnFinanceReport)
         Panel1.Controls.Add(btnStock)
@@ -76,6 +78,19 @@ Partial Class FinanceReportPanel
         Panel1.Name = "Panel1"
         Panel1.Size = New Size(284, 772)
         Panel1.TabIndex = 34
+        ' 
+        ' btnLogout
+        ' 
+        btnLogout.BackColor = Color.Transparent
+        btnLogout.FlatStyle = FlatStyle.Flat
+        btnLogout.Font = New Font("Agency FB", 12F)
+        btnLogout.Location = New Point(24, 640)
+        btnLogout.Name = "btnLogout"
+        btnLogout.Size = New Size(84, 49)
+        btnLogout.TabIndex = 46
+        btnLogout.Text = "Logout"
+        btnLogout.TextAlign = ContentAlignment.MiddleLeft
+        btnLogout.UseVisualStyleBackColor = False
         ' 
         ' btnWorkTracker
         ' 
@@ -425,4 +440,5 @@ Partial Class FinanceReportPanel
     Friend WithEvents colNoJob As DataGridViewTextBoxColumn
     Friend WithEvents colCustomer As DataGridViewTextBoxColumn
     Friend WithEvents colRM As DataGridViewTextBoxColumn
+    Friend WithEvents btnLogout As Button
 End Class

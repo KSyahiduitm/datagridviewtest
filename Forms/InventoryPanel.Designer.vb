@@ -23,6 +23,7 @@ Partial Class InventoryPanel
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Panel1 = New Panel()
+        btnLogout = New Button()
         btnWorkTracker = New Button()
         brnFinanceReport = New Button()
         btnStock = New Button()
@@ -46,6 +47,7 @@ Partial Class InventoryPanel
         ' Panel1
         ' 
         Panel1.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
+        Panel1.Controls.Add(btnLogout)
         Panel1.Controls.Add(btnWorkTracker)
         Panel1.Controls.Add(brnFinanceReport)
         Panel1.Controls.Add(btnStock)
@@ -57,6 +59,19 @@ Partial Class InventoryPanel
         Panel1.Name = "Panel1"
         Panel1.Size = New Size(290, 711)
         Panel1.TabIndex = 30
+        ' 
+        ' btnLogout
+        ' 
+        btnLogout.BackColor = Color.Transparent
+        btnLogout.FlatStyle = FlatStyle.Flat
+        btnLogout.Font = New Font("Agency FB", 12F)
+        btnLogout.Location = New Point(24, 635)
+        btnLogout.Name = "btnLogout"
+        btnLogout.Size = New Size(84, 49)
+        btnLogout.TabIndex = 34
+        btnLogout.Text = "Logout"
+        btnLogout.TextAlign = ContentAlignment.MiddleLeft
+        btnLogout.UseVisualStyleBackColor = False
         ' 
         ' btnWorkTracker
         ' 
@@ -178,6 +193,7 @@ Partial Class InventoryPanel
         dgvStock.Location = New Point(359, 113)
         dgvStock.Name = "dgvStock"
         dgvStock.ReadOnly = True
+        dgvStock.RowHeadersVisible = False
         dgvStock.RowHeadersWidth = 62
         dgvStock.SelectionMode = DataGridViewSelectionMode.FullRowSelect
         dgvStock.Size = New Size(774, 541)
@@ -256,4 +272,5 @@ Partial Class InventoryPanel
     Friend WithEvents colBalance As DataGridViewTextBoxColumn
     Friend WithEvents colMinimum As DataGridViewTextBoxColumn
     Friend WithEvents colStatus As DataGridViewTextBoxColumn
+    Friend WithEvents btnLogout As Button
 End Class
