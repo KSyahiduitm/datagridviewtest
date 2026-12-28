@@ -65,10 +65,12 @@ Public Class WorkTrackerPanel
         Dim keyword As String = txtSearchStaff.Text.Trim().ToLower()
 
         For Each row As DataGridViewRow In dgvStaff.Rows
-            Dim staffId As String = If(row.Cells("colStaffID").Value?.ToString().ToLower(), "")
-            Dim staffName As String = If(row.Cells("colStaffName").Value?.ToString().ToLower(), "")
+            Dim staffId As String = If(row.Cells("EmployeeID").Value?.ToString().ToLower(), "")
+            Dim staffFName As String = If(row.Cells("EmployeeFName").Value?.ToString().ToLower(), "")
+            Dim staffLName As String = If(row.Cells("EmployeeLName").Value?.ToString().ToLower(), "")
 
-            row.Visible = staffId.Contains(keyword) OrElse staffName.Contains(keyword)
+
+            row.Visible = staffId.Contains(keyword) OrElse staffFName.Contains(keyword) OrElse staffLName.Contains(keyword)
         Next
     End Sub
 
