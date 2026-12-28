@@ -1,4 +1,8 @@
-﻿Public Class WorkTrackerPanel
+﻿Imports MultipageTest.DynamicDGVModule
+
+Public Class WorkTrackerPanel
+    Dim _searchConfig As SearchConfig
+
     Private Sub WorkTrackerPanel_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         ' Gaya header jadual
         dgvStaff.EnableHeadersVisualStyles = False
@@ -6,21 +10,39 @@
         dgvStaff.ColumnHeadersDefaultCellStyle.Font = New Font("Segoe UI", 10, FontStyle.Bold)
         dgvStaff.ColumnHeadersHeight = 40
         dgvStaff.RowTemplate.Height = 38
+#If DEBUG Then
+        DatabaseManager.StartDatabase()
+#End If
 
-        ' Tambah data contoh
-        dgvStaff.Rows.Add("IT-0090", "John Doe", "Finance", "20% Error Rate", "Intern")
-        dgvStaff.Rows.Add("PT-0023", "Jane Doe", "Workshop", "20 Job/week", "Part-Time")
-        dgvStaff.Rows.Add("FT-0300", "Fulan", "Workshop", "16 job/week", "Full Time")
-        dgvStaff.Rows.Add("FT-3612", "Fulanah", "Inventory", "3% Error Rate", "Full Time")
-
+        '(ColumnName, Display Name)
+        _searchConfig = New SearchConfig With {
+            .TableName = "Employee",
+            .DefaultPlaceholder = "Default placeholder goes here",
+            .AllowedHeaders = New List(Of (Id As String, Name As String)) From {
+                ("EmployeeID", "Employee ID"),
+                ("EmployeeFName", "First Name"),
+                ("EmployeeLName", "Last Name"),
+                ("EmployeeDepartment", "Department"),
+                ("EmployeeKPI", "KPI"),
+                ("EmployeeStatus", "Status")
+            },
+            .SearchableColumns = New List(Of (Id As String, Name As String)) From {
+                ("StaffLName", "Staff Name")
+            },
+            .DateColumns = New HashSet(Of String)(StringComparer.OrdinalIgnoreCase) From {
+                Nothing
+            },
+            .BaseWhereCondition = $"1=1"
+        }
+        DynamicDGVModule.InitializeSearch(_searchConfig, dgvStaff, New ComboBox(), txtSearchStaff)
         ApplyStatusColors()
         dgvStaff.ClearSelection()
     End Sub
 
     Private Sub ApplyStatusColors()
         For Each row As DataGridViewRow In dgvStaff.Rows
-            Dim status As String = If(row.Cells("colStatus").Value?.ToString(), "")
-            Dim cell = row.Cells("colStatus").Style
+            Dim status As String = If(row.Cells("EmployeeStatus").Value?.ToString(), "")
+            Dim cell = row.Cells("EmployeeStatus").Style
 
             If status = "Intern" Then
                 cell.BackColor = Color.FromArgb(255, 226, 122) ' Kuning
@@ -30,6 +52,9 @@
                 cell.ForeColor = Color.Black
             ElseIf status = "Full Time" Then
                 cell.BackColor = Color.White
+                cell.ForeColor = Color.Black
+            ElseIf status = "Dismissed" Then
+                cell.BackColor = Color.Red
                 cell.ForeColor = Color.Black
             End If
         Next
@@ -79,6 +104,10 @@
     End Sub
 
     Private Sub btnEditStaff_Click(sender As Object, e As EventArgs) Handles btnEditStaff.Click
+
+    End Sub
+
+    Private Sub dgvStaff_CellContentClick(sender As Object, e As DataGridViewCellEventArgs) Handles dgvStaff.CellContentClick
 
     End Sub
 End Class

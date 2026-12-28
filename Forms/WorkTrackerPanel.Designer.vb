@@ -52,7 +52,7 @@ Partial Class WorkTrackerPanel
         btnLogout.FlatStyle = FlatStyle.Flat
         btnLogout.Font = New Font("Agency FB", 12F)
         btnLogout.Location = New Point(17, 386)
-        btnLogout.Margin = New Padding(2, 2, 2, 2)
+        btnLogout.Margin = New Padding(2)
         btnLogout.Name = "btnLogout"
         btnLogout.Size = New Size(59, 29)
         btnLogout.TabIndex = 7
@@ -66,7 +66,7 @@ Partial Class WorkTrackerPanel
         btnNewStaff.FlatStyle = FlatStyle.Flat
         btnNewStaff.Font = New Font("Bahnschrift SemiBold", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnNewStaff.Location = New Point(667, 19)
-        btnNewStaff.Margin = New Padding(2, 2, 2, 2)
+        btnNewStaff.Margin = New Padding(2)
         btnNewStaff.Name = "btnNewStaff"
         btnNewStaff.Size = New Size(139, 32)
         btnNewStaff.TabIndex = 10
@@ -90,7 +90,7 @@ Partial Class WorkTrackerPanel
         btnWorkTracker.FlatStyle = FlatStyle.Flat
         btnWorkTracker.Font = New Font("Agency FB", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnWorkTracker.Location = New Point(17, 331)
-        btnWorkTracker.Margin = New Padding(2, 2, 2, 2)
+        btnWorkTracker.Margin = New Padding(2)
         btnWorkTracker.Name = "btnWorkTracker"
         btnWorkTracker.Size = New Size(147, 38)
         btnWorkTracker.TabIndex = 6
@@ -104,7 +104,7 @@ Partial Class WorkTrackerPanel
         brnFinanceReport.FlatStyle = FlatStyle.Flat
         brnFinanceReport.Font = New Font("Agency FB", 12F)
         brnFinanceReport.Location = New Point(17, 272)
-        brnFinanceReport.Margin = New Padding(2, 2, 2, 2)
+        brnFinanceReport.Margin = New Padding(2)
         brnFinanceReport.Name = "brnFinanceReport"
         brnFinanceReport.Size = New Size(147, 38)
         brnFinanceReport.TabIndex = 5
@@ -118,7 +118,7 @@ Partial Class WorkTrackerPanel
         btnStock.FlatStyle = FlatStyle.Flat
         btnStock.Font = New Font("Agency FB", 12F)
         btnStock.Location = New Point(17, 217)
-        btnStock.Margin = New Padding(2, 2, 2, 2)
+        btnStock.Margin = New Padding(2)
         btnStock.Name = "btnStock"
         btnStock.Size = New Size(147, 38)
         btnStock.TabIndex = 4
@@ -132,7 +132,7 @@ Partial Class WorkTrackerPanel
         btnJob.FlatStyle = FlatStyle.Flat
         btnJob.Font = New Font("Agency FB", 12F)
         btnJob.Location = New Point(17, 163)
-        btnJob.Margin = New Padding(2, 2, 2, 2)
+        btnJob.Margin = New Padding(2)
         btnJob.Name = "btnJob"
         btnJob.Size = New Size(147, 38)
         btnJob.TabIndex = 3
@@ -146,7 +146,7 @@ Partial Class WorkTrackerPanel
         btnDashboard.FlatStyle = FlatStyle.Flat
         btnDashboard.Font = New Font("Agency FB", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         btnDashboard.Location = New Point(17, 114)
-        btnDashboard.Margin = New Padding(2, 2, 2, 2)
+        btnDashboard.Margin = New Padding(2)
         btnDashboard.Name = "btnDashboard"
         btnDashboard.Size = New Size(147, 38)
         btnDashboard.TabIndex = 2
@@ -169,7 +169,7 @@ Partial Class WorkTrackerPanel
         ' 
         PictureBox1.Image = My.Resources.Resources.Yellow
         PictureBox1.Location = New Point(17, 27)
-        PictureBox1.Margin = New Padding(2, 2, 2, 2)
+        PictureBox1.Margin = New Padding(2)
         PictureBox1.Name = "PictureBox1"
         PictureBox1.Size = New Size(59, 49)
         PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
@@ -188,7 +188,7 @@ Partial Class WorkTrackerPanel
         panelMain.Controls.Add(Label1)
         panelMain.Controls.Add(PictureBox1)
         panelMain.Location = New Point(-4, 0)
-        panelMain.Margin = New Padding(2, 2, 2, 2)
+        panelMain.Margin = New Padding(2)
         panelMain.Name = "panelMain"
         panelMain.Size = New Size(186, 427)
         panelMain.TabIndex = 8
@@ -199,7 +199,7 @@ Partial Class WorkTrackerPanel
         btnEditStaff.FlatStyle = FlatStyle.Flat
         btnEditStaff.Font = New Font("Bahnschrift SemiBold", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnEditStaff.Location = New Point(508, 19)
-        btnEditStaff.Margin = New Padding(2, 2, 2, 2)
+        btnEditStaff.Margin = New Padding(2)
         btnEditStaff.Name = "btnEditStaff"
         btnEditStaff.Size = New Size(139, 32)
         btnEditStaff.TabIndex = 11
@@ -209,7 +209,7 @@ Partial Class WorkTrackerPanel
         ' txtSearchStaff
         ' 
         txtSearchStaff.Location = New Point(220, 88)
-        txtSearchStaff.Margin = New Padding(2, 2, 2, 2)
+        txtSearchStaff.Margin = New Padding(2)
         txtSearchStaff.Name = "txtSearchStaff"
         txtSearchStaff.PlaceholderText = "Find Name / Staff ID"
         txtSearchStaff.Size = New Size(246, 23)
@@ -225,7 +225,7 @@ Partial Class WorkTrackerPanel
         dgvStaff.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         dgvStaff.Columns.AddRange(New DataGridViewColumn() {colStaffID, colStaffName, colDepartment, colKPI, colStatus})
         dgvStaff.Location = New Point(220, 114)
-        dgvStaff.Margin = New Padding(2, 2, 2, 2)
+        dgvStaff.Margin = New Padding(2)
         dgvStaff.Name = "dgvStaff"
         dgvStaff.ReadOnly = True
         dgvStaff.RowHeadersVisible = False
@@ -281,7 +281,7 @@ Partial Class WorkTrackerPanel
         Controls.Add(btnNewStaff)
         Controls.Add(lbl)
         Controls.Add(panelMain)
-        Margin = New Padding(2, 2, 2, 2)
+        Margin = New Padding(2)
         Name = "WorkTrackerPanel"
         StartPosition = FormStartPosition.CenterScreen
         Text = "Work Tracker"

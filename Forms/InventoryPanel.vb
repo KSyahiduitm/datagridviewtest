@@ -3,6 +3,11 @@
 Public Class InventoryPanel
     Dim _searchConfig As SearchConfig
     Private Sub InventoryPanel_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        dgvStock.EnableHeadersVisualStyles = False
+        dgvStock.ColumnHeadersDefaultCellStyle.BackColor = Color.FromArgb(224, 224, 224)
+        dgvStock.ColumnHeadersDefaultCellStyle.Font = New Font("Segoe UI", 10, FontStyle.Bold)
+        dgvStock.ColumnHeadersHeight = 40
+        dgvStock.RowTemplate.Height = 38
 #If DEBUG Then
         DatabaseManager.StartDatabase()
 #End If
@@ -26,11 +31,6 @@ Public Class InventoryPanel
             .BaseWhereCondition = $"1=1"
         }
         DynamicDGVModule.InitializeSearch(_searchConfig, dgvStock, New ComboBox(), New TextBox())
-        dgvStock.DefaultCellStyle.WrapMode = DataGridViewTriState.True
-        dgvStock.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells
-        dgvStock.ResumeLayout()
-
-        MessageBox.Show($"{dgvStock.ColumnCount}", "Title")
     End Sub
 
     Private Sub ApplyStatusColors()
