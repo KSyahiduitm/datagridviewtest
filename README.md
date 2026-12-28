@@ -20,8 +20,6 @@
 2. press see data
 3. confirm data is there
 
-
-
 # IMPORTANT
 1. Go to Server Explorer
 2. Right click on database and select property

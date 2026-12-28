@@ -1,10 +1,20 @@
-﻿Imports System.Data.SqlClient
+﻿Imports Microsoft.Data.SqlClient
+Imports System.Data.SqlClient
 Imports Microsoft.Data
-Imports Microsoft.Data.SqlClient
+Imports System.IO
 
 
 Module DatabaseManager
-    Dim ConnStr As String = DbDebugSetup.ConnStr
+    Public Dim ConnStr As String
+
+    Public Sub StartDatabase()
+        Try
+            Dim firstLine As String = File.ReadLines("./Config.txt").FirstOrDefault()
+            ConnStr = firstLine
+        Catch ex As Exception
+            MessageBox.Show("Please create a ./Config.txt, put your Connection String for the database in the first line and try again")
+        End Try
+    End Sub
     Sub GetEntityAll()
         Using conn As New SqlConnection(ConnStr)
             conn.Open()
@@ -95,7 +105,8 @@ ORDER BY c.column_Column;", conn) ' this returns all colums row, by row, for the
 
         Using conn As New SqlConnection(ConnStr)
             conn.Open()
-            Using cmd As New SqlCommand($"SELECT {aggregateFunction}({columnName}) FROM dbo.{entity} WHERE {conditions}", conn)
+            Dim query As String = $"SELECT {aggregateFunction}({columnName}) FROM dbo.{entity} WHERE {conditions}"
+            Using cmd As New SqlCommand(query, conn)
                 Return cmd.ExecuteScalar().ToString()
             End Using
         End Using

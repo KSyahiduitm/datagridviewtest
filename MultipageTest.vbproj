@@ -46,7 +46,7 @@
 		<None Update="Database\WorkshopDatabase_log.ldf">
 		  <CopyToOutputDirectory>Always</CopyToOutputDirectory>
 		</None>
-		<None Update="DebugStuff\Config.txt">
+		<None Update="Config.txt">
 		  <CopyToOutputDirectory>Always</CopyToOutputDirectory>
 		</None>
 		<None Update="My Project\Application.myapp">

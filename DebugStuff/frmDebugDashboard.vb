@@ -3,9 +3,9 @@
 Public Class frmDebugDashboard
     Private Sub frmDebugDashboard_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Dim calendar As String = DashboardQueryTemplate.LastSevenDay("StartDate")
-        Dim query As String = $" {calendar} AND Status = 'Completed' "
+        Dim condition As String = $" {calendar} AND Status = 'Completed' "
 
-        lblWorkCountLastWeek.Text = "Number Of Completed Jobs This Week" & System.Environment.NewLine & DatabaseManager.GetAggregateData("Job", "COUNT", "JobId", query)
+        lblWorkCountLastWeek.Text = "Number Of Completed Jobs This Week" & System.Environment.NewLine & DatabaseManager.GetAggregateData("Job", "COUNT", "JobId", condition)
 
         lblDistinctAccLedgerCount.Text = "Number Of Accounts" & System.Environment.NewLine & DatabaseManager.GetAggregateData("AccountLedger", "COUNT", "AccountName", "1=1")
 

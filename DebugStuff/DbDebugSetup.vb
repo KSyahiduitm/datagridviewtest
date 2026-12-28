@@ -3,12 +3,7 @@ Imports Microsoft.Data.SqlClient
 Imports System.Linq
 
 Public Class DbDebugSetup
-    Public Shared ConnStr As String
-
-    Public Shared Sub StartDatabase()
-        Dim firstLine As String = File.ReadLines("./DebugStuff/Config.txt").FirstOrDefault()
-        ConnStr = firstLine
-    End Sub
+    Public Shared ConnStr As String = DatabaseManager.ConnStr
 
     Public Shared Sub InitTestDatabase()
         Using conn As New SqlConnection(ConnStr)
@@ -42,8 +37,6 @@ Public Class DbDebugSetup
     "Customer", "Car", "Job", "MechanicJob", "JobBilling", "PartEntry", "ServiceEntry",
     "AccountLedger", "AccountEntry"
 }
-        '"Entry",
-        '"AccountLedger",
         For Each tbl In tables
             Dim sql As String = $"DELETE FROM [dbo].[{tbl}];"
             Try
@@ -55,10 +48,5 @@ Public Class DbDebugSetup
                 Continue For
             End Try
         Next
-
-        ''Reset IDENTITY counter on Entry so Folio starts back at 1
-        'Using cmd As New SqlCommand("DBCC CHECKIDENT ('[dbo].[Entry]', RESEED, 0);", conn)
-        '    cmd.ExecuteNonQuery()
-        'End Using
     End Sub
 End Class

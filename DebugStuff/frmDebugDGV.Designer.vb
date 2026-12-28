@@ -24,12 +24,12 @@ Partial Class frmDebugDGV
     Private Sub InitializeComponent()
         dgvDebug = New DataGridView()
         TableLayoutPanel1 = New TableLayoutPanel()
-        btnGoToDebugMenu = New Button()
         TableLayoutPanel2 = New TableLayoutPanel()
         btnStartSearch = New Button()
         txtSearch = New TextBox()
         cbxParameter = New ComboBox()
         FlowLayoutPanel1 = New FlowLayoutPanel()
+        btnGoToDebugMenu = New Button()
         btnGoBack = New Button()
         CType(dgvDebug, ComponentModel.ISupportInitialize).BeginInit()
         TableLayoutPanel1.SuspendLayout()
@@ -67,15 +67,6 @@ Partial Class frmDebugDGV
         TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Absolute, 178F))
         TableLayoutPanel1.Size = New Size(1266, 732)
         TableLayoutPanel1.TabIndex = 1
-        ' 
-        ' btnGoToDebugMenu
-        ' 
-        btnGoToDebugMenu.Location = New Point(3, 3)
-        btnGoToDebugMenu.Name = "btnGoToDebugMenu"
-        btnGoToDebugMenu.Size = New Size(94, 23)
-        btnGoToDebugMenu.TabIndex = 0
-        btnGoToDebugMenu.Text = "Go to debug"
-        btnGoToDebugMenu.UseVisualStyleBackColor = True
         ' 
         ' TableLayoutPanel2
         ' 
@@ -127,6 +118,15 @@ Partial Class frmDebugDGV
         FlowLayoutPanel1.Name = "FlowLayoutPanel1"
         FlowLayoutPanel1.Size = New Size(103, 100)
         FlowLayoutPanel1.TabIndex = 5
+        ' 
+        ' btnGoToDebugMenu
+        ' 
+        btnGoToDebugMenu.Location = New Point(3, 3)
+        btnGoToDebugMenu.Name = "btnGoToDebugMenu"
+        btnGoToDebugMenu.Size = New Size(94, 23)
+        btnGoToDebugMenu.TabIndex = 0
+        btnGoToDebugMenu.Text = "Go to debug"
+        btnGoToDebugMenu.UseVisualStyleBackColor = True
         ' 
         ' btnGoBack
         ' 
