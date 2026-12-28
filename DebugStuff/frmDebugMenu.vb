@@ -136,7 +136,7 @@ Public Class frmDebugMenu
         OpenNewPage(frmDebugDashboard)
     End Sub
 
-    Private Sub Button2_Click_1(sender As Object, e As EventArgs) Handles Button2.Click
+    Private Sub Button2_Click_1(sender As Object, e As EventArgs) Handles btnGoToAccountingProto.Click
         OpenNewPage(frmAccountLedger)
     End Sub
 End Class

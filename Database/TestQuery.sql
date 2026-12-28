@@ -39,6 +39,12 @@ ORDER BY
     al.AccountCode;
 
 
+SELECT
+    *
+FROM AccountEntry AS ae
+WHERE
+    ae.Sides = 'Debit';
+
 -- Outstanding
 SELECT
     al.AccountName,

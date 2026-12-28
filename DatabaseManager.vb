@@ -63,7 +63,6 @@ Module DatabaseManager
             conn.Open()
             Dim header As String = String.Join(",", allowedHeader)
             Using cmd As New SqlCommand($"SELECT * FROM dbo.{entity} WHERE {conditions}", conn)
-                MessageBox.Show($"SELECT * FROM dbo.{entity} WHERE {conditions}")
                 Using adapter As New SqlDataAdapter(cmd)
                     Dim table As New DataTable()
                     Try
@@ -104,8 +103,6 @@ Module DatabaseManager
     End Function
 
     Public Function GetAggregateData(entity As String, aggregateFunction As String, columnName As String, conditions As String) As Object
-        'MessageBox.Show("Entity : " & entity & System.Environment.NewLine & "Column Name : " & columnName & System.Environment.NewLine & "Conditions : " & conditions)
-
         Using conn As New SqlConnection(ConnStr)
             conn.Open()
             Dim query As String = $"SELECT {aggregateFunction}({columnName}) FROM dbo.{entity} WHERE {conditions}"

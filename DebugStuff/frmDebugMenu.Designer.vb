@@ -30,7 +30,7 @@ Partial Class frmDebugMenu
         btnLoadData = New Button()
         btnGoToDebugMenu = New Button()
         btnGoToDebugDashboard = New Button()
-        Button2 = New Button()
+        btnGoToAccountingProto = New Button()
         Panel1.SuspendLayout()
         SuspendLayout()
         ' 
@@ -108,21 +108,21 @@ Partial Class frmDebugMenu
         btnGoToDebugDashboard.Text = "Go to debug dashboard"
         btnGoToDebugDashboard.UseVisualStyleBackColor = True
         ' 
-        ' Button2
+        ' btnGoToAccountingProto
         ' 
-        Button2.Location = New Point(12, 286)
-        Button2.Name = "Button2"
-        Button2.Size = New Size(94, 43)
-        Button2.TabIndex = 11
-        Button2.Text = "Go to debug dashboard"
-        Button2.UseVisualStyleBackColor = True
+        btnGoToAccountingProto.Location = New Point(12, 286)
+        btnGoToAccountingProto.Name = "btnGoToAccountingProto"
+        btnGoToAccountingProto.Size = New Size(94, 43)
+        btnGoToAccountingProto.TabIndex = 11
+        btnGoToAccountingProto.Text = "Go to debug accounting"
+        btnGoToAccountingProto.UseVisualStyleBackColor = True
         ' 
         ' frmDebugMenu
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
-        Controls.Add(Button2)
+        Controls.Add(btnGoToAccountingProto)
         Controls.Add(btnGoToDebugDashboard)
         Controls.Add(btnGoToDebugMenu)
         Controls.Add(btnLoadData)
@@ -144,5 +144,5 @@ Partial Class frmDebugMenu
     Friend WithEvents btnLoadData As Button
     Friend WithEvents btnGoToDebugMenu As Button
     Friend WithEvents btnGoToDebugDashboard As Button
-    Friend WithEvents Button2 As Button
+    Friend WithEvents btnGoToAccountingProto As Button
 End Class
