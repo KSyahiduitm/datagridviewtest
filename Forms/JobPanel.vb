@@ -68,4 +68,16 @@
         newJob.Show()
         Me.Hide()
     End Sub
+
+    Private Sub btnStock_Click(sender As Object, e As EventArgs) Handles btnStock.Click
+        Dim inv As New InventoryPanel()
+        inv.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub brnFinanceReport_Click(sender As Object, e As EventArgs) Handles brnFinanceReport.Click
+        Dim fin As New FinanceReportPanel()
+        fin.Show()
+        Me.Hide()
+    End Sub
 End Class

@@ -29,10 +29,6 @@ Public Class Dashboard
         dgvNewJobs.ClearSelection()
     End Sub
 
-    Private Sub btnDashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
-
-    End Sub
-
     Private Sub btnJob_Click(sender As Object, e As EventArgs) Handles btnJob.Click
         Dim job As New JobPanel()
         job.Show()
@@ -43,5 +39,21 @@ Public Class Dashboard
         Dim newJob As New NewJobPanel()
         newJob.Show()
         Me.Hide()
+    End Sub
+
+    Private Sub btnStock_Click(sender As Object, e As EventArgs) Handles btnStock.Click
+        Dim inv As New InventoryPanel()
+        inv.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub brnFinanceReport_Click(sender As Object, e As EventArgs) Handles brnFinanceReport.Click
+        Dim fin As New FinanceReportPanel()
+        fin.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub dgvNewJobs_CellContentClick(sender As Object, e As DataGridViewCellEventArgs) Handles dgvNewJobs.CellContentClick
+
     End Sub
 End Class

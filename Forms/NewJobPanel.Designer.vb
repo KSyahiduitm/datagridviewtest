@@ -171,7 +171,7 @@ Partial Class NewJobPanel
         ' 
         ' txtCustomerName
         ' 
-        txtCustomerName.Location = New Point(351, 180)
+        txtCustomerName.Location = New Point(351, 183)
         txtCustomerName.Multiline = True
         txtCustomerName.Name = "txtCustomerName"
         txtCustomerName.Size = New Size(351, 47)
@@ -179,7 +179,7 @@ Partial Class NewJobPanel
         ' 
         ' txtNoPlat
         ' 
-        txtNoPlat.Location = New Point(759, 180)
+        txtNoPlat.Location = New Point(759, 183)
         txtNoPlat.Multiline = True
         txtNoPlat.Name = "txtNoPlat"
         txtNoPlat.Size = New Size(378, 47)
