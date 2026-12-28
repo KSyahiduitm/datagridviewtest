@@ -30,6 +30,7 @@ Partial Class frmDebugMenu
         btnLoadData = New Button()
         btnGoToDebugMenu = New Button()
         btnGoToDebugDashboard = New Button()
+        btnGoToAccountingProto = New Button()
         Panel1.SuspendLayout()
         SuspendLayout()
         ' 
@@ -73,7 +74,7 @@ Partial Class frmDebugMenu
         ' 
         btnDeleteEverything.BackColor = Color.LightCoral
         btnDeleteEverything.ForeColor = Color.Navy
-        btnDeleteEverything.Location = New Point(12, 286)
+        btnDeleteEverything.Location = New Point(12, 335)
         btnDeleteEverything.Name = "btnDeleteEverything"
         btnDeleteEverything.Size = New Size(100, 47)
         btnDeleteEverything.TabIndex = 7
@@ -107,11 +108,21 @@ Partial Class frmDebugMenu
         btnGoToDebugDashboard.Text = "Go to debug dashboard"
         btnGoToDebugDashboard.UseVisualStyleBackColor = True
         ' 
+        ' btnGoToAccountingProto
+        ' 
+        btnGoToAccountingProto.Location = New Point(12, 286)
+        btnGoToAccountingProto.Name = "btnGoToAccountingProto"
+        btnGoToAccountingProto.Size = New Size(94, 43)
+        btnGoToAccountingProto.TabIndex = 11
+        btnGoToAccountingProto.Text = "Go to debug accounting"
+        btnGoToAccountingProto.UseVisualStyleBackColor = True
+        ' 
         ' frmDebugMenu
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(btnGoToAccountingProto)
         Controls.Add(btnGoToDebugDashboard)
         Controls.Add(btnGoToDebugMenu)
         Controls.Add(btnLoadData)
@@ -133,4 +144,5 @@ Partial Class frmDebugMenu
     Friend WithEvents btnLoadData As Button
     Friend WithEvents btnGoToDebugMenu As Button
     Friend WithEvents btnGoToDebugDashboard As Button
+    Friend WithEvents btnGoToAccountingProto As Button
 End Class

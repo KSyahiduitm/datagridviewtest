@@ -1,4 +1,5 @@
 ﻿Imports System.Globalization
+
 Module DynamicDGVModule
 
     ''' <summary>
@@ -11,7 +12,24 @@ Module DynamicDGVModule
         Public Property DateColumns As HashSet(Of String) = New HashSet(Of String)(StringComparer.OrdinalIgnoreCase)
         Public Property DefaultPlaceholder As String = "Search..."
         Public Property DatePlaceholder As String = "During and After (YYYY-MM-DD)"
+        ''' <summary>
+        ''' Optional fixed WHERE condition (without the 'WHERE' keyword), e.g., "EmployeeDepartment = 'IT'".
+        ''' </summary>
+        Public Property BaseWhereCondition As String = String.Empty
     End Class
+
+    ''' <summary>
+    ''' Combines a search filter with the config's BaseWhereCondition (if present).
+    ''' </summary>
+    Private Function CombineWhereClause(baseCondition As String, searchCondition As String) As String
+        If String.IsNullOrWhiteSpace(baseCondition) Then
+            Return searchCondition
+        End If
+        If String.IsNullOrWhiteSpace(searchCondition) Then
+            Return baseCondition
+        End If
+        Return $"({baseCondition}) AND ({searchCondition})"
+    End Function
 
     ''' <summary>
     ''' Initializes the DataGridView, populates the ComboBox, and stores the default placeholder.
@@ -24,8 +42,15 @@ Module DynamicDGVModule
             config.DefaultPlaceholder = txtSearch.PlaceholderText
         End If
 
-        ' Load initial data
-        DatabaseManager.LoadAllowedColumns(config.TableName, dgv, config.AllowedHeaders)
+        ' Load initial data (apply BaseWhereCondition if set)
+        If String.IsNullOrWhiteSpace(config.BaseWhereCondition) Then
+            DatabaseManager.LoadAllowedColumns(config.TableName, dgv, config.AllowedHeaders)
+            ApplyAllowedColumns(dgv, config.AllowedHeaders)
+        Else
+            DatabaseManager.SearchLoadContents(config.TableName, config.BaseWhereCondition, dgv, config.AllowedHeaders)
+            ApplyAllowedColumns(dgv, config.AllowedHeaders)
+        End If
+
         dgv.AutoResizeColumns()
 
         ' Populate search ComboBox
@@ -79,6 +104,8 @@ Module DynamicDGVModule
             Return
         End If
 
+        Dim searchFilter As String
+
         ' Handle date columns
         If config.DateColumns.Contains(searchColumnName) Then
             Dim formats As String() = {"yyyy", "yyyy-MM", "yyyy-MM-dd"}
@@ -90,12 +117,41 @@ Module DynamicDGVModule
             End If
 
             Dim formattedDate As String = parsedDate.ToString("yyyy-MM-dd")
-            DatabaseManager.SearchLoadContents(config.TableName, $"{columnMatch.Id} >= '{formattedDate}'", dgv, config.AllowedHeaders)
-            Return
+            searchFilter = $"{columnMatch.Id} >= '{formattedDate}'"
+        Else
+            ' Escape single quotes as a basic guard for string-based WHERE clauses
+            Dim safeValue As String = searchValue.Replace("'", "''")
+            searchFilter = $"{columnMatch.Id} LIKE '%{safeValue}%'"
         End If
 
-        ' Escape single quotes as a basic guard for string-based WHERE clauses
-        Dim safeValue As String = searchValue.Replace("'", "''")
-        DatabaseManager.SearchLoadContents(config.TableName, $"{columnMatch.Id} LIKE '%{safeValue}%'", dgv, config.AllowedHeaders)
+        Dim finalWhere As String = CombineWhereClause(config.BaseWhereCondition, searchFilter)
+        DatabaseManager.SearchLoadContents(config.TableName, finalWhere, dgv, config.AllowedHeaders)
     End Sub
+
+    ''' <summary>
+    ''' Hides any columns not in AllowedHeaders and sets friendly header text.
+    ''' </summary>
+    Private Sub ApplyAllowedColumns(dgv As DataGridView, allowedHeaders As List(Of (Id As String, Name As String)))
+        Dim allowedIds As New HashSet(Of String)(
+            allowedHeaders.Select(Function(h) h.Id),
+            StringComparer.OrdinalIgnoreCase
+        )
+
+        For Each col As DataGridViewColumn In dgv.Columns
+            ' Check against both Name and DataPropertyName
+            If allowedIds.Contains(col.Name) OrElse allowedIds.Contains(col.DataPropertyName) Then
+                col.Visible = True
+                Dim match = allowedHeaders.FirstOrDefault(
+                    Function(h) String.Equals(h.Id, col.Name, StringComparison.OrdinalIgnoreCase) OrElse
+                                String.Equals(h.Id, col.DataPropertyName, StringComparison.OrdinalIgnoreCase)
+                )
+                If Not String.IsNullOrEmpty(match.Name) Then
+                    col.HeaderText = match.Name
+                End If
+            Else
+                col.Visible = False
+            End If
+        Next
+    End Sub
+
 End Module
