@@ -41,9 +41,10 @@ Partial Class LoginForm
         PictureBox1.BackColor = Color.Transparent
         PictureBox1.ErrorImage = Nothing
         PictureBox1.Image = CType(resources.GetObject("PictureBox1.Image"), Image)
-        PictureBox1.Location = New Point(350, 45)
+        PictureBox1.Location = New Point(245, 27)
+        PictureBox1.Margin = New Padding(2)
         PictureBox1.Name = "PictureBox1"
-        PictureBox1.Size = New Size(118, 107)
+        PictureBox1.Size = New Size(83, 64)
         PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
         PictureBox1.TabIndex = 18
         PictureBox1.TabStop = False
@@ -52,9 +53,10 @@ Partial Class LoginForm
         ' 
         Label3.Font = New Font("Agency FB", 10F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         Label3.ForeColor = Color.Black
-        Label3.Location = New Point(269, 478)
+        Label3.Location = New Point(188, 287)
+        Label3.Margin = New Padding(2, 0, 2, 0)
         Label3.Name = "Label3"
-        Label3.Size = New Size(279, 25)
+        Label3.Size = New Size(195, 15)
         Label3.TabIndex = 17
         Label3.Text = "-Contact Management If You Lost Log In Info-" & vbCrLf & vbCrLf & "-"
         Label3.TextAlign = ContentAlignment.TopCenter
@@ -62,9 +64,10 @@ Partial Class LoginForm
         ' Label2
         ' 
         Label2.Font = New Font("Agency FB", 10F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label2.Location = New Point(291, 226)
+        Label2.Location = New Point(204, 136)
+        Label2.Margin = New Padding(2, 0, 2, 0)
         Label2.Name = "Label2"
-        Label2.Size = New Size(220, 25)
+        Label2.Size = New Size(154, 15)
         Label2.TabIndex = 16
         Label2.Text = "Internal Recording System"
         Label2.TextAlign = ContentAlignment.TopCenter
@@ -73,9 +76,10 @@ Partial Class LoginForm
         ' 
         Label1.AutoSize = True
         Label1.Font = New Font("Agency FB", 20F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label1.Location = New Point(163, 166)
+        Label1.Location = New Point(114, 100)
+        Label1.Margin = New Padding(2, 0, 2, 0)
         Label1.Name = "Label1"
-        Label1.Size = New Size(497, 50)
+        Label1.Size = New Size(313, 34)
         Label1.TabIndex = 15
         Label1.Text = "Tangga Terbang Workshop Sdn.Bhd"
         Label1.TextAlign = ContentAlignment.TopCenter
@@ -84,34 +88,38 @@ Partial Class LoginForm
         ' 
         OK.BackColor = Color.Khaki
         OK.Font = New Font("Agency FB", 9F)
-        OK.Location = New Point(291, 426)
+        OK.Location = New Point(204, 256)
+        OK.Margin = New Padding(2)
         OK.Name = "OK"
-        OK.Size = New Size(220, 34)
+        OK.Size = New Size(154, 20)
         OK.TabIndex = 14
         OK.Text = "Log In"
         OK.UseVisualStyleBackColor = False
         ' 
         ' PasswordTextBox
         ' 
-        PasswordTextBox.Location = New Point(291, 375)
+        PasswordTextBox.Location = New Point(204, 225)
+        PasswordTextBox.Margin = New Padding(2)
         PasswordTextBox.Name = "PasswordTextBox"
         PasswordTextBox.PasswordChar = "*"c
-        PasswordTextBox.Size = New Size(220, 31)
+        PasswordTextBox.Size = New Size(155, 23)
         PasswordTextBox.TabIndex = 13
         ' 
         ' UsernameTextBox
         ' 
-        UsernameTextBox.Location = New Point(291, 301)
+        UsernameTextBox.Location = New Point(204, 181)
+        UsernameTextBox.Margin = New Padding(2)
         UsernameTextBox.Name = "UsernameTextBox"
-        UsernameTextBox.Size = New Size(220, 31)
+        UsernameTextBox.Size = New Size(155, 23)
         UsernameTextBox.TabIndex = 11
         ' 
         ' PasswordLabel
         ' 
         PasswordLabel.Font = New Font("Agency FB", 9F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        PasswordLabel.Location = New Point(291, 349)
+        PasswordLabel.Location = New Point(204, 209)
+        PasswordLabel.Margin = New Padding(2, 0, 2, 0)
         PasswordLabel.Name = "PasswordLabel"
-        PasswordLabel.Size = New Size(220, 23)
+        PasswordLabel.Size = New Size(154, 14)
         PasswordLabel.TabIndex = 12
         PasswordLabel.Text = "Password"
         PasswordLabel.TextAlign = ContentAlignment.MiddleCenter
@@ -119,19 +127,20 @@ Partial Class LoginForm
         ' UsernameLabel
         ' 
         UsernameLabel.Font = New Font("Agency FB", 10F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        UsernameLabel.Location = New Point(291, 274)
+        UsernameLabel.Location = New Point(204, 164)
+        UsernameLabel.Margin = New Padding(2, 0, 2, 0)
         UsernameLabel.Name = "UsernameLabel"
-        UsernameLabel.Size = New Size(220, 23)
+        UsernameLabel.Size = New Size(154, 14)
         UsernameLabel.TabIndex = 10
         UsernameLabel.Text = "Username"
         UsernameLabel.TextAlign = ContentAlignment.TopCenter
         ' 
         ' LoginForm
         ' 
-        AutoScaleDimensions = New SizeF(10F, 25F)
+        AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.White
-        ClientSize = New Size(823, 549)
+        ClientSize = New Size(547, 345)
         Controls.Add(PictureBox1)
         Controls.Add(Label3)
         Controls.Add(Label2)
@@ -143,6 +152,7 @@ Partial Class LoginForm
         Controls.Add(UsernameLabel)
         FormBorderStyle = FormBorderStyle.FixedDialog
         Icon = CType(resources.GetObject("$this.Icon"), Icon)
+        Margin = New Padding(2)
         MaximizeBox = False
         MinimizeBox = False
         Name = "LoginForm"

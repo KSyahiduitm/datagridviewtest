@@ -1,5 +1,5 @@
 ﻿Public Class NewJobPanel
-    Private Sub btnSaveJobs_Click(sender As Object, e As EventArgs) Handles btnSaveJobs.Click
+    Private Sub btnSaveJobs_Click(sender As Object, e As EventArgs) Handles btnSaveJobs.Click, btnSaveJobs.Click
         ' Semak jika ruangan utama masih kosong
         If String.IsNullOrWhiteSpace(txtCustomerName.Text) OrElse String.IsNullOrWhiteSpace(txtNoPlat.Text) Then
             MessageBox.Show("Sila isi Customer Name dan No. plat terlebih dahulu.", "Maklumat Tidak Lengkap", MessageBoxButtons.OK, MessageBoxIcon.Warning)
@@ -7,14 +7,14 @@
         End If
 
         ' Contoh notifikasi berjaya (boleh sambung ke database kemudian)
-        Dim msg As String = "Job berjaya disimpan!" & vbCrLf &
+        Dim msg = "Job berjaya disimpan!" & vbCrLf &
                             "Customer: " & txtCustomerName.Text & vbCrLf &
                             "No. Plat: " & txtNoPlat.Text
 
         MessageBox.Show(msg, "Berjaya", MessageBoxButtons.OK, MessageBoxIcon.Information)
 
         ' Kosongkan semula semua TextBox
-        ClearFields()
+        ClearFields
     End Sub
 
     Private Sub ClearFields()
@@ -28,34 +28,38 @@
         txtCustomerName.Focus()
     End Sub
 
-    Private Sub btnDashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
-        Dim dash As New Dashboard()
-        dash.Show()
-        Me.Hide()
+    Private Sub btnDashboard_Click(sender As Object, e As EventArgs)
+        Dim dash As New Dashboard
+        dash.Show
+        Hide
     End Sub
 
-    Private Sub btnJob_Click(sender As Object, e As EventArgs) Handles btnJob.Click
-        Dim job As New JobPanel()
-        job.Show()
-        Me.Hide()
+    Private Sub btnJob_Click(sender As Object, e As EventArgs)
+        Dim job As New JobPanel
+        job.Show
+        Hide
     End Sub
 
-    Private Sub btnStock_Click(sender As Object, e As EventArgs) Handles btnStock.Click
-        Dim inv As New InventoryPanel()
-        inv.Show()
-        Me.Hide()
+    Private Sub btnStock_Click(sender As Object, e As EventArgs)
+        Dim inv As New InventoryPanel
+        inv.Show
+        Hide
     End Sub
 
-    Private Sub brnFinanceReport_Click(sender As Object, e As EventArgs) Handles brnFinanceReport.Click
-        Dim fin As New FinanceReportPanel()
-        fin.Show()
-        Me.Hide()
+    Private Sub brnFinanceReport_Click(sender As Object, e As EventArgs)
+        Dim fin As New FinanceReportPanel
+        fin.Show
+        Hide
     End Sub
 
-    Private Sub btnWorkTracker_Click(sender As Object, e As EventArgs) Handles btnWorkTracker.Click
-        Dim wt As New WorkTrackerPanel()
-        wt.Show()
-        Me.Hide()
+    Private Sub btnWorkTracker_Click(sender As Object, e As EventArgs)
+        Dim wt As New WorkTrackerPanel
+        wt.Show
+        Hide
+    End Sub
+
+    Private Sub Panel2_Paint(sender As Object, e As PaintEventArgs) Handles Panel2.Paint
+
     End Sub
 
     Private Sub btnLogout_Click(sender As Object, e As EventArgs) Handles btnLogout.Click
