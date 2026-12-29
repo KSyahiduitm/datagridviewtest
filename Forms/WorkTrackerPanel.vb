@@ -97,7 +97,7 @@ Public Class WorkTrackerPanel
     Private Sub btnNewStaff_Click(sender As Object, e As EventArgs) Handles btnNewStaff.Click
         Dim frm As New NewStaffPanel()
         If frm.ShowDialog() = DialogResult.OK Then
-            dgvStaff.Rows.Add(frm.NewStaffID, frm.NewStaffName, frm.NewDepartment, frm.NewKPI, frm.NewStatus)
+            DynamicDGVModule.InitializeSearch(_searchConfig, dgvStaff, New ComboBox(), txtSearchStaff)
             ApplyStatusColors()
             dgvStaff.ClearSelection()
         End If
@@ -106,27 +106,22 @@ Public Class WorkTrackerPanel
     Private Sub btnEditStaff_Click(sender As Object, e As EventArgs) Handles btnEditStaff.Click
         ' Pastikan pengguna sudah pilih satu baris staf
         If dgvStaff.SelectedRows.Count = 0 Then
-            MessageBox.Show("Sila pilih staf yang ingin dikemaskini terlebih dahulu.", "Tiada Pilihan", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            MessageBox.Show("Please choose a staff", "No choice", MessageBoxButtons.OK, MessageBoxIcon.Information)
             Return
         End If
 
         Dim selectedRow As DataGridViewRow = dgvStaff.SelectedRows(0)
 
+
         Dim frm As New NewStaffPanel()
         frm.IsEditMode = True
-        frm.NewStaffID = If(selectedRow.Cells("colStaffID").Value?.ToString(), "")
-        frm.NewStaffName = If(selectedRow.Cells("colStaffName").Value?.ToString(), "")
-        frm.NewDepartment = If(selectedRow.Cells("colDepartment").Value?.ToString(), "")
-        frm.NewKPI = If(selectedRow.Cells("colKPI").Value?.ToString(), "")
-        frm.NewStatus = If(selectedRow.Cells("colStatus").Value?.ToString(), "")
+        frm.NewStaffID = If(selectedRow.Cells("EmployeeID").Value?.ToString(), "")
+        frm.NewDepartment = If(selectedRow.Cells("EmployeeDepartment").Value?.ToString(), "")
+        frm.NewKPI = If(selectedRow.Cells("EmployeeKPI").Value?.ToString(), "")
+        frm.NewStatus = If(selectedRow.Cells("EmployeeStatus").Value?.ToString(), "")
 
         If frm.ShowDialog() = DialogResult.OK Then
-            selectedRow.Cells("colStaffID").Value = frm.NewStaffID
-            selectedRow.Cells("colStaffName").Value = frm.NewStaffName
-            selectedRow.Cells("colDepartment").Value = frm.NewDepartment
-            selectedRow.Cells("colKPI").Value = frm.NewKPI
-            selectedRow.Cells("colStatus").Value = frm.NewStatus
-
+            DynamicDGVModule.InitializeSearch(_searchConfig, dgvStaff, New ComboBox(), txtSearchStaff)
             ApplyStatusColors()
             dgvStaff.ClearSelection()
         End If

@@ -208,6 +208,7 @@ Partial Class NewStaffPanel
         ' 
         ' txtEmployeeID
         ' 
+        txtEmployeeID.BackColor = SystemColors.ActiveCaption
         txtEmployeeID.ForeColor = SystemColors.InactiveCaption
         txtEmployeeID.Location = New Point(9, 21)
         txtEmployeeID.Margin = New Padding(2)
@@ -472,7 +473,6 @@ Partial Class NewStaffPanel
         txtOvertimeRate.PlaceholderText = "Overtime Rate (RM)"
         txtOvertimeRate.Size = New Size(277, 24)
         txtOvertimeRate.TabIndex = 76
-        txtOvertimeRate.UseSystemPasswordChar = True
         ' 
         ' txtNormalRate
         ' 
@@ -482,7 +482,6 @@ Partial Class NewStaffPanel
         txtNormalRate.PlaceholderText = "Normal Rate (RM)"
         txtNormalRate.Size = New Size(277, 24)
         txtNormalRate.TabIndex = 52
-        txtNormalRate.UseSystemPasswordChar = True
         ' 
         ' dtpEndHour
         ' 

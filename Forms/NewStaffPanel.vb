@@ -17,6 +17,29 @@ Public Class NewStaffPanel
     Public NewAddress As String
     Public NewEmail As String
 
+    Dim empColumn As String() = {
+        "EmployeeID",
+        "EmployeeRole",
+        "EmployeeDepartment",
+        "EmployeeIC",
+        "EmployeeDOB",
+        "EmployeeLName",
+        "EmployeeFName",
+        "EmployeeStartDate",
+        "EmployeeKPI",
+        "EmployeeAddress",
+        "EmployeeStatus",
+        "EmployeePhone",
+        "EmployeeEmail"
+    }
+
+    Dim empComp As String() = {
+        "StartHour",
+        "EndHour",
+        "NormalRate",
+        "NormalLength",
+        "OvertimeRate"
+    }
 
     Private Sub NewStaffPanel_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         If IsEditMode Then
@@ -24,25 +47,55 @@ Public Class NewStaffPanel
             Me.Text = "Edit Staff"
             btnSave.Text = "Update Staff"
 
+            Dim rawData As List(Of (column As String, value As String)) = DatabaseManager.GetSingularRowData("Employee", empColumn, $"EmployeeId = '{NewStaffID}'")
+
+            ' Convert list of tuples to a case-insensitive Dictionary for safe lookup
+            Dim data As Dictionary(Of String, String) = rawData.ToDictionary(
+    Function(x) x.column,
+    Function(x) x.value,
+    StringComparer.OrdinalIgnoreCase
+)
+
+            txtEmployeeID.Text = data("EmployeeID")
+            txtRole.Text = data("EmployeeRole")
+            cmbDepartment.Text = data("EmployeeDepartment")
+            txtIC.Text = data("EmployeeIC")
+            dtpDOB.Text = data("EmployeeDOB")
+            txtLName.Text = data("EmployeeLName")
+            txtFName.Text = data("EmployeeFName")
+            dtpStartDate.Value = Date.Parse(data("EmployeeStartDate"))
+            txtKPI.Text = data("EmployeeKPI")
+            txtAddress.Text = data("EmployeeAddress")
+            cmbStatus.Text = data("EmployeeStatus")
+            txtPhone.Text = data("EmployeePhone")
+            txtEmail.Text = data("EmployeeEmail")
             txtEmployeeID.Text = NewStaffID
             txtEmployeeID.ReadOnly = True
-
-            ' Pecahkan nama penuh kepada First Name & Last Name
-            Dim parts As String() = NewStaffName.Split(" "c, 2)
-            txtFName.Text = parts(0)
-            txtLName.Text = If(parts.Length > 1, parts(1), "")
 
             cmbDepartment.SelectedItem = NewDepartment
             txtKPI.Text = NewKPI
             cmbStatus.SelectedItem = NewStatus
+
+            rawData = DatabaseManager.GetSingularRowData("EmployeeCompensation", empComp, $"EmployeeId = '{NewStaffID}'")
+
+            ' Convert list of tuples to a case-insensitive Dictionary for safe lookup
+            data = rawData.ToDictionary(
+    Function(x) x.column,
+    Function(x) x.value,
+ StringComparer.OrdinalIgnoreCase)
+
+            dtpStartHour.Value = DateTime.Parse(data("StartHour"))
+            dtpEndHour.Value = Date.Parse(data("EndHour"))
+            txtNormalRate.Text = data("NormalRate")
+            txtoutNormalLength.Text = data("NormalLength")
+            txtOvertimeRate.Text = data("OvertimeRate")
+
             cmbStatus.Items.Add("Dismissed")
         Else
             ' Mod Tambah Baharu
             Me.Text = "Add New Staff"
             btnSave.Text = "Save Staff"
-            txtEmployeeID.ReadOnly = False
-
-
+            txtEmployeeID.ReadOnly = True
             txtEmployeeID.Text = DatabaseManager.GenerateNextPK("Employee", "EmployeeID", "EMP", 2)
 
             If cmbDepartment.Items.Count > 0 Then cmbDepartment.SelectedIndex = 0
@@ -71,7 +124,7 @@ Public Class NewStaffPanel
 
         ' Password hanya wajib jika tambah staf baharu
         If Not IsEditMode AndAlso (String.IsNullOrWhiteSpace(txtUsername.Text) OrElse String.IsNullOrWhiteSpace(txtPassword.Text)) Then
-            MessageBox.Show("Please fill Username and Password untuk staf baharu.", "Incomplete Information", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            MessageBox.Show("Please fill Username and Password for new staff", "Incomplete Information", MessageBoxButtons.OK, MessageBoxIcon.Warning)
             Return
         End If
 
@@ -123,10 +176,6 @@ Public Class NewStaffPanel
     ("Password", HashPasswordSHA256(txtPassword.Text.Trim()))}
     )
         End If
-
-
-
-
 
         Dim msg As String = If(IsEditMode, "Staff information updated successfully!", "Staff added successfully!")
         MessageBox.Show(msg, "Success", MessageBoxButtons.OK, MessageBoxIcon.Information)
