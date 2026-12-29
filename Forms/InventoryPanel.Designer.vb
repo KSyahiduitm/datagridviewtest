@@ -22,11 +22,10 @@ Partial Class InventoryPanel
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(InventoryPanel))
         Panel1 = New Panel()
         btnLogout = New Button()
         btnWorkTracker = New Button()
-        brnFinanceReport = New Button()
+        btnFinanceReport = New Button()
         btnStock = New Button()
         btnJob = New Button()
         btnDashboard = New Button()
@@ -49,14 +48,14 @@ Partial Class InventoryPanel
         Panel1.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
         Panel1.Controls.Add(btnLogout)
         Panel1.Controls.Add(btnWorkTracker)
-        Panel1.Controls.Add(brnFinanceReport)
+        Panel1.Controls.Add(btnFinanceReport)
         Panel1.Controls.Add(btnStock)
         Panel1.Controls.Add(btnJob)
         Panel1.Controls.Add(btnDashboard)
         Panel1.Controls.Add(Label1)
         Panel1.Controls.Add(PictureBox1)
         Panel1.Location = New Point(1, 0)
-        Panel1.Margin = New Padding(2, 2, 2, 2)
+        Panel1.Margin = New Padding(2)
         Panel1.Name = "Panel1"
         Panel1.Size = New Size(203, 427)
         Panel1.TabIndex = 30
@@ -65,9 +64,9 @@ Partial Class InventoryPanel
         ' 
         btnLogout.BackColor = Color.Transparent
         btnLogout.FlatStyle = FlatStyle.Flat
-        btnLogout.Font = New Font("Agency FB", 12.0F)
+        btnLogout.Font = New Font("Agency FB", 12F)
         btnLogout.Location = New Point(17, 381)
-        btnLogout.Margin = New Padding(2, 2, 2, 2)
+        btnLogout.Margin = New Padding(2)
         btnLogout.Name = "btnLogout"
         btnLogout.Size = New Size(59, 29)
         btnLogout.TabIndex = 34
@@ -79,9 +78,9 @@ Partial Class InventoryPanel
         ' 
         btnWorkTracker.BackColor = Color.Transparent
         btnWorkTracker.FlatStyle = FlatStyle.Flat
-        btnWorkTracker.Font = New Font("Agency FB", 12.0F)
+        btnWorkTracker.Font = New Font("Agency FB", 12F)
         btnWorkTracker.Location = New Point(17, 331)
-        btnWorkTracker.Margin = New Padding(2, 2, 2, 2)
+        btnWorkTracker.Margin = New Padding(2)
         btnWorkTracker.Name = "btnWorkTracker"
         btnWorkTracker.Size = New Size(147, 38)
         btnWorkTracker.TabIndex = 6
@@ -89,27 +88,27 @@ Partial Class InventoryPanel
         btnWorkTracker.TextAlign = ContentAlignment.MiddleLeft
         btnWorkTracker.UseVisualStyleBackColor = False
         ' 
-        ' brnFinanceReport
+        ' btnFinanceReport
         ' 
-        brnFinanceReport.BackColor = Color.Transparent
-        brnFinanceReport.FlatStyle = FlatStyle.Flat
-        brnFinanceReport.Font = New Font("Agency FB", 12.0F)
-        brnFinanceReport.Location = New Point(17, 272)
-        brnFinanceReport.Margin = New Padding(2, 2, 2, 2)
-        brnFinanceReport.Name = "brnFinanceReport"
-        brnFinanceReport.Size = New Size(147, 38)
-        brnFinanceReport.TabIndex = 5
-        brnFinanceReport.Text = "Finance Report"
-        brnFinanceReport.TextAlign = ContentAlignment.MiddleLeft
-        brnFinanceReport.UseVisualStyleBackColor = False
+        btnFinanceReport.BackColor = Color.Transparent
+        btnFinanceReport.FlatStyle = FlatStyle.Flat
+        btnFinanceReport.Font = New Font("Agency FB", 12F)
+        btnFinanceReport.Location = New Point(17, 272)
+        btnFinanceReport.Margin = New Padding(2)
+        btnFinanceReport.Name = "btnFinanceReport"
+        btnFinanceReport.Size = New Size(147, 38)
+        btnFinanceReport.TabIndex = 5
+        btnFinanceReport.Text = "Finance Report"
+        btnFinanceReport.TextAlign = ContentAlignment.MiddleLeft
+        btnFinanceReport.UseVisualStyleBackColor = False
         ' 
         ' btnStock
         ' 
         btnStock.BackColor = Color.Khaki
         btnStock.FlatStyle = FlatStyle.Flat
-        btnStock.Font = New Font("Agency FB", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnStock.Font = New Font("Agency FB", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnStock.Location = New Point(17, 217)
-        btnStock.Margin = New Padding(2, 2, 2, 2)
+        btnStock.Margin = New Padding(2)
         btnStock.Name = "btnStock"
         btnStock.Size = New Size(147, 38)
         btnStock.TabIndex = 4
@@ -121,9 +120,9 @@ Partial Class InventoryPanel
         ' 
         btnJob.BackColor = Color.Transparent
         btnJob.FlatStyle = FlatStyle.Flat
-        btnJob.Font = New Font("Agency FB", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnJob.Font = New Font("Agency FB", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         btnJob.Location = New Point(17, 163)
-        btnJob.Margin = New Padding(2, 2, 2, 2)
+        btnJob.Margin = New Padding(2)
         btnJob.Name = "btnJob"
         btnJob.Size = New Size(147, 38)
         btnJob.TabIndex = 3
@@ -135,9 +134,9 @@ Partial Class InventoryPanel
         ' 
         btnDashboard.BackColor = Color.Transparent
         btnDashboard.FlatStyle = FlatStyle.Flat
-        btnDashboard.Font = New Font("Agency FB", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnDashboard.Font = New Font("Agency FB", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         btnDashboard.Location = New Point(17, 114)
-        btnDashboard.Margin = New Padding(2, 2, 2, 2)
+        btnDashboard.Margin = New Padding(2)
         btnDashboard.Name = "btnDashboard"
         btnDashboard.Size = New Size(147, 38)
         btnDashboard.TabIndex = 2
@@ -148,7 +147,7 @@ Partial Class InventoryPanel
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Font = New Font("Agency FB", 11.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label1.Font = New Font("Agency FB", 11F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         Label1.Location = New Point(86, 32)
         Label1.Margin = New Padding(2, 0, 2, 0)
         Label1.Name = "Label1"
@@ -160,7 +159,7 @@ Partial Class InventoryPanel
         ' 
         PictureBox1.Image = My.Resources.Resources.Yellow
         PictureBox1.Location = New Point(17, 27)
-        PictureBox1.Margin = New Padding(2, 2, 2, 2)
+        PictureBox1.Margin = New Padding(2)
         PictureBox1.Name = "PictureBox1"
         PictureBox1.Size = New Size(59, 49)
         PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
@@ -170,7 +169,7 @@ Partial Class InventoryPanel
         ' lblNewJobs
         ' 
         lblNewJobs.AutoSize = True
-        lblNewJobs.Font = New Font("Bahnschrift Condensed", 24.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblNewJobs.Font = New Font("Bahnschrift Condensed", 24F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         lblNewJobs.Location = New Point(242, 17)
         lblNewJobs.Margin = New Padding(2, 0, 2, 0)
         lblNewJobs.Name = "lblNewJobs"
@@ -182,9 +181,9 @@ Partial Class InventoryPanel
         ' 
         btnNewItems.BackColor = Color.Khaki
         btnNewItems.FlatStyle = FlatStyle.Flat
-        btnNewItems.Font = New Font("Bahnschrift SemiBold", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnNewItems.Font = New Font("Bahnschrift SemiBold", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnNewItems.Location = New Point(654, 19)
-        btnNewItems.Margin = New Padding(2, 2, 2, 2)
+        btnNewItems.Margin = New Padding(2)
         btnNewItems.Name = "btnNewItems"
         btnNewItems.Size = New Size(139, 32)
         btnNewItems.TabIndex = 32
@@ -240,7 +239,7 @@ Partial Class InventoryPanel
         ' 
         ' InventoryPanel
         ' 
-        AutoScaleDimensions = New SizeF(7.0F, 15.0F)
+        AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.White
         ClientSize = New Size(828, 427)
@@ -261,7 +260,7 @@ Partial Class InventoryPanel
 
     Friend WithEvents Panel1 As Panel
     Friend WithEvents btnWorkTracker As Button
-    Friend WithEvents brnFinanceReport As Button
+    Friend WithEvents btnFinanceReport As Button
     Friend WithEvents btnStock As Button
     Friend WithEvents btnJob As Button
     Friend WithEvents btnDashboard As Button

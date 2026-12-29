@@ -87,19 +87,11 @@ Public Class WorkTrackerPanel
         PageControl.OpenNewPage(InventoryPanel)
     End Sub
 
-    Private Sub btnFinance_Click(sender As Object, e As EventArgs) Handles brnFinanceReport.Click
+    Private Sub btnFinance_Click(sender As Object, e As EventArgs) Handles btnFinanceReport.Click
         PageControl.OpenNewPage(FinanceReportPanel)
     End Sub
-    ' this is us bro :/
     'Private Sub btnWorkTracker_Click(sender As Object, e As EventArgs) Handles btnWorkTracker.Click
-    '    Dim wt As New WorkTrackerPanel()
-    '    wt.Show()
-    '    Me.Hide()
-
-    'End Sub
-
-    'Private Sub btnEditStaff_Click(sender As Object, e As EventArgs) Handles btnEditStaff.Click
-
+    '    PageControl.OpenNewPage(WorkTrackerPanel)
     'End Sub
 
     Private Sub btnNewStaff_Click(sender As Object, e As EventArgs) Handles btnNewStaff.Click

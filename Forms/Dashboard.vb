@@ -46,9 +46,6 @@ Public Class Dashboard
         PageControl.OpenNewPage(FinanceReportPanel)
     End Sub
     Private Sub btnWorkTracker_Click(sender As Object, e As EventArgs) Handles btnWorkTracker.Click
-        Dim wt As New WorkTrackerPanel()
-        wt.Show()
-        Me.Hide()
-
+        PageControl.OpenNewPage(WorkTrackerPanel)
     End Sub
 End Class

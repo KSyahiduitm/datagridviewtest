@@ -26,7 +26,7 @@ Partial Class JobPanel
         btnNewJob = New Button()
         lblDashboard = New Label()
         btnWorkTracker = New Button()
-        brnFinanceReport = New Button()
+        btnFinanceReport = New Button()
         btnStock = New Button()
         btnJob = New Button()
         btnDashboard = New Button()
@@ -50,9 +50,10 @@ Partial Class JobPanel
         btnNewJob.BackColor = Color.Khaki
         btnNewJob.FlatStyle = FlatStyle.Flat
         btnNewJob.Font = New Font("Bahnschrift SemiBold", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnNewJob.Location = New Point(953, 32)
+        btnNewJob.Location = New Point(667, 19)
+        btnNewJob.Margin = New Padding(2, 2, 2, 2)
         btnNewJob.Name = "btnNewJob"
-        btnNewJob.Size = New Size(199, 54)
+        btnNewJob.Size = New Size(139, 32)
         btnNewJob.TabIndex = 10
         btnNewJob.Text = "+ New Jobs"
         btnNewJob.UseMnemonic = False
@@ -62,9 +63,10 @@ Partial Class JobPanel
         ' 
         lblDashboard.AutoSize = True
         lblDashboard.Font = New Font("Bahnschrift Condensed", 24F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblDashboard.Location = New Point(314, 28)
+        lblDashboard.Location = New Point(220, 17)
+        lblDashboard.Margin = New Padding(2, 0, 2, 0)
         lblDashboard.Name = "lblDashboard"
-        lblDashboard.Size = New Size(208, 58)
+        lblDashboard.Size = New Size(137, 39)
         lblDashboard.TabIndex = 9
         lblDashboard.Text = "List Of Jobs"
         ' 
@@ -73,35 +75,38 @@ Partial Class JobPanel
         btnWorkTracker.BackColor = Color.Transparent
         btnWorkTracker.FlatStyle = FlatStyle.Flat
         btnWorkTracker.Font = New Font("Agency FB", 12F)
-        btnWorkTracker.Location = New Point(24, 551)
+        btnWorkTracker.Location = New Point(17, 331)
+        btnWorkTracker.Margin = New Padding(2, 2, 2, 2)
         btnWorkTracker.Name = "btnWorkTracker"
-        btnWorkTracker.Size = New Size(210, 64)
+        btnWorkTracker.Size = New Size(147, 38)
         btnWorkTracker.TabIndex = 6
         btnWorkTracker.Text = "Work Tracker"
         btnWorkTracker.TextAlign = ContentAlignment.MiddleLeft
         btnWorkTracker.UseVisualStyleBackColor = False
         ' 
-        ' brnFinanceReport
+        ' btnFinanceReport
         ' 
-        brnFinanceReport.BackColor = Color.Transparent
-        brnFinanceReport.FlatStyle = FlatStyle.Flat
-        brnFinanceReport.Font = New Font("Agency FB", 12F)
-        brnFinanceReport.Location = New Point(24, 454)
-        brnFinanceReport.Name = "brnFinanceReport"
-        brnFinanceReport.Size = New Size(210, 64)
-        brnFinanceReport.TabIndex = 5
-        brnFinanceReport.Text = "Finance Report"
-        brnFinanceReport.TextAlign = ContentAlignment.MiddleLeft
-        brnFinanceReport.UseVisualStyleBackColor = False
+        btnFinanceReport.BackColor = Color.Transparent
+        btnFinanceReport.FlatStyle = FlatStyle.Flat
+        btnFinanceReport.Font = New Font("Agency FB", 12F)
+        btnFinanceReport.Location = New Point(17, 272)
+        btnFinanceReport.Margin = New Padding(2, 2, 2, 2)
+        btnFinanceReport.Name = "btnFinanceReport"
+        btnFinanceReport.Size = New Size(147, 38)
+        btnFinanceReport.TabIndex = 5
+        btnFinanceReport.Text = "Finance Report"
+        btnFinanceReport.TextAlign = ContentAlignment.MiddleLeft
+        btnFinanceReport.UseVisualStyleBackColor = False
         ' 
         ' btnStock
         ' 
         btnStock.BackColor = Color.Transparent
         btnStock.FlatStyle = FlatStyle.Flat
         btnStock.Font = New Font("Agency FB", 12F)
-        btnStock.Location = New Point(24, 362)
+        btnStock.Location = New Point(17, 217)
+        btnStock.Margin = New Padding(2, 2, 2, 2)
         btnStock.Name = "btnStock"
-        btnStock.Size = New Size(210, 64)
+        btnStock.Size = New Size(147, 38)
         btnStock.TabIndex = 4
         btnStock.Text = "Stock"
         btnStock.TextAlign = ContentAlignment.MiddleLeft
@@ -112,9 +117,10 @@ Partial Class JobPanel
         btnJob.BackColor = Color.Khaki
         btnJob.FlatStyle = FlatStyle.Flat
         btnJob.Font = New Font("Agency FB", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnJob.Location = New Point(24, 271)
+        btnJob.Location = New Point(17, 163)
+        btnJob.Margin = New Padding(2, 2, 2, 2)
         btnJob.Name = "btnJob"
-        btnJob.Size = New Size(210, 64)
+        btnJob.Size = New Size(147, 38)
         btnJob.TabIndex = 3
         btnJob.Text = "Job"
         btnJob.TextAlign = ContentAlignment.MiddleLeft
@@ -125,9 +131,10 @@ Partial Class JobPanel
         btnDashboard.BackColor = Color.Transparent
         btnDashboard.FlatStyle = FlatStyle.Flat
         btnDashboard.Font = New Font("Agency FB", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        btnDashboard.Location = New Point(24, 190)
+        btnDashboard.Location = New Point(17, 114)
+        btnDashboard.Margin = New Padding(2, 2, 2, 2)
         btnDashboard.Name = "btnDashboard"
-        btnDashboard.Size = New Size(210, 64)
+        btnDashboard.Size = New Size(147, 38)
         btnDashboard.TabIndex = 2
         btnDashboard.Text = "Dashboard"
         btnDashboard.TextAlign = ContentAlignment.MiddleLeft
@@ -137,18 +144,20 @@ Partial Class JobPanel
         ' 
         Label1.AutoSize = True
         Label1.Font = New Font("Agency FB", 11F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label1.Location = New Point(123, 53)
+        Label1.Location = New Point(86, 32)
+        Label1.Margin = New Padding(2, 0, 2, 0)
         Label1.Name = "Label1"
-        Label1.Size = New Size(124, 52)
+        Label1.Size = New Size(90, 36)
         Label1.TabIndex = 1
         Label1.Text = "Tangga Terbang" & vbCrLf & "Workshop" & vbCrLf
         ' 
         ' PictureBox1
         ' 
         PictureBox1.Image = My.Resources.Resources.Yellow
-        PictureBox1.Location = New Point(24, 45)
+        PictureBox1.Location = New Point(17, 27)
+        PictureBox1.Margin = New Padding(2, 2, 2, 2)
         PictureBox1.Name = "PictureBox1"
-        PictureBox1.Size = New Size(84, 82)
+        PictureBox1.Size = New Size(59, 49)
         PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
         PictureBox1.TabIndex = 0
         PictureBox1.TabStop = False
@@ -158,15 +167,16 @@ Partial Class JobPanel
         Panel1.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
         Panel1.Controls.Add(btnLogout)
         Panel1.Controls.Add(btnWorkTracker)
-        Panel1.Controls.Add(brnFinanceReport)
+        Panel1.Controls.Add(btnFinanceReport)
         Panel1.Controls.Add(btnStock)
         Panel1.Controls.Add(btnJob)
         Panel1.Controls.Add(btnDashboard)
         Panel1.Controls.Add(Label1)
         Panel1.Controls.Add(PictureBox1)
-        Panel1.Location = New Point(-2, 0)
+        Panel1.Location = New Point(-1, 0)
+        Panel1.Margin = New Padding(2, 2, 2, 2)
         Panel1.Name = "Panel1"
-        Panel1.Size = New Size(283, 711)
+        Panel1.Size = New Size(198, 427)
         Panel1.TabIndex = 8
         ' 
         ' btnLogout
@@ -174,9 +184,10 @@ Partial Class JobPanel
         btnLogout.BackColor = Color.Transparent
         btnLogout.FlatStyle = FlatStyle.Flat
         btnLogout.Font = New Font("Agency FB", 12F)
-        btnLogout.Location = New Point(24, 641)
+        btnLogout.Location = New Point(17, 385)
+        btnLogout.Margin = New Padding(2, 2, 2, 2)
         btnLogout.Name = "btnLogout"
-        btnLogout.Size = New Size(84, 49)
+        btnLogout.Size = New Size(59, 29)
         btnLogout.TabIndex = 13
         btnLogout.Text = "Logout"
         btnLogout.TextAlign = ContentAlignment.MiddleLeft
@@ -191,13 +202,14 @@ Partial Class JobPanel
         dgvJobs.BorderStyle = BorderStyle.None
         dgvJobs.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         dgvJobs.Columns.AddRange(New DataGridViewColumn() {colNoJobs, colCustomers, colWorkToDo, colStatus})
-        dgvJobs.Location = New Point(314, 235)
+        dgvJobs.Location = New Point(220, 141)
+        dgvJobs.Margin = New Padding(2, 2, 2, 2)
         dgvJobs.Name = "dgvJobs"
         dgvJobs.ReadOnly = True
         dgvJobs.RowHeadersVisible = False
         dgvJobs.RowHeadersWidth = 62
         dgvJobs.SelectionMode = DataGridViewSelectionMode.FullRowSelect
-        dgvJobs.Size = New Size(838, 464)
+        dgvJobs.Size = New Size(587, 278)
         dgvJobs.TabIndex = 11
         ' 
         ' colNoJobs
@@ -230,24 +242,26 @@ Partial Class JobPanel
         ' 
         ' txtSearch
         ' 
-        txtSearch.Location = New Point(314, 161)
+        txtSearch.Location = New Point(220, 97)
+        txtSearch.Margin = New Padding(2, 2, 2, 2)
         txtSearch.Name = "txtSearch"
         txtSearch.PlaceholderText = "Find no. job / plat"
-        txtSearch.Size = New Size(350, 31)
+        txtSearch.Size = New Size(246, 23)
         txtSearch.TabIndex = 12
         ' 
         ' JobPanel
         ' 
-        AutoScaleDimensions = New SizeF(10F, 25F)
+        AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.White
-        ClientSize = New Size(1183, 711)
+        ClientSize = New Size(828, 427)
         Controls.Add(txtSearch)
         Controls.Add(dgvJobs)
         Controls.Add(btnNewJob)
         Controls.Add(lblDashboard)
         Controls.Add(Panel1)
         Icon = CType(resources.GetObject("$this.Icon"), Icon)
+        Margin = New Padding(2, 2, 2, 2)
         Name = "JobPanel"
         StartPosition = FormStartPosition.CenterScreen
         Text = " Job List"
@@ -261,7 +275,7 @@ Partial Class JobPanel
     Friend WithEvents btnNewJob As Button
     Friend WithEvents lblDashboard As Label
     Friend WithEvents btnWorkTracker As Button
-    Friend WithEvents brnFinanceReport As Button
+    Friend WithEvents btnFinanceReport As Button
     Friend WithEvents btnStock As Button
     Friend WithEvents btnJob As Button
     Friend WithEvents btnDashboard As Button

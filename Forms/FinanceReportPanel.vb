@@ -77,33 +77,22 @@ Public Class FinanceReportPanel
 
     ' Navigasi Sidebar
     Private Sub btnDashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
-        Dim dash As New Dashboard()
-        dash.Show()
-        Me.Hide()
+        PageControl.OpenNewPage(Dashboard)
     End Sub
 
     Private Sub btnJob_Click(sender As Object, e As EventArgs) Handles btnJob.Click
-        Dim job As New JobPanel()
-        job.Show()
-        Me.Hide()
+        PageControl.OpenNewPage(JobPanel)
     End Sub
 
     Private Sub btnStock_Click(sender As Object, e As EventArgs) Handles btnStock.Click
-        Dim inv As New InventoryPanel()
-        inv.Show()
-        Me.Hide()
+        PageControl.OpenNewPage(InventoryPanel)
     End Sub
 
-    Private Sub brnFinanceReport_Click(sender As Object, e As EventArgs) Handles brnFinanceReport.Click
-        Dim fin As New FinanceReportPanel()
-        fin.Show()
-        Me.Hide()
-    End Sub
-
+    'Private Sub btnFinance_Click(sender As Object, e As EventArgs) Handles btnFinanceReport.Click
+    '    PageControl.OpenNewPage(FinanceReportPanel)
+    'End Sub
     Private Sub btnWorkTracker_Click(sender As Object, e As EventArgs) Handles btnWorkTracker.Click
-        Dim wt As New WorkTrackerPanel()
-        wt.Show()
-        Me.Hide()
+        PageControl.OpenNewPage(WorkTrackerPanel)
     End Sub
 
     Private Sub BtnPDF_Click(sender As Object, e As EventArgs) Handles BtnPDF.Click

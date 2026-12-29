@@ -27,7 +27,7 @@ Partial Class WorkTrackerPanel
         btnNewStaff = New Button()
         lbl = New Label()
         btnWorkTracker = New Button()
-        brnFinanceReport = New Button()
+        btnFinanceReport = New Button()
         btnStock = New Button()
         btnJob = New Button()
         btnDashboard = New Button()
@@ -51,7 +51,7 @@ Partial Class WorkTrackerPanel
         ' 
         btnLogout.BackColor = Color.Transparent
         btnLogout.FlatStyle = FlatStyle.Flat
-        btnLogout.Font = New Font("Agency FB", 12.0F)
+        btnLogout.Font = New Font("Agency FB", 12F)
         btnLogout.Location = New Point(17, 386)
         btnLogout.Margin = New Padding(2)
         btnLogout.Name = "btnLogout"
@@ -65,7 +65,7 @@ Partial Class WorkTrackerPanel
         ' 
         btnNewStaff.BackColor = Color.Khaki
         btnNewStaff.FlatStyle = FlatStyle.Flat
-        btnNewStaff.Font = New Font("Bahnschrift SemiBold", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnNewStaff.Font = New Font("Bahnschrift SemiBold", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnNewStaff.Location = New Point(667, 19)
         btnNewStaff.Margin = New Padding(2)
         btnNewStaff.Name = "btnNewStaff"
@@ -77,7 +77,7 @@ Partial Class WorkTrackerPanel
         ' lbl
         ' 
         lbl.AutoSize = True
-        lbl.Font = New Font("Bahnschrift Condensed", 24.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lbl.Font = New Font("Bahnschrift Condensed", 24F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         lbl.Location = New Point(220, 17)
         lbl.Margin = New Padding(2, 0, 2, 0)
         lbl.Name = "lbl"
@@ -89,7 +89,7 @@ Partial Class WorkTrackerPanel
         ' 
         btnWorkTracker.BackColor = Color.Khaki
         btnWorkTracker.FlatStyle = FlatStyle.Flat
-        btnWorkTracker.Font = New Font("Agency FB", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnWorkTracker.Font = New Font("Agency FB", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnWorkTracker.Location = New Point(17, 331)
         btnWorkTracker.Margin = New Padding(2)
         btnWorkTracker.Name = "btnWorkTracker"
@@ -99,25 +99,25 @@ Partial Class WorkTrackerPanel
         btnWorkTracker.TextAlign = ContentAlignment.MiddleLeft
         btnWorkTracker.UseVisualStyleBackColor = False
         ' 
-        ' brnFinanceReport
+        ' btnFinanceReport
         ' 
-        brnFinanceReport.BackColor = Color.Transparent
-        brnFinanceReport.FlatStyle = FlatStyle.Flat
-        brnFinanceReport.Font = New Font("Agency FB", 12.0F)
-        brnFinanceReport.Location = New Point(17, 272)
-        brnFinanceReport.Margin = New Padding(2)
-        brnFinanceReport.Name = "brnFinanceReport"
-        brnFinanceReport.Size = New Size(147, 38)
-        brnFinanceReport.TabIndex = 5
-        brnFinanceReport.Text = "Finance Report"
-        brnFinanceReport.TextAlign = ContentAlignment.MiddleLeft
-        brnFinanceReport.UseVisualStyleBackColor = False
+        btnFinanceReport.BackColor = Color.Transparent
+        btnFinanceReport.FlatStyle = FlatStyle.Flat
+        btnFinanceReport.Font = New Font("Agency FB", 12F)
+        btnFinanceReport.Location = New Point(17, 272)
+        btnFinanceReport.Margin = New Padding(2)
+        btnFinanceReport.Name = "btnFinanceReport"
+        btnFinanceReport.Size = New Size(147, 38)
+        btnFinanceReport.TabIndex = 5
+        btnFinanceReport.Text = "Finance Report"
+        btnFinanceReport.TextAlign = ContentAlignment.MiddleLeft
+        btnFinanceReport.UseVisualStyleBackColor = False
         ' 
         ' btnStock
         ' 
         btnStock.BackColor = Color.Transparent
         btnStock.FlatStyle = FlatStyle.Flat
-        btnStock.Font = New Font("Agency FB", 12.0F)
+        btnStock.Font = New Font("Agency FB", 12F)
         btnStock.Location = New Point(17, 217)
         btnStock.Margin = New Padding(2)
         btnStock.Name = "btnStock"
@@ -131,7 +131,7 @@ Partial Class WorkTrackerPanel
         ' 
         btnJob.BackColor = Color.Transparent
         btnJob.FlatStyle = FlatStyle.Flat
-        btnJob.Font = New Font("Agency FB", 12.0F)
+        btnJob.Font = New Font("Agency FB", 12F)
         btnJob.Location = New Point(17, 163)
         btnJob.Margin = New Padding(2)
         btnJob.Name = "btnJob"
@@ -145,7 +145,7 @@ Partial Class WorkTrackerPanel
         ' 
         btnDashboard.BackColor = Color.Transparent
         btnDashboard.FlatStyle = FlatStyle.Flat
-        btnDashboard.Font = New Font("Agency FB", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnDashboard.Font = New Font("Agency FB", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         btnDashboard.Location = New Point(17, 114)
         btnDashboard.Margin = New Padding(2)
         btnDashboard.Name = "btnDashboard"
@@ -158,7 +158,7 @@ Partial Class WorkTrackerPanel
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Font = New Font("Agency FB", 11.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label1.Font = New Font("Agency FB", 11F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         Label1.Location = New Point(86, 32)
         Label1.Margin = New Padding(2, 0, 2, 0)
         Label1.Name = "Label1"
@@ -182,7 +182,7 @@ Partial Class WorkTrackerPanel
         panelMain.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
         panelMain.Controls.Add(btnLogout)
         panelMain.Controls.Add(btnWorkTracker)
-        panelMain.Controls.Add(brnFinanceReport)
+        panelMain.Controls.Add(btnFinanceReport)
         panelMain.Controls.Add(btnStock)
         panelMain.Controls.Add(btnJob)
         panelMain.Controls.Add(btnDashboard)
@@ -198,7 +198,7 @@ Partial Class WorkTrackerPanel
         ' 
         btnEditStaff.BackColor = Color.Khaki
         btnEditStaff.FlatStyle = FlatStyle.Flat
-        btnEditStaff.Font = New Font("Bahnschrift SemiBold", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnEditStaff.Font = New Font("Bahnschrift SemiBold", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnEditStaff.Location = New Point(508, 19)
         btnEditStaff.Margin = New Padding(2)
         btnEditStaff.Name = "btnEditStaff"
@@ -272,7 +272,7 @@ Partial Class WorkTrackerPanel
         ' 
         ' WorkTrackerPanel
         ' 
-        AutoScaleDimensions = New SizeF(7.0F, 15.0F)
+        AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.White
         ClientSize = New Size(828, 427)
@@ -312,7 +312,7 @@ Partial Class WorkTrackerPanel
     Friend WithEvents btnNewStaff As Button
     Friend WithEvents lbl As Label
     Friend WithEvents btnWorkTracker As Button
-    Friend WithEvents brnFinanceReport As Button
+    Friend WithEvents btnFinanceReport As Button
     Friend WithEvents btnStock As Button
     Friend WithEvents btnJob As Button
     Friend WithEvents btnDashboard As Button

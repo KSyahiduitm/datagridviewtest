@@ -52,6 +52,7 @@ Public Class InventoryPanel
     End Sub
 
 
+    ' Navigasi Sidebar
     Private Sub btnDashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
         PageControl.OpenNewPage(Dashboard)
     End Sub
@@ -60,18 +61,13 @@ Public Class InventoryPanel
         PageControl.OpenNewPage(JobPanel)
     End Sub
 
-    ' not needed, this is ourselves :/ 
     'Private Sub btnStock_Click(sender As Object, e As EventArgs) Handles btnStock.Click
-    '    Dim inv As New InventoryPanel()
-    '    inv.Show()
-    '    Me.Hide()
     '    PageControl.OpenNewPage(InventoryPanel)
     'End Sub
 
-    Private Sub brnFinanceReport_Click(sender As Object, e As EventArgs) Handles brnFinanceReport.Click
+    Private Sub btnFinance_Click(sender As Object, e As EventArgs) Handles btnFinanceReport.Click
         PageControl.OpenNewPage(FinanceReportPanel)
     End Sub
-
     Private Sub btnWorkTracker_Click(sender As Object, e As EventArgs) Handles btnWorkTracker.Click
         PageControl.OpenNewPage(WorkTrackerPanel)
     End Sub
