@@ -25,7 +25,9 @@ Partial Class FinanceReportPanel
         Dim ChartArea1 As System.Windows.Forms.DataVisualization.Charting.ChartArea = New DataVisualization.Charting.ChartArea()
         Dim Legend1 As System.Windows.Forms.DataVisualization.Charting.Legend = New DataVisualization.Charting.Legend()
         Dim Series1 As System.Windows.Forms.DataVisualization.Charting.Series = New DataVisualization.Charting.Series()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(FinanceReportPanel))
         Panel1 = New Panel()
+        Button1 = New Button()
         btnLogout = New Button()
         btnWorkTracker = New Button()
         brnFinanceReport = New Button()
@@ -66,6 +68,7 @@ Partial Class FinanceReportPanel
         ' Panel1
         ' 
         Panel1.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
+        Panel1.Controls.Add(Button1)
         Panel1.Controls.Add(btnLogout)
         Panel1.Controls.Add(btnWorkTracker)
         Panel1.Controls.Add(brnFinanceReport)
@@ -75,19 +78,32 @@ Partial Class FinanceReportPanel
         Panel1.Controls.Add(Label1)
         Panel1.Controls.Add(PictureBox1)
         Panel1.Location = New Point(0, 0)
-        Panel1.Margin = New Padding(2)
         Panel1.Name = "Panel1"
-        Panel1.Size = New Size(199, 463)
+        Panel1.Size = New Size(284, 772)
         Panel1.TabIndex = 34
+        ' 
+        ' Button1
+        ' 
+        Button1.BackColor = Color.Transparent
+        Button1.FlatStyle = FlatStyle.Flat
+        Button1.Font = New Font("Agency FB", 12F)
+        Button1.Location = New Point(24, 643)
+        Button1.Name = "Button1"
+        Button1.Size = New Size(84, 49)
+        Button1.TabIndex = 47
+        Button1.Text = "Logout"
+        Button1.TextAlign = ContentAlignment.MiddleLeft
+        Button1.UseVisualStyleBackColor = False
         ' 
         ' btnLogout
         ' 
         btnLogout.BackColor = Color.Transparent
         btnLogout.FlatStyle = FlatStyle.Flat
-        btnLogout.Font = New Font("Agency FB", 12.0F)
-        btnLogout.Location = New Point(24, 640)
+        btnLogout.Font = New Font("Agency FB", 12F)
+        btnLogout.Location = New Point(34, 1067)
+        btnLogout.Margin = New Padding(4, 5, 4, 5)
         btnLogout.Name = "btnLogout"
-        btnLogout.Size = New Size(84, 49)
+        btnLogout.Size = New Size(120, 82)
         btnLogout.TabIndex = 46
         btnLogout.Text = "Logout"
         btnLogout.TextAlign = ContentAlignment.MiddleLeft
@@ -97,11 +113,10 @@ Partial Class FinanceReportPanel
         ' 
         btnWorkTracker.BackColor = Color.Transparent
         btnWorkTracker.FlatStyle = FlatStyle.Flat
-        btnWorkTracker.Font = New Font("Agency FB", 12.0F)
-        btnWorkTracker.Location = New Point(17, 331)
-        btnWorkTracker.Margin = New Padding(2)
+        btnWorkTracker.Font = New Font("Agency FB", 12F)
+        btnWorkTracker.Location = New Point(24, 552)
         btnWorkTracker.Name = "btnWorkTracker"
-        btnWorkTracker.Size = New Size(147, 38)
+        btnWorkTracker.Size = New Size(210, 63)
         btnWorkTracker.TabIndex = 6
         btnWorkTracker.Text = "Work Tracker"
         btnWorkTracker.TextAlign = ContentAlignment.MiddleLeft
@@ -111,11 +126,10 @@ Partial Class FinanceReportPanel
         ' 
         brnFinanceReport.BackColor = Color.Khaki
         brnFinanceReport.FlatStyle = FlatStyle.Flat
-        brnFinanceReport.Font = New Font("Agency FB", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        brnFinanceReport.Location = New Point(17, 272)
-        brnFinanceReport.Margin = New Padding(2)
+        brnFinanceReport.Font = New Font("Agency FB", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        brnFinanceReport.Location = New Point(24, 453)
         brnFinanceReport.Name = "brnFinanceReport"
-        brnFinanceReport.Size = New Size(147, 38)
+        brnFinanceReport.Size = New Size(210, 63)
         brnFinanceReport.TabIndex = 5
         brnFinanceReport.Text = "Finance Report"
         brnFinanceReport.TextAlign = ContentAlignment.MiddleLeft
@@ -125,11 +139,10 @@ Partial Class FinanceReportPanel
         ' 
         btnStock.BackColor = Color.Transparent
         btnStock.FlatStyle = FlatStyle.Flat
-        btnStock.Font = New Font("Agency FB", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        btnStock.Location = New Point(17, 217)
-        btnStock.Margin = New Padding(2)
+        btnStock.Font = New Font("Agency FB", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnStock.Location = New Point(24, 362)
         btnStock.Name = "btnStock"
-        btnStock.Size = New Size(147, 38)
+        btnStock.Size = New Size(210, 63)
         btnStock.TabIndex = 4
         btnStock.Text = "Stock"
         btnStock.TextAlign = ContentAlignment.MiddleLeft
@@ -139,11 +152,10 @@ Partial Class FinanceReportPanel
         ' 
         btnJob.BackColor = Color.Transparent
         btnJob.FlatStyle = FlatStyle.Flat
-        btnJob.Font = New Font("Agency FB", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        btnJob.Location = New Point(17, 163)
-        btnJob.Margin = New Padding(2)
+        btnJob.Font = New Font("Agency FB", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnJob.Location = New Point(24, 272)
         btnJob.Name = "btnJob"
-        btnJob.Size = New Size(147, 38)
+        btnJob.Size = New Size(210, 63)
         btnJob.TabIndex = 3
         btnJob.Text = "Job"
         btnJob.TextAlign = ContentAlignment.MiddleLeft
@@ -153,11 +165,10 @@ Partial Class FinanceReportPanel
         ' 
         btnDashboard.BackColor = Color.Transparent
         btnDashboard.FlatStyle = FlatStyle.Flat
-        btnDashboard.Font = New Font("Agency FB", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        btnDashboard.Location = New Point(17, 114)
-        btnDashboard.Margin = New Padding(2)
+        btnDashboard.Font = New Font("Agency FB", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnDashboard.Location = New Point(24, 190)
         btnDashboard.Name = "btnDashboard"
-        btnDashboard.Size = New Size(147, 38)
+        btnDashboard.Size = New Size(210, 63)
         btnDashboard.TabIndex = 2
         btnDashboard.Text = "Dashboard"
         btnDashboard.TextAlign = ContentAlignment.MiddleLeft
@@ -166,21 +177,19 @@ Partial Class FinanceReportPanel
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Font = New Font("Agency FB", 11.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label1.Location = New Point(86, 32)
-        Label1.Margin = New Padding(2, 0, 2, 0)
+        Label1.Font = New Font("Agency FB", 11F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label1.Location = New Point(123, 53)
         Label1.Name = "Label1"
-        Label1.Size = New Size(90, 36)
+        Label1.Size = New Size(124, 52)
         Label1.TabIndex = 1
         Label1.Text = "Tangga Terbang" & vbCrLf & "Workshop" & vbCrLf
         ' 
         ' PictureBox1
         ' 
         PictureBox1.Image = My.Resources.Resources.Yellow
-        PictureBox1.Location = New Point(17, 27)
-        PictureBox1.Margin = New Padding(2)
+        PictureBox1.Location = New Point(24, 45)
         PictureBox1.Name = "PictureBox1"
-        PictureBox1.Size = New Size(59, 49)
+        PictureBox1.Size = New Size(84, 82)
         PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
         PictureBox1.TabIndex = 0
         PictureBox1.TabStop = False
@@ -188,11 +197,10 @@ Partial Class FinanceReportPanel
         ' lblTitle
         ' 
         lblTitle.AutoSize = True
-        lblTitle.Font = New Font("Bahnschrift Condensed", 24.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblTitle.Location = New Point(225, 16)
-        lblTitle.Margin = New Padding(2, 0, 2, 0)
+        lblTitle.Font = New Font("Bahnschrift Condensed", 24F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblTitle.Location = New Point(321, 27)
         lblTitle.Name = "lblTitle"
-        lblTitle.Size = New Size(263, 78)
+        lblTitle.Size = New Size(403, 116)
         lblTitle.TabIndex = 35
         lblTitle.Text = "Finance Report For The " & vbCrLf & "[Month]"
         ' 
@@ -201,30 +209,27 @@ Partial Class FinanceReportPanel
         Panel2.BorderStyle = BorderStyle.FixedSingle
         Panel2.Controls.Add(lblTotalSales)
         Panel2.Controls.Add(Label2)
-        Panel2.Location = New Point(222, 107)
-        Panel2.Margin = New Padding(2)
+        Panel2.Location = New Point(317, 178)
         Panel2.Name = "Panel2"
-        Panel2.Size = New Size(221, 84)
+        Panel2.Size = New Size(315, 139)
         Panel2.TabIndex = 36
         ' 
         ' lblTotalSales
         ' 
-        lblTotalSales.Font = New Font("Bahnschrift Condensed", 28.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        lblTotalSales.Font = New Font("Bahnschrift Condensed", 28F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         lblTotalSales.ImageAlign = ContentAlignment.MiddleLeft
-        lblTotalSales.Location = New Point(-1, 25)
-        lblTotalSales.Margin = New Padding(2, 0, 2, 0)
+        lblTotalSales.Location = New Point(-1, 42)
         lblTotalSales.Name = "lblTotalSales"
-        lblTotalSales.Size = New Size(218, 47)
+        lblTotalSales.Size = New Size(311, 78)
         lblTotalSales.TabIndex = 1
         lblTotalSales.Text = "RM 24000"
         ' 
         ' Label2
         ' 
-        Label2.Font = New Font("SimSun", 9.0F)
-        Label2.Location = New Point(10, 8)
-        Label2.Margin = New Padding(2, 0, 2, 0)
+        Label2.Font = New Font("SimSun", 9F)
+        Label2.Location = New Point(14, 13)
         Label2.Name = "Label2"
-        Label2.Size = New Size(76, 16)
+        Label2.Size = New Size(109, 27)
         Label2.TabIndex = 0
         Label2.Text = "Total Sales"
         ' 
@@ -233,30 +238,27 @@ Partial Class FinanceReportPanel
         Panel3.BorderStyle = BorderStyle.FixedSingle
         Panel3.Controls.Add(lblJobsCompleted)
         Panel3.Controls.Add(Label4)
-        Panel3.Location = New Point(464, 107)
-        Panel3.Margin = New Padding(2)
+        Panel3.Location = New Point(663, 178)
         Panel3.Name = "Panel3"
-        Panel3.Size = New Size(221, 84)
+        Panel3.Size = New Size(315, 139)
         Panel3.TabIndex = 37
         ' 
         ' lblJobsCompleted
         ' 
-        lblJobsCompleted.Font = New Font("Bahnschrift Condensed", 28.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        lblJobsCompleted.Font = New Font("Bahnschrift Condensed", 28F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         lblJobsCompleted.ImageAlign = ContentAlignment.MiddleLeft
-        lblJobsCompleted.Location = New Point(10, 25)
-        lblJobsCompleted.Margin = New Padding(2, 0, 2, 0)
+        lblJobsCompleted.Location = New Point(14, 42)
         lblJobsCompleted.Name = "lblJobsCompleted"
-        lblJobsCompleted.Size = New Size(96, 47)
+        lblJobsCompleted.Size = New Size(137, 78)
         lblJobsCompleted.TabIndex = 1
         lblJobsCompleted.Text = "86"
         ' 
         ' Label4
         ' 
-        Label4.Font = New Font("SimSun", 9.0F)
-        Label4.Location = New Point(10, 8)
-        Label4.Margin = New Padding(2, 0, 2, 0)
+        Label4.Font = New Font("SimSun", 9F)
+        Label4.Location = New Point(14, 13)
         Label4.Name = "Label4"
-        Label4.Size = New Size(106, 16)
+        Label4.Size = New Size(151, 27)
         Label4.TabIndex = 0
         Label4.Text = "Jobs Completed"
         ' 
@@ -265,30 +267,27 @@ Partial Class FinanceReportPanel
         Panel4.BorderStyle = BorderStyle.FixedSingle
         Panel4.Controls.Add(lblTotalCostOut)
         Panel4.Controls.Add(lblTotalCost)
-        Panel4.Location = New Point(705, 107)
-        Panel4.Margin = New Padding(2)
+        Panel4.Location = New Point(1007, 178)
         Panel4.Name = "Panel4"
-        Panel4.Size = New Size(221, 84)
+        Panel4.Size = New Size(315, 139)
         Panel4.TabIndex = 38
         ' 
         ' lblTotalCostOut
         ' 
-        lblTotalCostOut.Font = New Font("Bahnschrift Condensed", 28.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        lblTotalCostOut.Font = New Font("Bahnschrift Condensed", 28F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         lblTotalCostOut.ImageAlign = ContentAlignment.MiddleLeft
-        lblTotalCostOut.Location = New Point(-1, 25)
-        lblTotalCostOut.Margin = New Padding(2, 0, 2, 0)
+        lblTotalCostOut.Location = New Point(-1, 42)
         lblTotalCostOut.Name = "lblTotalCostOut"
-        lblTotalCostOut.Size = New Size(218, 47)
+        lblTotalCostOut.Size = New Size(311, 78)
         lblTotalCostOut.TabIndex = 1
         lblTotalCostOut.Text = "RM 15,294"
         ' 
         ' lblTotalCost
         ' 
-        lblTotalCost.Font = New Font("SimSun", 9.0F)
-        lblTotalCost.Location = New Point(10, 8)
-        lblTotalCost.Margin = New Padding(2, 0, 2, 0)
+        lblTotalCost.Font = New Font("SimSun", 9F)
+        lblTotalCost.Location = New Point(14, 13)
         lblTotalCost.Name = "lblTotalCost"
-        lblTotalCost.Size = New Size(76, 16)
+        lblTotalCost.Size = New Size(109, 27)
         lblTotalCost.TabIndex = 0
         lblTotalCost.Text = "Total Cost Of Part"
         ' 
@@ -297,52 +296,47 @@ Partial Class FinanceReportPanel
         cmbPeriod.DropDownStyle = ComboBoxStyle.DropDownList
         cmbPeriod.FormattingEnabled = True
         cmbPeriod.Items.AddRange(New Object() {"This Month", "Last Month", "This Year"})
-        cmbPeriod.Location = New Point(551, 32)
-        cmbPeriod.Margin = New Padding(2)
+        cmbPeriod.Location = New Point(787, 53)
         cmbPeriod.Name = "cmbPeriod"
-        cmbPeriod.Size = New Size(127, 23)
+        cmbPeriod.Size = New Size(180, 33)
         cmbPeriod.TabIndex = 39
         ' 
         ' BtnPDF
         ' 
-        BtnPDF.Font = New Font("Bahnschrift Condensed", 9.0F)
-        BtnPDF.Location = New Point(688, 32)
-        BtnPDF.Margin = New Padding(2)
+        BtnPDF.Font = New Font("Bahnschrift Condensed", 9F)
+        BtnPDF.Location = New Point(983, 53)
         BtnPDF.Name = "BtnPDF"
-        BtnPDF.Size = New Size(74, 36)
+        BtnPDF.Size = New Size(106, 60)
         BtnPDF.TabIndex = 40
         BtnPDF.Text = "PDF"
         BtnPDF.UseVisualStyleBackColor = True
         ' 
         ' btnExcel
         ' 
-        btnExcel.Font = New Font("Bahnschrift Condensed", 9.0F)
-        btnExcel.Location = New Point(771, 32)
-        btnExcel.Margin = New Padding(2)
+        btnExcel.Font = New Font("Bahnschrift Condensed", 9F)
+        btnExcel.Location = New Point(1101, 53)
         btnExcel.Name = "btnExcel"
-        btnExcel.Size = New Size(74, 36)
+        btnExcel.Size = New Size(106, 60)
         btnExcel.TabIndex = 41
         btnExcel.Text = "Excel"
         btnExcel.UseVisualStyleBackColor = True
         ' 
         ' btnPrint
         ' 
-        btnPrint.Font = New Font("Bahnschrift Condensed", 9.0F)
-        btnPrint.Location = New Point(851, 32)
-        btnPrint.Margin = New Padding(2)
+        btnPrint.Font = New Font("Bahnschrift Condensed", 9F)
+        btnPrint.Location = New Point(1216, 53)
         btnPrint.Name = "btnPrint"
-        btnPrint.Size = New Size(74, 36)
+        btnPrint.Size = New Size(106, 60)
         btnPrint.TabIndex = 42
         btnPrint.Text = "Print"
         btnPrint.UseVisualStyleBackColor = True
         ' 
         ' Label3
         ' 
-        Label3.Font = New Font("Agency FB", 11.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label3.Location = New Point(612, 206)
-        Label3.Margin = New Padding(2, 0, 2, 0)
+        Label3.Font = New Font("Agency FB", 11F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label3.Location = New Point(874, 343)
         Label3.Name = "Label3"
-        Label3.Size = New Size(240, 26)
+        Label3.Size = New Size(343, 43)
         Label3.TabIndex = 44
         Label3.Text = "Latest Completed Job"
         Label3.TextAlign = ContentAlignment.MiddleLeft
@@ -356,14 +350,13 @@ Partial Class FinanceReportPanel
         dgvLatestJobs.BorderStyle = BorderStyle.None
         dgvLatestJobs.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         dgvLatestJobs.Columns.AddRange(New DataGridViewColumn() {colNoJob, colCustomer, colRM})
-        dgvLatestJobs.Location = New Point(612, 234)
-        dgvLatestJobs.Margin = New Padding(2)
+        dgvLatestJobs.Location = New Point(874, 390)
         dgvLatestJobs.Name = "dgvLatestJobs"
         dgvLatestJobs.ReadOnly = True
         dgvLatestJobs.RowHeadersVisible = False
         dgvLatestJobs.RowHeadersWidth = 62
         dgvLatestJobs.SelectionMode = DataGridViewSelectionMode.FullRowSelect
-        dgvLatestJobs.Size = New Size(337, 209)
+        dgvLatestJobs.Size = New Size(481, 348)
         dgvLatestJobs.TabIndex = 45
         ' 
         ' colNoJob
@@ -393,22 +386,23 @@ Partial Class FinanceReportPanel
         chartSales.ChartAreas.Add(ChartArea1)
         Legend1.Name = "Legend1"
         chartSales.Legends.Add(Legend1)
-        chartSales.Location = New Point(247, 206)
+        chartSales.Location = New Point(353, 343)
+        chartSales.Margin = New Padding(4, 5, 4, 5)
         chartSales.Name = "chartSales"
         Series1.ChartArea = "ChartArea1"
         Series1.Legend = "Legend1"
         Series1.Name = "Series1"
         chartSales.Series.Add(Series1)
-        chartSales.Size = New Size(305, 242)
+        chartSales.Size = New Size(436, 403)
         chartSales.TabIndex = 46
         chartSales.Text = "Chart1"
         ' 
         ' FinanceReportPanel
         ' 
-        AutoScaleDimensions = New SizeF(7.0F, 15.0F)
+        AutoScaleDimensions = New SizeF(10F, 25F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.White
-        ClientSize = New Size(958, 460)
+        ClientSize = New Size(1369, 767)
         Controls.Add(chartSales)
         Controls.Add(dgvLatestJobs)
         Controls.Add(Label3)
@@ -421,7 +415,7 @@ Partial Class FinanceReportPanel
         Controls.Add(Panel2)
         Controls.Add(Panel1)
         Controls.Add(lblTitle)
-        Margin = New Padding(2)
+        Icon = CType(resources.GetObject("$this.Icon"), Icon)
         Name = "FinanceReportPanel"
         StartPosition = FormStartPosition.CenterScreen
         Text = "Finance Report"
@@ -466,4 +460,5 @@ Partial Class FinanceReportPanel
     Friend WithEvents colRM As DataGridViewTextBoxColumn
     Friend WithEvents chartSales As DataVisualization.Charting.Chart
     Friend WithEvents btnLogout As Button
+    Friend WithEvents Button1 As Button
 End Class

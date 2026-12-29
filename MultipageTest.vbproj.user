@@ -43,6 +43,9 @@
     <Compile Update="Forms\NewJobPanel.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Forms\NewStaffPanel.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Forms\WorkTrackerPanel.vb">
       <SubType>Form</SubType>
     </Compile>

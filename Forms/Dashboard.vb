@@ -53,13 +53,11 @@ Public Class Dashboard
         Me.Hide()
     End Sub
 
-    Private Sub dgvNewJobs_CellContentClick(sender As Object, e As DataGridViewCellEventArgs) Handles dgvNewJobs.CellContentClick
-
-    End Sub
-
     Private Sub btnWorkTracker_Click(sender As Object, e As EventArgs) Handles btnWorkTracker.Click
         Dim wt As New WorkTrackerPanel()
         wt.Show()
         Me.Hide()
     End Sub
+
+
 End Class

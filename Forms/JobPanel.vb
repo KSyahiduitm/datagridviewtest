@@ -53,6 +53,7 @@
 
     Private Sub btnDashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
         PageControl.OpenNewPage(Dashboard)
+        Me.Hide()
     End Sub
 
     Private Sub btnJob_Click(sender As Object, e As EventArgs) Handles btnJob.Click

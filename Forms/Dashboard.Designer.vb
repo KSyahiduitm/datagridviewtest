@@ -348,7 +348,7 @@ Partial Class Dashboard
         Icon = CType(resources.GetObject("$this.Icon"), Icon)
         Name = "Dashboard"
         StartPosition = FormStartPosition.CenterScreen
-        Text = "Dashboard"
+        Text = " Dashboard"
         panelMain.ResumeLayout(False)
         panelMain.PerformLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()

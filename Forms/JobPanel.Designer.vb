@@ -22,6 +22,7 @@ Partial Class JobPanel
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(JobPanel))
         btnNewJob = New Button()
         lblDashboard = New Label()
         btnWorkTracker = New Button()
@@ -246,9 +247,10 @@ Partial Class JobPanel
         Controls.Add(btnNewJob)
         Controls.Add(lblDashboard)
         Controls.Add(Panel1)
+        Icon = CType(resources.GetObject("$this.Icon"), Icon)
         Name = "JobPanel"
         StartPosition = FormStartPosition.CenterScreen
-        Text = "JobPanel"
+        Text = " Job List"
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         Panel1.ResumeLayout(False)
         Panel1.PerformLayout()

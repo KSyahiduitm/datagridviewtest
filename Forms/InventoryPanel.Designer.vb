@@ -22,6 +22,7 @@ Partial Class InventoryPanel
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(InventoryPanel))
         Panel1 = New Panel()
         btnLogout = New Button()
         btnWorkTracker = New Button()
@@ -37,7 +38,6 @@ Partial Class InventoryPanel
         colItems = New DataGridViewTextBoxColumn()
         colCost = New DataGridViewTextBoxColumn()
         colBalance = New DataGridViewTextBoxColumn()
-        colMinimum = New DataGridViewTextBoxColumn()
         colStatus = New DataGridViewTextBoxColumn()
         Panel1.SuspendLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
@@ -189,7 +189,7 @@ Partial Class InventoryPanel
         dgvStock.BackgroundColor = Color.White
         dgvStock.BorderStyle = BorderStyle.None
         dgvStock.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        dgvStock.Columns.AddRange(New DataGridViewColumn() {colItems, colCost, colBalance, colMinimum, colStatus})
+        dgvStock.Columns.AddRange(New DataGridViewColumn() {colItems, colCost, colBalance, colStatus})
         dgvStock.Location = New Point(359, 113)
         dgvStock.Name = "dgvStock"
         dgvStock.ReadOnly = True
@@ -220,13 +220,6 @@ Partial Class InventoryPanel
         colBalance.Name = "colBalance"
         colBalance.ReadOnly = True
         ' 
-        ' colMinimum
-        ' 
-        colMinimum.HeaderText = "Minimun"
-        colMinimum.MinimumWidth = 8
-        colMinimum.Name = "colMinimum"
-        colMinimum.ReadOnly = True
-        ' 
         ' colStatus
         ' 
         colStatus.HeaderText = "Status"
@@ -244,9 +237,10 @@ Partial Class InventoryPanel
         Controls.Add(btnNewItems)
         Controls.Add(Panel1)
         Controls.Add(lblNewJobs)
+        Icon = CType(resources.GetObject("$this.Icon"), Icon)
         Name = "InventoryPanel"
         StartPosition = FormStartPosition.CenterScreen
-        Text = "Inventory/Stock"
+        Text = " Inventory/Stock"
         Panel1.ResumeLayout(False)
         Panel1.PerformLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
@@ -267,10 +261,9 @@ Partial Class InventoryPanel
     Friend WithEvents btnNewItems As Button
     Friend WithEvents dgvJobs As DataGridView
     Friend WithEvents dgvStock As DataGridView
+    Friend WithEvents btnLogout As Button
     Friend WithEvents colItems As DataGridViewTextBoxColumn
     Friend WithEvents colCost As DataGridViewTextBoxColumn
     Friend WithEvents colBalance As DataGridViewTextBoxColumn
-    Friend WithEvents colMinimum As DataGridViewTextBoxColumn
     Friend WithEvents colStatus As DataGridViewTextBoxColumn
-    Friend WithEvents btnLogout As Button
 End Class

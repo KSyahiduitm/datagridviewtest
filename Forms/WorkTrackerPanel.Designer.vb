@@ -22,6 +22,7 @@ Partial Class WorkTrackerPanel
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(WorkTrackerPanel))
         btnLogout = New Button()
         btnNewStaff = New Button()
         lbl = New Label()
@@ -267,9 +268,10 @@ Partial Class WorkTrackerPanel
         Controls.Add(btnNewStaff)
         Controls.Add(lbl)
         Controls.Add(panelMain)
+        Icon = CType(resources.GetObject("$this.Icon"), Icon)
         Name = "WorkTrackerPanel"
         StartPosition = FormStartPosition.CenterScreen
-        Text = "Work Tracker"
+        Text = " Work Tracker"
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         panelMain.ResumeLayout(False)
         panelMain.PerformLayout()
