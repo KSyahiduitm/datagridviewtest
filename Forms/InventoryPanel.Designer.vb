@@ -56,20 +56,18 @@ Partial Class InventoryPanel
         Panel1.Controls.Add(Label1)
         Panel1.Controls.Add(PictureBox1)
         Panel1.Location = New Point(1, 0)
-        Panel1.Margin = New Padding(2, 2, 2, 2)
         Panel1.Name = "Panel1"
-        Panel1.Size = New Size(203, 427)
+        Panel1.Size = New Size(290, 712)
         Panel1.TabIndex = 30
         ' 
         ' btnLogout
         ' 
         btnLogout.BackColor = Color.Transparent
         btnLogout.FlatStyle = FlatStyle.Flat
-        btnLogout.Font = New Font("Agency FB", 12.0F)
-        btnLogout.Location = New Point(17, 381)
-        btnLogout.Margin = New Padding(2, 2, 2, 2)
+        btnLogout.Font = New Font("Agency FB", 12F)
+        btnLogout.Location = New Point(24, 635)
         btnLogout.Name = "btnLogout"
-        btnLogout.Size = New Size(59, 29)
+        btnLogout.Size = New Size(84, 48)
         btnLogout.TabIndex = 34
         btnLogout.Text = "Logout"
         btnLogout.TextAlign = ContentAlignment.MiddleLeft
@@ -79,11 +77,10 @@ Partial Class InventoryPanel
         ' 
         btnWorkTracker.BackColor = Color.Transparent
         btnWorkTracker.FlatStyle = FlatStyle.Flat
-        btnWorkTracker.Font = New Font("Agency FB", 12.0F)
-        btnWorkTracker.Location = New Point(17, 331)
-        btnWorkTracker.Margin = New Padding(2, 2, 2, 2)
+        btnWorkTracker.Font = New Font("Agency FB", 12F)
+        btnWorkTracker.Location = New Point(24, 552)
         btnWorkTracker.Name = "btnWorkTracker"
-        btnWorkTracker.Size = New Size(147, 38)
+        btnWorkTracker.Size = New Size(210, 63)
         btnWorkTracker.TabIndex = 6
         btnWorkTracker.Text = "Work Tracker"
         btnWorkTracker.TextAlign = ContentAlignment.MiddleLeft
@@ -93,11 +90,10 @@ Partial Class InventoryPanel
         ' 
         brnFinanceReport.BackColor = Color.Transparent
         brnFinanceReport.FlatStyle = FlatStyle.Flat
-        brnFinanceReport.Font = New Font("Agency FB", 12.0F)
-        brnFinanceReport.Location = New Point(17, 272)
-        brnFinanceReport.Margin = New Padding(2, 2, 2, 2)
+        brnFinanceReport.Font = New Font("Agency FB", 12F)
+        brnFinanceReport.Location = New Point(24, 453)
         brnFinanceReport.Name = "brnFinanceReport"
-        brnFinanceReport.Size = New Size(147, 38)
+        brnFinanceReport.Size = New Size(210, 63)
         brnFinanceReport.TabIndex = 5
         brnFinanceReport.Text = "Finance Report"
         brnFinanceReport.TextAlign = ContentAlignment.MiddleLeft
@@ -107,11 +103,10 @@ Partial Class InventoryPanel
         ' 
         btnStock.BackColor = Color.Khaki
         btnStock.FlatStyle = FlatStyle.Flat
-        btnStock.Font = New Font("Agency FB", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnStock.Location = New Point(17, 217)
-        btnStock.Margin = New Padding(2, 2, 2, 2)
+        btnStock.Font = New Font("Agency FB", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnStock.Location = New Point(24, 362)
         btnStock.Name = "btnStock"
-        btnStock.Size = New Size(147, 38)
+        btnStock.Size = New Size(210, 63)
         btnStock.TabIndex = 4
         btnStock.Text = "Stock"
         btnStock.TextAlign = ContentAlignment.MiddleLeft
@@ -121,11 +116,10 @@ Partial Class InventoryPanel
         ' 
         btnJob.BackColor = Color.Transparent
         btnJob.FlatStyle = FlatStyle.Flat
-        btnJob.Font = New Font("Agency FB", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        btnJob.Location = New Point(17, 163)
-        btnJob.Margin = New Padding(2, 2, 2, 2)
+        btnJob.Font = New Font("Agency FB", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnJob.Location = New Point(24, 272)
         btnJob.Name = "btnJob"
-        btnJob.Size = New Size(147, 38)
+        btnJob.Size = New Size(210, 63)
         btnJob.TabIndex = 3
         btnJob.Text = "Job"
         btnJob.TextAlign = ContentAlignment.MiddleLeft
@@ -135,11 +129,10 @@ Partial Class InventoryPanel
         ' 
         btnDashboard.BackColor = Color.Transparent
         btnDashboard.FlatStyle = FlatStyle.Flat
-        btnDashboard.Font = New Font("Agency FB", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        btnDashboard.Location = New Point(17, 114)
-        btnDashboard.Margin = New Padding(2, 2, 2, 2)
+        btnDashboard.Font = New Font("Agency FB", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnDashboard.Location = New Point(24, 190)
         btnDashboard.Name = "btnDashboard"
-        btnDashboard.Size = New Size(147, 38)
+        btnDashboard.Size = New Size(210, 63)
         btnDashboard.TabIndex = 2
         btnDashboard.Text = "Dashboard"
         btnDashboard.TextAlign = ContentAlignment.MiddleLeft
@@ -148,21 +141,19 @@ Partial Class InventoryPanel
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Font = New Font("Agency FB", 11.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label1.Location = New Point(86, 32)
-        Label1.Margin = New Padding(2, 0, 2, 0)
+        Label1.Font = New Font("Agency FB", 11F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label1.Location = New Point(123, 53)
         Label1.Name = "Label1"
-        Label1.Size = New Size(90, 36)
+        Label1.Size = New Size(124, 52)
         Label1.TabIndex = 1
         Label1.Text = "Tangga Terbang" & vbCrLf & "Workshop" & vbCrLf
         ' 
         ' PictureBox1
         ' 
         PictureBox1.Image = My.Resources.Resources.Yellow
-        PictureBox1.Location = New Point(17, 27)
-        PictureBox1.Margin = New Padding(2, 2, 2, 2)
+        PictureBox1.Location = New Point(24, 45)
         PictureBox1.Name = "PictureBox1"
-        PictureBox1.Size = New Size(59, 49)
+        PictureBox1.Size = New Size(84, 82)
         PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
         PictureBox1.TabIndex = 0
         PictureBox1.TabStop = False
@@ -170,11 +161,10 @@ Partial Class InventoryPanel
         ' lblNewJobs
         ' 
         lblNewJobs.AutoSize = True
-        lblNewJobs.Font = New Font("Bahnschrift Condensed", 24.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblNewJobs.Location = New Point(242, 17)
-        lblNewJobs.Margin = New Padding(2, 0, 2, 0)
+        lblNewJobs.Font = New Font("Bahnschrift Condensed", 24F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblNewJobs.Location = New Point(346, 28)
         lblNewJobs.Name = "lblNewJobs"
-        lblNewJobs.Size = New Size(185, 39)
+        lblNewJobs.Size = New Size(279, 58)
         lblNewJobs.TabIndex = 31
         lblNewJobs.Text = "Inventory/Stock"
         ' 
@@ -182,11 +172,10 @@ Partial Class InventoryPanel
         ' 
         btnNewItems.BackColor = Color.Khaki
         btnNewItems.FlatStyle = FlatStyle.Flat
-        btnNewItems.Font = New Font("Bahnschrift SemiBold", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnNewItems.Location = New Point(654, 19)
-        btnNewItems.Margin = New Padding(2, 2, 2, 2)
+        btnNewItems.Font = New Font("Bahnschrift SemiBold", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnNewItems.Location = New Point(934, 32)
         btnNewItems.Name = "btnNewItems"
-        btnNewItems.Size = New Size(139, 32)
+        btnNewItems.Size = New Size(199, 53)
         btnNewItems.TabIndex = 32
         btnNewItems.Text = "+ New Items"
         btnNewItems.UseMnemonic = False
@@ -200,14 +189,15 @@ Partial Class InventoryPanel
         dgvStock.BackgroundColor = Color.White
         dgvStock.BorderStyle = BorderStyle.None
         dgvStock.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        dgvStock.Columns.AddRange(New DataGridViewColumn() {colItems, colCost, colBalance, colMinimum, colStatus})
-        dgvStock.Location = New Point(359, 113)
+        dgvStock.Columns.AddRange(New DataGridViewColumn() {colItems, colCost, colBalance, colStatus})
+        dgvStock.Location = New Point(346, 111)
+        dgvStock.Margin = New Padding(4, 5, 4, 5)
         dgvStock.Name = "dgvStock"
         dgvStock.ReadOnly = True
         dgvStock.RowHeadersVisible = False
         dgvStock.RowHeadersWidth = 62
         dgvStock.SelectionMode = DataGridViewSelectionMode.FullRowSelect
-        dgvStock.Size = New Size(542, 325)
+        dgvStock.Size = New Size(803, 559)
         dgvStock.TabIndex = 33
         ' 
         ' colItems
@@ -240,14 +230,16 @@ Partial Class InventoryPanel
         ' 
         ' InventoryPanel
         ' 
-        AutoScaleDimensions = New SizeF(7.0F, 15.0F)
+        AutoScaleDimensions = New SizeF(10F, 25F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.White
-        ClientSize = New Size(828, 427)
+        ClientSize = New Size(1183, 712)
         Controls.Add(dgvStock)
         Controls.Add(btnNewItems)
         Controls.Add(Panel1)
         Controls.Add(lblNewJobs)
+        Icon = CType(resources.GetObject("$this.Icon"), Icon)
+        Margin = New Padding(4, 5, 4, 5)
         Name = "InventoryPanel"
         StartPosition = FormStartPosition.CenterScreen
         Text = " Inventory/Stock"

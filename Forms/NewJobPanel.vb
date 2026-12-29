@@ -57,4 +57,27 @@
         wt.Show()
         Me.Hide()
     End Sub
+
+    Private Sub btnLogout_Click(sender As Object, e As EventArgs) Handles btnLogout.Click
+        Dim result As DialogResult = MessageBox.Show(
+        "Adakah anda pasti mahu log keluar?",
+        "Pengesahan Log Keluar",
+        MessageBoxButtons.YesNo,
+        MessageBoxIcon.Question
+    )
+
+        If result = DialogResult.Yes Then
+            ' Buka semula form login (tukar LoginForm ikut nama sebenar form login anda)
+            Dim login As New LoginForm()
+            login.Show()
+
+            ' Tutup semua form lain yang masih terbuka/tersembunyi kecuali LoginForm
+            For i As Integer = Application.OpenForms.Count - 1 To 0 Step -1
+                Dim frm As Form = Application.OpenForms(i)
+                If frm IsNot login Then
+                    frm.Hide()
+                End If
+            Next
+        End If
+    End Sub
 End Class
