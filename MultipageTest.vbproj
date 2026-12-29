@@ -50,10 +50,7 @@
 		<None Update="Config.txt">
 		  <CopyToOutputDirectory>Always</CopyToOutputDirectory>
 		</None>
-		<None Update="Database\WorkshopDatabse.mdf">
-		  <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-		</None>
-		<None Update="Database\WorkshopDatabse_log.ldf">
+		<None Update="Database\WorkshopDatabase.mdf">
 		  <CopyToOutputDirectory>Always</CopyToOutputDirectory>
 		</None>
 		<None Update="My Project\Application.myapp">
