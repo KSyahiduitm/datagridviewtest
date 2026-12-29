@@ -69,7 +69,6 @@ Public Class WorkTrackerPanel
             Dim staffFName As String = If(row.Cells("EmployeeFName").Value?.ToString().ToLower(), "")
             Dim staffLName As String = If(row.Cells("EmployeeLName").Value?.ToString().ToLower(), "")
 
-
             row.Visible = staffId.Contains(keyword) OrElse staffFName.Contains(keyword) OrElse staffLName.Contains(keyword)
         Next
     End Sub

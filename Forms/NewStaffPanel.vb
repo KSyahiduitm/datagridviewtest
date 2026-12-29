@@ -1,5 +1,6 @@
 ﻿Imports System.Security.Cryptography
 Imports System.Text
+Imports System.Windows.Forms.VisualStyles.VisualStyleElement
 Public Class NewStaffPanel
     Public IsEditMode As Boolean = False
     Public NewStaffID As String
@@ -58,7 +59,7 @@ Public Class NewStaffPanel
 
             txtEmployeeID.Text = data("EmployeeID")
             txtRole.Text = data("EmployeeRole")
-            cmbDepartment.Text = data("EmployeeDepartment")
+            NewDepartment = data("EmployeeDepartment")
             txtIC.Text = data("EmployeeIC")
             dtpDOB.Text = data("EmployeeDOB")
             txtLName.Text = data("EmployeeLName")
@@ -72,9 +73,7 @@ Public Class NewStaffPanel
             txtEmployeeID.Text = NewStaffID
             txtEmployeeID.ReadOnly = True
 
-            cmbDepartment.SelectedItem = NewDepartment
             txtKPI.Text = NewKPI
-            cmbStatus.SelectedItem = NewStatus
 
             rawData = DatabaseManager.GetSingularRowData("EmployeeCompensation", empComp, $"EmployeeId = '{NewStaffID}'")
 
@@ -106,11 +105,15 @@ Public Class NewStaffPanel
         If cmbDepartment.Items.Count > 0 Then cmbDepartment.SelectedIndex = 0
         If cmbStatus.Items.Count > 0 Then cmbStatus.SelectedIndex = 0
 
-        ' redo department list
+        ' Redo department list
         Dim depts As List(Of String) = DatabaseManager.GetVectorColumn("EmployeeDepartment", "Employee", "1=1")
-        depts = depts.Distinct().ToList()
+        depts = depts.Where(Function(d) Not String.IsNullOrWhiteSpace(d)).Distinct(StringComparer.OrdinalIgnoreCase).ToList()
+
         cmbDepartment.Items.Clear()
-        cmbDepartment.Items.AddRange(depts)
+        cmbDepartment.Items.AddRange(depts.ToArray())
+
+        cmbDepartment.SelectedIndex = cmbDepartment.FindStringExact(NewDepartment.Trim())
+        cmbStatus.SelectedIndex = cmbStatus.FindStringExact(NewStatus.Trim())
     End Sub
 
     Dim values As List(Of (column As String, value As String))
@@ -159,7 +162,7 @@ Public Class NewStaffPanel
             ("EmployeePhone", NewPhone),
             ("EmployeeEmail", NewEmail)
             }
-            DatabaseManager.InsertData("Employee", values)
+            DatabaseManager.UpdateData("Employee", values, "EmployeeID", NewStaffID)
         Else
 
         End If

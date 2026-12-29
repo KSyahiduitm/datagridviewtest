@@ -45,6 +45,38 @@ Module DatabaseManager
         End Using
     End Sub
 
+    Public Sub UpdateData(ByVal entity As String, ByVal values As List(Of (column As String, value As String)), ByVal whereColumn As String, ByVal whereValue As String)
+        If values Is Nothing OrElse values.Count = 0 Then Exit Sub
+        If String.IsNullOrWhiteSpace(entity) Then Throw New ArgumentException("Entity name is required.", NameOf(entity))
+        If String.IsNullOrWhiteSpace(whereColumn) Then Throw New ArgumentException("WHERE column name is required.", NameOf(whereColumn))
+
+        For Each item In values
+            If String.IsNullOrWhiteSpace(item.column) Then
+                Throw New ArgumentException("Column name is required.", NameOf(values))
+            End If
+        Next
+
+        Dim safeEntity As String = $"[{entity.Replace("]", "]]")}]"
+        Dim setClauses As String = String.Join(", ", values.Select(Function(v, i) $"[{v.column.Replace("]", "]]")}] = @p{i}"))
+        Dim safeWhereCol As String = $"[{whereColumn.Replace("]", "]]")}]"
+
+        Dim query As String = $"UPDATE {safeEntity} SET {setClauses} WHERE {safeWhereCol} = @w0"
+
+        Using conn As New SqlConnection(ConnStr)
+            conn.Open()
+            Using cmd As New SqlCommand(query, conn)
+                For i As Integer = 0 To values.Count - 1
+                    Dim rawVal As Object = values(i).value
+                    cmd.Parameters.Add(New SqlParameter($"@p{i}", If(rawVal Is Nothing, DBNull.Value, rawVal)))
+                Next
+
+                cmd.Parameters.Add(New SqlParameter("@w0", If(whereValue Is Nothing, DBNull.Value, whereValue)))
+
+                cmd.ExecuteNonQuery()
+            End Using
+        End Using
+    End Sub
+
     Public Function GenerateNextPK(tableName As String, pkColumn As String, prefix As String, Optional padLength As Integer = 4) As String
         ' Extracts the numeric part after the prefix, gets the max, and adds 1
         Dim query As String = $"
