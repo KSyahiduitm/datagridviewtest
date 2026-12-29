@@ -16,8 +16,8 @@ Public Class LoginForm
 
     End Sub
 
-    Private Sub OK_Click_1(sender As Object, e As EventArgs) Handles OK.Click
-        DatabaseManager.StartDatabase()
+    Private Sub OK_Click_1(sender As Object, e As EventArgs)
+        StartDatabase
         Dim inputUsername = UsernameTextBox.Text
         Dim inputPassword = PasswordTextBox.Text
 
@@ -25,12 +25,12 @@ Public Class LoginForm
             MessageBox.Show("Please enter your password and username", "Error", MessageBoxButtons.OK, MessageBoxIcon.Information)
         End If
 
-        Dim emp As Employee = DatabaseManager.ValidateUser(inputUsername, inputPassword)
+        Dim emp = ValidateUser(inputUsername, inputPassword)
         If emp Is Nothing Then
             MessageBox.Show("Incorrect user or password", "Error", MessageBoxButtons.OK, MessageBoxIcon.Information)
         Else
-            Dashboard.Show()
-            Me.Close()
+            Dashboard.Show
+            Close
         End If
     End Sub
 End Class
