@@ -19,18 +19,6 @@
     <Compile Update="Forms\FinanceReportPanel.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Forms\frmAccounting.Designer.vb">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Forms\frmAccounting.vb">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Forms\frmEmployee.vb">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Forms\frmMainMenu.vb">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Update="Forms\InventoryPanel.vb">
       <SubType>Form</SubType>
     </Compile>
