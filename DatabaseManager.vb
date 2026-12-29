@@ -15,6 +15,56 @@ Module DatabaseManager
         ConnStr = builder.ConnectionString
     End Sub
 
+    Public Sub InsertData(ByVal entity As String, ByVal values As List(Of (column As String, value As String)))
+        If values Is Nothing OrElse values.Count = 0 Then Exit Sub
+
+        ' 1. Build column list and parameter names: [Col1], [Col2] and @p0, @p1
+        Dim columns As String = String.Join(", ", values.Select(Function(v) $"[{v.column}]"))
+        Dim paramNames As String = String.Join(", ", values.Select(Function(v, i) $"@p{i}"))
+
+        ' 2. Construct the SQL query (bracket the table name in case it's a reserved word)
+        Dim query As String = $"INSERT INTO [{entity}] ({columns}) VALUES ({paramNames})"
+
+        Using conn As New SqlConnection(ConnStr)
+            conn.Open()
+            Using cmd As New SqlCommand(query, conn)
+                ' 3. Bind each value to its parameter
+                For i As Integer = 0 To values.Count - 1
+                    Dim val As Object = If(values(i).value Is Nothing, DBNull.Value, values(i).value)
+                    cmd.Parameters.AddWithValue($"@p{i}", val)
+                Next
+
+                cmd.ExecuteNonQuery()
+            End Using
+        End Using
+    End Sub
+
+    Public Function GenerateNextPK(tableName As String, pkColumn As String, prefix As String, Optional padLength As Integer = 4) As String
+        ' Extracts the numeric part after the prefix, gets the max, and adds 1
+        Dim query As String = $"
+        SELECT ISNULL(MAX(TRY_CAST(SUBSTRING([{pkColumn}], @prefixLen + 1, LEN([{pkColumn}])) AS INT)), 0) + 1
+        FROM [{tableName}]
+        WHERE [{pkColumn}] LIKE @prefixPattern"
+
+        Dim nextNum As Integer = 1
+
+        Using conn As New SqlConnection(ConnStr)
+            conn.Open()
+            Using cmd As New SqlCommand(query, conn)
+                cmd.Parameters.AddWithValue("@prefixLen", prefix.Length)
+                cmd.Parameters.AddWithValue("@prefixPattern", prefix & "%")
+
+                Dim result = cmd.ExecuteScalar()
+                If result IsNot Nothing AndAlso Not IsDBNull(result) Then
+                    nextNum = Convert.ToInt32(result)
+                End If
+            End Using
+        End Using
+
+        ' Format with leading zeros, e.g., F0001
+        Return prefix & nextNum.ToString().PadLeft(padLength, "0"c)
+    End Function
+
     Public Sub LoadAllowedColumns(entity As String, dgv As DataGridView, allowedHeader As List(Of (Column As String, DisplayName As String)))
         Using conn As New SqlConnection(ConnStr)
             conn.Open()
