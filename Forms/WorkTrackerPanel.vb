@@ -98,9 +98,9 @@ Public Class WorkTrackerPanel
 
     'End Sub
 
-    Private Sub btnEditStaff_Click(sender As Object, e As EventArgs) Handles btnEditStaff.Click
+    'Private Sub btnEditStaff_Click(sender As Object, e As EventArgs) Handles btnEditStaff.Click
 
-    End Sub
+    'End Sub
 
     Private Sub btnNewStaff_Click(sender As Object, e As EventArgs) Handles btnNewStaff.Click
         Dim frm As New NewStaffPanel()
