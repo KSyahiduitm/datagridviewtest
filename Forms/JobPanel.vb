@@ -11,12 +11,6 @@ Public Class JobPanel
         dgvJobs.ColumnHeadersHeight = 40
         dgvJobs.RowTemplate.Height = 38
 
-        ' Add sample rows
-        dgvJobs.Rows.Add("JB-0123", "Customer Name", "Regular Servicing", "In Progress")
-        dgvJobs.Rows.Add("JB-0122", "Customer Name", "Change Brakes", "Waiting For The Part")
-        dgvJobs.Rows.Add("JB-0121", "Customer Name", "Change Oil", "Done")
-        dgvJobs.Rows.Add("JB-0120", "Customer Name", "Repair Engine", "Late")
-
 #If DEBUG Then
         DatabaseManager.StartDatabase()
 #End If
@@ -30,40 +24,22 @@ Public Class JobPanel
             .DefaultPlaceholder = txtSearch.PlaceholderText,
             .AllowedHeaders = New List(Of (Id As String, Name As String)) From {
                 ("JobID", "Job No"),
-                ("Date", "StartDate"),
-                ("Status", "Status")
+                ("StartDate", "StartDate"),
+                ("JobStatus", "Status")
             },
-            .SearchableColumns = New List(Of (Id As String, Name As String)) From {},
+            .SearchableColumns = New List(Of (Id As String, Name As String)) From {
+                ("JobID", "Job No"),
+                ("StartDate", "StartDate"),
+                ("JobStatus", "Status")
+            },
             .DateColumns = New HashSet(Of String)(StringComparer.OrdinalIgnoreCase) From {},
             .BaseWhereCondition = DashboardQueryTemplate.ThisMonth("StartDate") & " OR EndDate = Null"
         }
         DynamicDGVModule.InitializeSearch(_searchConfig, dgvJobs, New ComboBox(), New TextBox())
         dgvJobs.DefaultCellStyle.WrapMode = DataGridViewTriState.True
         dgvJobs.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells
-        Dim entities As New List(Of String) From {"Job", "Car", "Customer"}
 
-        Dim joins As New List(Of (fromKey As String, toKey As String)) From {
-    ("CarID", "CarID"),
-    ("OwnerID", "CustomerID")
-}
-
-        Dim targetCols As String() = {"CustomerName"}
-
-        Dim rawData = DatabaseManager.GetChainedRow(entities, joins, "JobID", dgvJobs.Rows(0).Cells("JobID").Value.ToString(), targetCols)
-
-        Dim data = rawData.ToDictionary(
-    Function(x) x.column,
-    Function(x) x.value,
-    StringComparer.OrdinalIgnoreCase
-)
-
-        'If data.Count > 0 Then
-        '    txtCustomerName.Text = data("CustomerName")
-        'End If
-        'data("CustomerName")
-
-
-        ApplyStatusColors()
+        'ApplyStatusColors()
         dgvJobs.ClearSelection()
     End Sub
 
@@ -91,13 +67,13 @@ Public Class JobPanel
     Private Sub txtSearch_TextChanged(sender As Object, e As EventArgs) Handles txtSearch.TextChanged
         Dim keyword As String = txtSearch.Text.Trim().ToLower()
 
-        For Each row As DataGridViewRow In dgvJobs.Rows
-            Dim noJob As String = If(row.Cells("colNoJob").Value?.ToString().ToLower(), "")
-            Dim customer As String = If(row.Cells("colCustomer").Value?.ToString().ToLower(), "")
-            Dim work As String = If(row.Cells("colWorkToDo").Value?.ToString().ToLower(), "")
+        'For Each row As DataGridViewRow In dgvJobs.Rows
+        '    Dim noJob As String = If(row.Cells("colNoJob").Value?.ToString().ToLower(), "")
+        '    Dim customer As String = If(row.Cells("colCustomer").Value?.ToString().ToLower(), "")
+        '    Dim work As String = If(row.Cells("colWorkToDo").Value?.ToString().ToLower(), "")
 
-            row.Visible = noJob.Contains(keyword) OrElse customer.Contains(keyword) OrElse work.Contains(keyword)
-        Next
+        '    row.Visible = noJob.Contains(keyword) OrElse customer.Contains(keyword) OrElse work.Contains(keyword)
+        'Next
     End Sub
 
     ' Navigasi Sidebar

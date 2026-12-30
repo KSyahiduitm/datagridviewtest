@@ -1,12 +1,15 @@
-﻿Imports System.Windows.Forms.DataVisualization.Charting
+﻿Imports System.Drawing.Printing
 Imports System.Globalization
-Imports System.Drawing.Printing
 Imports System.IO
 Imports System.Text
+Imports System.Windows.Forms.DataVisualization.Charting
+Imports MultipageTest.DynamicDGVModule
 
 Public Class FinanceReportPanel
     Private WithEvents PrintDoc1 As New PrintDocument()
     Private PrintDlg1 As New PrintDialog()
+
+    Dim _sc As SearchConfig
     Private Sub FinanceReportPanel_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         ' Tetapkan pilihan default ComboBox & bulan semasa
         If cmbPeriod.Items.Count > 0 Then cmbPeriod.SelectedIndex = 0
@@ -19,31 +22,46 @@ Public Class FinanceReportPanel
         dgvLatestJobs.ColumnHeadersHeight = 38
         dgvLatestJobs.RowTemplate.Height = 36
 
-        ' Tambah data contoh jadual
-        dgvLatestJobs.Rows.Add("JB-0121", "Customer Name", "180.00")
-        dgvLatestJobs.Rows.Add("JB-0118", "Customer Name", "880.00")
-        dgvLatestJobs.Rows.Add("JB-0115", "Customer Name", "350.00")
-        dgvLatestJobs.Rows.Add("JB-0112", "Customer Name", "1,200.00")
         dgvLatestJobs.ClearSelection()
 
         ' Muatkan graf bar
         LoadSalesChart()
-
         ' start database and load the completed jobs
+
 #If DEBUG Then
         DatabaseManager.StartDatabase()
 #End If
         Dim calendarMonth As String = DashboardQueryTemplate.ThisMonth("StartDate")
-        Dim sqlJobCondition As String = $"{calendarMonth} AND Status = 'Completed'"
+        Dim sqlJobCondition As String = $"{calendarMonth} AND JobStatus = 'Completed'"
         lblJobsCompleted.Text = DatabaseManager.GetAggregateData("Job", "COUNT", "JobId", sqlJobCondition)
+        lblTotalSales.Text = DatabaseManager.GetAggregateData("Job", "SUM", "Price", $"{calendarMonth}")
+        lblTotalCostOut.Text = DatabaseManager.GetAggregateData("Job", "SUM", "Cost", $"{calendarMonth}")
 
-        Dim rCalendarMonth As String = DashboardQueryTemplate.ThisMonth("EntryDate")
-        Dim sqlRevenueCondition As String = $"{rCalendarMonth} AND Sides = 'Credit' AND AccountCode = 'ACC-REV'"
-        lblTotalSales.Text = CDec(DatabaseManager.GetAggregateData("AccountEntry", "SUM", "Amount", sqlRevenueCondition)).ToString("C2", CultureInfo.CreateSpecificCulture("ms-MY"))
 
-        Dim cCalendarMonth As String = DashboardQueryTemplate.ThisMonth("EntryDate")
-        Dim sqlCostCondition As String = $"{rCalendarMonth} AND Sides = 'Debit' AND AccountCode = 'ACC-COST'"
-        lblTotalCostOut.Text = CDec(DatabaseManager.GetAggregateData("AccountEntry", "SUM", "Amount", sqlCostCondition)).ToString("C2", CultureInfo.CreateSpecificCulture("ms-MY"))
+        _sc = New SearchConfig With {
+            .TableName = "Job",
+            .DefaultPlaceholder = "",
+            .AllowedHeaders = New List(Of (Id As String, Name As String)) From {
+                ("StartDate", "Date"),
+                ("JobID", "Job"),
+                ("Cost", "Cost"),
+                ("Price", "Revenue")
+            },
+            .SearchableColumns = New List(Of (Id As String, Name As String)) From {
+                ("StartDate", "Date"),
+                ("JobID", "Job"),
+                ("Cost", "Cost"),
+                ("Price", "Revenue")
+            },
+            .DateColumns = New HashSet(Of String)(StringComparer.OrdinalIgnoreCase) From {
+                Nothing
+            },
+            .BaseWhereCondition = DashboardQueryTemplate.ThisMonth("StartDate")
+        }
+
+        DynamicDGVModule.InitializeSearch(_sc, dgvLatestJobs, New ComboBox(), New TextBox())
+
+        Dim sum As Integer = 1
     End Sub
 
     Private Sub LoadSalesChart()

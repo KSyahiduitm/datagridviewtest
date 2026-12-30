@@ -1,22 +1,10 @@
 ﻿Imports System.Windows.Forms.VisualStyles.VisualStyleElement
 Imports Microsoft.Data.SqlClient
+Imports MultipageTest.DynamicDGVModule
+Imports System.Windows.Forms
 
 Public Class Dashboard
-    Private Sub MainForm_FormClosing(sender As Object, e As FormClosingEventArgs) Handles MyBase.FormClosing
-#If DEBUG Then
-        ' 1. Release LocalDB file locks cleanly before copying
-        SqlConnection.ClearAllPools()
-
-        ' 2. Copy runtime DB back to the project's Database folder
-        Dim runtimeDir As String = IO.Path.Combine(Application.StartupPath, "Database")
-        Dim projectDir As String = IO.Path.GetFullPath(IO.Path.Combine(Application.StartupPath, "..\..\..\Database"))
-
-        If IO.Directory.Exists(projectDir) Then
-            IO.File.Copy(IO.Path.Combine(runtimeDir, "WorkshopDatabase.mdf"), IO.Path.Combine(projectDir, "WorkshopDatabase.mdf"), True)
-            IO.File.Copy(IO.Path.Combine(runtimeDir, "WorkshopDatabase_log.ldf"), IO.Path.Combine(projectDir, "WorkshopDatabase_log.ldf"), True)
-        End If
-#End If
-    End Sub
+    Dim _searchConfig As SearchConfig
     Private Sub Dashboard_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         ' Style the table header
         dgvNewJobs.EnableHeadersVisualStyles = False
@@ -40,10 +28,29 @@ Public Class Dashboard
         dgvNewJobs.ClearSelection()
 
         lblMonthJob.Text = DatabaseManager.GetAggregateData("Job", "COUNT", "JobID", DashboardQueryTemplate.ThisMonth("StartDate"))
-        lblInProgress.Text = DatabaseManager.GetAggregateData("Job", "COUNT", "JobID", DashboardQueryTemplate.ThisMonth("StartDate") & " AND Status = 'In-Progress'")
-        lblDone.Text = DatabaseManager.GetAggregateData("Job", "COUNT", "JobID", DashboardQueryTemplate.ThisMonth("StartDate") & " AND Status = 'Completed'")
+        lblInProgress.Text = DatabaseManager.GetAggregateData("Job", "COUNT", "JobID", DashboardQueryTemplate.ThisMonth("StartDate") & " AND JobStatus = 'In-Progress'")
+        lblDone.Text = DatabaseManager.GetAggregateData("Job", "COUNT", "JobID", DashboardQueryTemplate.ThisMonth("StartDate") & " AND JobStatus = 'Completed'")
 
-
+        _searchConfig = New SearchConfig With {
+            .TableName = "Job",
+            .DefaultPlaceholder = "",
+            .AllowedHeaders = New List(Of (Id As String, Name As String)) From {
+                ("JobID", "Job No"),
+                ("CarPlate", "Plate"),
+                ("CustomerName", "Customer"),
+                ("JobStatus", "Status")
+            },
+            .SearchableColumns = New List(Of (Id As String, Name As String)) From {
+                ("JobID", "Job No"),
+                ("StartDate", "StartDate"),
+                ("JobStatus", "Status")
+            },
+            .DateColumns = New HashSet(Of String)(StringComparer.OrdinalIgnoreCase) From {},
+            .BaseWhereCondition = DashboardQueryTemplate.ThisMonth("StartDate") & " AND EndDate = Null"
+        }
+        DynamicDGVModule.InitializeSearch(_searchConfig, dgvNewJobs, New System.Windows.Forms.ComboBox(), New System.Windows.Forms.TextBox())
+        dgvNewJobs.DefaultCellStyle.WrapMode = DataGridViewTriState.True
+        dgvNewJobs.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells
 
     End Sub
 

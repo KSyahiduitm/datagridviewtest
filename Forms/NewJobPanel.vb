@@ -61,4 +61,8 @@
     Private Sub Panel2_Paint(sender As Object, e As PaintEventArgs) Handles Panel2.Paint
 
     End Sub
+
+    Private Sub brnFinanceReport_Click_1(sender As Object, e As EventArgs) Handles brnFinanceReport.Click
+
+    End Sub
 End Class
