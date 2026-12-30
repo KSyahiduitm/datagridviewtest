@@ -334,7 +334,7 @@ Partial Class FinanceReportPanel
         ' Label3
         ' 
         Label3.Font = New Font("Agency FB", 11F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label3.Location = New Point(874, 343)
+        Label3.Location = New Point(841, 343)
         Label3.Name = "Label3"
         Label3.Size = New Size(343, 43)
         Label3.TabIndex = 44
@@ -350,7 +350,7 @@ Partial Class FinanceReportPanel
         dgvLatestJobs.BorderStyle = BorderStyle.None
         dgvLatestJobs.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         dgvLatestJobs.Columns.AddRange(New DataGridViewColumn() {colNoJob, colCustomer, colRM})
-        dgvLatestJobs.Location = New Point(874, 390)
+        dgvLatestJobs.Location = New Point(841, 389)
         dgvLatestJobs.Name = "dgvLatestJobs"
         dgvLatestJobs.ReadOnly = True
         dgvLatestJobs.RowHeadersVisible = False
