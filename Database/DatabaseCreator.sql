@@ -129,7 +129,7 @@ CREATE TABLE [dbo].[Job] (
     [CarID]       VARCHAR (50)  NOT NULL,
     [Preliminary] VARCHAR (MAX) NULL,
     [PostMortem]  VARCHAR (MAX) NULL,
-    [Status]      VARCHAR (50)  NOT NULL,
+    [JobStatus]   VARCHAR (50)  NOT NULL,
     [StartDate]   DATE          NOT NULL,
     [EndDate]     DATE          NULL,
     CONSTRAINT [PK_Job] PRIMARY KEY ([JobID]),

@@ -5,6 +5,22 @@ Public Class frmDebugMenu
     Public Shared ReadOnly ConnStr As String =
         DatabaseManager.ConnStr
 
+    Private Sub MainForm_FormClosing(sender As Object, e As FormClosingEventArgs) Handles MyBase.FormClosing
+#If DEBUG Then
+        ' 1. Release LocalDB file locks cleanly before copying
+        SqlConnection.ClearAllPools()
+
+        ' 2. Copy runtime DB back to the project's Database folder
+        Dim runtimeDir As String = IO.Path.Combine(Application.StartupPath, "Database")
+        Dim projectDir As String = IO.Path.GetFullPath(IO.Path.Combine(Application.StartupPath, "..\..\..\Database"))
+
+        If IO.Directory.Exists(projectDir) Then
+            IO.File.Copy(IO.Path.Combine(runtimeDir, "WorkshopDatabase.mdf"), IO.Path.Combine(projectDir, "WorkshopDatabase.mdf"), True)
+            IO.File.Copy(IO.Path.Combine(runtimeDir, "WorkshopDatabase_log.ldf"), IO.Path.Combine(projectDir, "WorkshopDatabase_log.ldf"), True)
+        End If
+#End If
+    End Sub
+
     Private Sub DebugMenu_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         DatabaseManager.StartDatabase()
         DebugDataLoader.setDebugOut(lblDebug)

@@ -5,6 +5,62 @@ Imports System.IO
 Module DatabaseManager
     Public Dim ConnStr As String
 
+    Public Function GetChainedRow(
+    entities As List(Of String),
+    joins As List(Of (fromKey As String, toFKKey As String)),
+    startWhereColumn As String,
+    startWhereValue As String,
+    targetColumns As String()
+) As List(Of (column As String, value As String))
+
+        If entities Is Nothing OrElse entities.Count = 0 Then
+            Throw New ArgumentException("At least one entity is required.", NameOf(entities))
+        End If
+        If joins Is Nothing OrElse joins.Count <> entities.Count - 1 Then
+            Throw New ArgumentException("Joins count must be exactly one less than entities count.", NameOf(joins))
+        End If
+        If targetColumns Is Nothing OrElse targetColumns.Length = 0 Then
+            Throw New ArgumentException("At least one target column is required.", NameOf(targetColumns))
+        End If
+
+        Dim q = Function(name As String) $"[{name.Replace("]", "]]")}]"
+        Dim sb As New System.Text.StringBuilder()
+        Dim lastAlias As String = $"t{entities.Count - 1}"
+
+        Dim selectCols As String = String.Join(", ", targetColumns.Select(Function(c) $"{lastAlias}.{q(c)}"))
+        sb.Append($"SELECT TOP 1 {selectCols} FROM {q(entities(0))} AS t0")
+
+        For i As Integer = 1 To entities.Count - 1
+            Dim prevAlias As String = $"t{i - 1}"
+            Dim currAlias As String = $"t{i}"
+            Dim link = joins(i - 1)
+
+            sb.Append($" INNER JOIN {q(entities(i))} AS {currAlias} ")
+            sb.Append($"ON {prevAlias}.{q(link.fromKey)} = {currAlias}.{q(link.toFKKey)}")
+        Next
+
+        sb.Append($" WHERE t0.{q(startWhereColumn)} = @startVal;")
+
+        Dim result As New List(Of (column As String, value As String))()
+
+        Using conn As New SqlConnection(ConnStr)
+            conn.Open()
+            Using cmd As New SqlCommand(sb.ToString(), conn)
+                cmd.Parameters.Add(New SqlParameter("@startVal", If(startWhereValue Is Nothing, DBNull.Value, startWhereValue)))
+
+                Using reader As SqlDataReader = cmd.ExecuteReader()
+                    If reader.Read() Then
+                        For Each col In targetColumns
+                            Dim val As String = If(IsDBNull(reader(col)), String.Empty, reader(col).ToString())
+                            result.Add((col, val))
+                        Next
+                    End If
+                End Using
+            End Using
+        End Using
+
+        Return result
+    End Function
     Public Sub StartDatabase()
         Dim builder As New SqlConnectionStringBuilder()
         Dim dbPath As String = System.IO.Path.Combine(Application.StartupPath, "Database\WorkshopDatabase.mdf")

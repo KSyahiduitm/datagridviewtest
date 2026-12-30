@@ -64,7 +64,7 @@ Partial Class InventoryPanel
         ' 
         btnLogout.BackColor = Color.Transparent
         btnLogout.FlatStyle = FlatStyle.Flat
-        btnLogout.Font = New Font("Agency FB", 12F)
+        btnLogout.Font = New Font("Agency FB", 12.0F)
         btnLogout.Location = New Point(24, 804)
         btnLogout.Name = "btnLogout"
         btnLogout.Size = New Size(84, 48)
@@ -77,7 +77,7 @@ Partial Class InventoryPanel
         ' 
         btnWorkTracker.BackColor = Color.Transparent
         btnWorkTracker.FlatStyle = FlatStyle.Flat
-        btnWorkTracker.Font = New Font("Agency FB", 12F)
+        btnWorkTracker.Font = New Font("Agency FB", 12.0F)
         btnWorkTracker.Location = New Point(24, 552)
         btnWorkTracker.Name = "btnWorkTracker"
         btnWorkTracker.Size = New Size(210, 63)
@@ -90,7 +90,7 @@ Partial Class InventoryPanel
         ' 
         btnFinanceReport.BackColor = Color.Transparent
         btnFinanceReport.FlatStyle = FlatStyle.Flat
-        btnFinanceReport.Font = New Font("Agency FB", 12F)
+        btnFinanceReport.Font = New Font("Agency FB", 12.0F)
         btnFinanceReport.Location = New Point(24, 453)
         btnFinanceReport.Name = "btnFinanceReport"
         btnFinanceReport.Size = New Size(210, 63)
@@ -103,7 +103,7 @@ Partial Class InventoryPanel
         ' 
         btnStock.BackColor = Color.Khaki
         btnStock.FlatStyle = FlatStyle.Flat
-        btnStock.Font = New Font("Agency FB", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnStock.Font = New Font("Agency FB", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnStock.Location = New Point(24, 362)
         btnStock.Name = "btnStock"
         btnStock.Size = New Size(210, 63)
@@ -116,7 +116,7 @@ Partial Class InventoryPanel
         ' 
         btnJob.BackColor = Color.Transparent
         btnJob.FlatStyle = FlatStyle.Flat
-        btnJob.Font = New Font("Agency FB", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnJob.Font = New Font("Agency FB", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         btnJob.Location = New Point(24, 272)
         btnJob.Name = "btnJob"
         btnJob.Size = New Size(210, 63)
@@ -129,7 +129,7 @@ Partial Class InventoryPanel
         ' 
         btnDashboard.BackColor = Color.Transparent
         btnDashboard.FlatStyle = FlatStyle.Flat
-        btnDashboard.Font = New Font("Agency FB", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnDashboard.Font = New Font("Agency FB", 12.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         btnDashboard.Location = New Point(24, 190)
         btnDashboard.Name = "btnDashboard"
         btnDashboard.Size = New Size(210, 63)
@@ -141,7 +141,7 @@ Partial Class InventoryPanel
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Font = New Font("Agency FB", 11F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label1.Font = New Font("Agency FB", 11.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         Label1.Location = New Point(123, 53)
         Label1.Name = "Label1"
         Label1.Size = New Size(124, 52)
@@ -161,7 +161,7 @@ Partial Class InventoryPanel
         ' lblNewJobs
         ' 
         lblNewJobs.AutoSize = True
-        lblNewJobs.Font = New Font("Bahnschrift Condensed", 24F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblNewJobs.Font = New Font("Bahnschrift Condensed", 24.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         lblNewJobs.Location = New Point(346, 28)
         lblNewJobs.Name = "lblNewJobs"
         lblNewJobs.Size = New Size(279, 58)
@@ -172,7 +172,7 @@ Partial Class InventoryPanel
         ' 
         btnNewItems.BackColor = Color.Khaki
         btnNewItems.FlatStyle = FlatStyle.Flat
-        btnNewItems.Font = New Font("Bahnschrift SemiBold", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnNewItems.Font = New Font("Bahnschrift SemiBold", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnNewItems.Location = New Point(993, 33)
         btnNewItems.Name = "btnNewItems"
         btnNewItems.Size = New Size(199, 53)
@@ -230,7 +230,7 @@ Partial Class InventoryPanel
         ' 
         ' InventoryPanel
         ' 
-        AutoScaleDimensions = New SizeF(10F, 25F)
+        AutoScaleDimensions = New SizeF(10.0F, 25.0F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.White
         ClientSize = New Size(1233, 864)

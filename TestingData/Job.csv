@@ -1,4 +1,4 @@
-JobID,CarID,Preliminary,PostMortem,Status,StartDate,EndDate
+JobID,CarID,Preliminary,PostMortem,JobStatus,StartDate,EndDate
 JOB0001,CAR092,Engine check light illuminated on dashboard,"Replaced oil, filter, and topped up fluids. Tested OK.",Completed,2026-02-08,2026-02-09
 JOB0002,CAR408,Coolant leak spotted under front bumper,Replaced front shock absorbers and balanced tires.,Completed,2026-02-27,2026-03-01
 JOB0003,CAR334,Brake squeaking noise when slowing down,Installed new NS60L battery and checked alternator.,Completed,2026-03-24,2026-03-25
