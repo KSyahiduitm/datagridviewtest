@@ -12,8 +12,8 @@ Public Class LoginForm
         Close()
     End Sub
 
-    Private Sub OK_Click_1(sender As Object, e As EventArgs) Handles OK.Click
-        StartDatabase()
+    Private Sub OK_Click_1(sender As Object, e As EventArgs)
+        StartDatabase
         Dim inputUsername = UsernameTextBox.Text
         Dim inputPassword = PasswordTextBox.Text
 
@@ -25,8 +25,8 @@ Public Class LoginForm
         If emp Is Nothing Then
             MessageBox.Show("Incorrect user or password", "Error", MessageBoxButtons.OK, MessageBoxIcon.Information)
         Else
-            Dashboard.Show()
-            Me.Close()
+            Dashboard.Show
+            Close
         End If
     End Sub
 
