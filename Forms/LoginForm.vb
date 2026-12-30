@@ -12,10 +12,6 @@ Public Class LoginForm
         Close()
     End Sub
 
-    Private Sub LoginForm_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-
-    End Sub
-
     Private Sub OK_Click_1(sender As Object, e As EventArgs) Handles OK.Click
         StartDatabase()
         Dim inputUsername = UsernameTextBox.Text

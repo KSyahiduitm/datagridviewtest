@@ -17,22 +17,60 @@ Module DatabaseManager
 
     Public Sub InsertData(ByVal entity As String, ByVal values As List(Of (column As String, value As String)))
         If values Is Nothing OrElse values.Count = 0 Then Exit Sub
+        If String.IsNullOrWhiteSpace(entity) Then Throw New ArgumentException("Entity name is required.", NameOf(entity))
 
-        ' 1. Build column list and parameter names: [Col1], [Col2] and @p0, @p1
-        Dim columns As String = String.Join(", ", values.Select(Function(v) $"[{v.column}]"))
+        For Each item In values
+            If String.IsNullOrWhiteSpace(item.column) Then
+                Throw New ArgumentException("Column name is required.", NameOf(values))
+            End If
+        Next
+
+        Dim safeEntity As String = $"[{entity.Replace("]", "]]")}]"
+        Dim columns As String = String.Join(", ", values.Select(Function(v) $"[{v.column.Replace("]", "]]")}]"))
         Dim paramNames As String = String.Join(", ", values.Select(Function(v, i) $"@p{i}"))
 
-        ' 2. Construct the SQL query (bracket the table name in case it's a reserved word)
-        Dim query As String = $"INSERT INTO [{entity}] ({columns}) VALUES ({paramNames})"
+        Dim query As String = $"INSERT INTO {safeEntity} ({columns}) VALUES ({paramNames})"
 
         Using conn As New SqlConnection(ConnStr)
             conn.Open()
             Using cmd As New SqlCommand(query, conn)
-                ' 3. Bind each value to its parameter
                 For i As Integer = 0 To values.Count - 1
-                    Dim val As Object = If(values(i).value Is Nothing, DBNull.Value, values(i).value)
-                    cmd.Parameters.AddWithValue($"@p{i}", val)
+                    Dim rawVal As Object = values(i).value
+                    Dim param As New SqlParameter($"@p{i}", If(rawVal Is Nothing, DBNull.Value, rawVal))
+                    cmd.Parameters.Add(param)
                 Next
+
+                cmd.ExecuteNonQuery()
+            End Using
+        End Using
+    End Sub
+
+    Public Sub UpdateData(ByVal entity As String, ByVal values As List(Of (column As String, value As String)), ByVal whereColumn As String, ByVal whereValue As String)
+        If values Is Nothing OrElse values.Count = 0 Then Exit Sub
+        If String.IsNullOrWhiteSpace(entity) Then Throw New ArgumentException("Entity name is required.", NameOf(entity))
+        If String.IsNullOrWhiteSpace(whereColumn) Then Throw New ArgumentException("WHERE column name is required.", NameOf(whereColumn))
+
+        For Each item In values
+            If String.IsNullOrWhiteSpace(item.column) Then
+                Throw New ArgumentException("Column name is required.", NameOf(values))
+            End If
+        Next
+
+        Dim safeEntity As String = $"[{entity.Replace("]", "]]")}]"
+        Dim setClauses As String = String.Join(", ", values.Select(Function(v, i) $"[{v.column.Replace("]", "]]")}] = @p{i}"))
+        Dim safeWhereCol As String = $"[{whereColumn.Replace("]", "]]")}]"
+
+        Dim query As String = $"UPDATE {safeEntity} SET {setClauses} WHERE {safeWhereCol} = @w0"
+
+        Using conn As New SqlConnection(ConnStr)
+            conn.Open()
+            Using cmd As New SqlCommand(query, conn)
+                For i As Integer = 0 To values.Count - 1
+                    Dim rawVal As Object = values(i).value
+                    cmd.Parameters.Add(New SqlParameter($"@p{i}", If(rawVal Is Nothing, DBNull.Value, rawVal)))
+                Next
+
+                cmd.Parameters.Add(New SqlParameter("@w0", If(whereValue Is Nothing, DBNull.Value, whereValue)))
 
                 cmd.ExecuteNonQuery()
             End Using
@@ -130,7 +168,7 @@ Module DatabaseManager
         End Using
     End Sub
 
-    ' get singular column
+    ' get singular column, and the rows of values
     Public Function GetVectorColumn(column As String, entity As String, condition As String) As List(Of String)
         Dim query As String = $"SELECT {column} FROM {entity} WHERE {condition};"
         Dim columnValues As New List(Of String)()
@@ -141,7 +179,6 @@ Module DatabaseManager
 
                 Using reader As SqlDataReader = cmd.ExecuteReader()
                     While reader.Read()
-                        ' Index 0 refers to the first (and only) column in your SELECT query
                         If Not reader.IsDBNull(0) Then
                             columnValues.Add(reader.GetString(0))
                         End If
@@ -153,6 +190,7 @@ Module DatabaseManager
         Return columnValues
     End Function
 
+    ' this will return one value, use this for dashboard elements
     Public Function GetAggregateData(entity As String, aggregateFunction As String, columnName As String, conditions As String) As Object
         Using conn As New SqlConnection(ConnStr)
             conn.Open()
@@ -161,6 +199,65 @@ Module DatabaseManager
                 Return cmd.ExecuteScalar().ToString()
             End Using
         End Using
+    End Function
+
+    Public Function GetSingularRowData(entity As String, columnName As String(), Optional conditions As String = "1=1") As List(Of (column As String, value As String))
+        Dim retValue As New List(Of (column As String, value As String))()
+
+        If columnName Is Nothing OrElse columnName.Length = 0 Then Return retValue
+
+        Dim columns As String = String.Join(", ", columnName.Select(Function(v) $"[{v}]"))
+        Dim whereClause As String = If(String.IsNullOrWhiteSpace(conditions), "", $" WHERE {conditions}")
+        Dim query As String = $"SELECT TOP 1 {columns} FROM [{entity}]{whereClause};"
+
+        Using conn As New SqlConnection(ConnStr)
+            conn.Open()
+            Using cmd As New SqlCommand(query, conn)
+                Using reader As SqlDataReader = cmd.ExecuteReader()
+                    ' 3. Read the first matching row
+                    If reader.Read() Then
+                        For Each col As String In columnName
+                            Dim rawVal As Object = reader(col)
+                            Dim strVal As String = If(IsDBNull(rawVal), String.Empty, rawVal.ToString())
+                            retValue.Add((col, strVal))
+                        Next
+                        Return retValue
+                    End If
+                End Using
+            End Using
+        End Using
+
+        Return Nothing
+    End Function
+
+    Public Function GetRowData(entity As String, columnName As String(), Optional conditions As String = "1=1") As List(Of (row As Integer, value As List(Of (column As String, value As String))))
+        Dim retValue As New List(Of (row As Integer, value As List(Of (column As String, value As String))))
+        If columnName Is Nothing OrElse columnName.Length = 0 Then Return retValue
+        Dim columns As String = String.Join(", ", columnName.Select(Function(v) $"[{v}]"))
+        Dim whereClause As String = If(String.IsNullOrWhiteSpace(conditions), "", $" WHERE {conditions}")
+        Dim query As String = $"SELECT {columns} FROM [{entity}]{whereClause};"
+        Dim i As Integer = 1
+        Using conn As New SqlConnection(ConnStr)
+            conn.Open()
+            Using cmd As New SqlCommand(query, conn)
+                Using reader As SqlDataReader = cmd.ExecuteReader()
+                    While reader.Read()
+                        Dim rowValue As New List(Of (column As String, value As String))()
+
+                        For Each col As String In columnName
+                            Dim rawVal As Object = reader(col)
+                            Dim strVal As String = If(IsDBNull(rawVal), String.Empty, rawVal.ToString())
+                            rowValue.Add((col, strVal))
+                        Next
+
+                        retValue.Add((i, rowValue))
+                        i += 1
+                    End While
+                End Using
+            End Using
+        End Using
+
+        Return retValue
     End Function
 
     Public Function ValidateUser(username As String, plaintextPassword As String) As Employee

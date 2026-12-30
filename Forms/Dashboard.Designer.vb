@@ -1,9 +1,9 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class Dashboard
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
-    <System.Diagnostics.DebuggerNonUserCode()> _
+    <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -20,7 +20,7 @@ Partial Class Dashboard
     'NOTE: The following procedure is required by the Windows Form Designer
     'It can be modified using the Windows Form Designer.  
     'Do not modify it using the code editor.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Dashboard))
         TableLayoutPanel1 = New TableLayoutPanel()
@@ -33,7 +33,7 @@ Partial Class Dashboard
         FlowLayoutPanel3 = New FlowLayoutPanel()
         Panel5 = New Panel()
         Panel2 = New Panel()
-        lblTodayJobs = New Label()
+        lblMonthJob = New Label()
         Label2 = New Label()
         Panel9 = New Panel()
         Panel8 = New Panel()
@@ -94,7 +94,7 @@ Partial Class Dashboard
         TableLayoutPanel1.Margin = New Padding(4, 5, 4, 5)
         TableLayoutPanel1.Name = "TableLayoutPanel1"
         TableLayoutPanel1.RowCount = 1
-        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Percent, 50F))
+        TableLayoutPanel1.RowStyles.Add(New RowStyle(SizeType.Percent, 50.0F))
         TableLayoutPanel1.Size = New Size(1480, 1132)
         TableLayoutPanel1.TabIndex = 8
         ' 
@@ -111,7 +111,7 @@ Partial Class Dashboard
         ' TableLayoutPanel3
         ' 
         TableLayoutPanel3.ColumnCount = 1
-        TableLayoutPanel3.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 100F))
+        TableLayoutPanel3.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 100.0F))
         TableLayoutPanel3.Controls.Add(FlowLayoutPanel2, 0, 0)
         TableLayoutPanel3.Controls.Add(FlowLayoutPanel3, 0, 1)
         TableLayoutPanel3.Controls.Add(FlowLayoutPanel4, 0, 3)
@@ -143,8 +143,9 @@ Partial Class Dashboard
         ' lblDashboard
         ' 
         lblDashboard.AutoSize = True
-        lblDashboard.Font = New Font("Bahnschrift Condensed", 24F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblDashboard.Location = New Point(3, 0)
+        lblDashboard.Font = New Font("Bahnschrift Condensed", 24.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblDashboard.Location = New Point(2, 0)
+        lblDashboard.Margin = New Padding(2, 0, 2, 0)
         lblDashboard.Name = "lblDashboard"
         lblDashboard.Size = New Size(194, 58)
         lblDashboard.TabIndex = 10
@@ -162,8 +163,9 @@ Partial Class Dashboard
         ' 
         btnNewJob.BackColor = Color.Khaki
         btnNewJob.FlatStyle = FlatStyle.Flat
-        btnNewJob.Font = New Font("Bahnschrift SemiBold", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnNewJob.Location = New Point(904, 3)
+        btnNewJob.Font = New Font("Bahnschrift SemiBold", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnNewJob.Location = New Point(627, 2)
+        btnNewJob.Margin = New Padding(2)
         btnNewJob.Name = "btnNewJob"
         btnNewJob.Size = New Size(199, 53)
         btnNewJob.TabIndex = 11
@@ -196,7 +198,7 @@ Partial Class Dashboard
         ' Panel2
         ' 
         Panel2.BorderStyle = BorderStyle.FixedSingle
-        Panel2.Controls.Add(lblTodayJobs)
+        Panel2.Controls.Add(lblMonthJob)
         Panel2.Controls.Add(Label2)
         Panel2.Controls.Add(Panel9)
         Panel2.Location = New Point(57, 3)
@@ -204,24 +206,26 @@ Partial Class Dashboard
         Panel2.Size = New Size(251, 139)
         Panel2.TabIndex = 10
         ' 
-        ' lblTodayJobs
+        ' lblMonthJob
         ' 
-        lblTodayJobs.Font = New Font("Bahnschrift Condensed", 28F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        lblTodayJobs.Font = New Font("Bahnschrift Condensed", 28.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         lblTodayJobs.ImageAlign = ContentAlignment.MiddleLeft
-        lblTodayJobs.Location = New Point(14, 42)
+        lblTodayJobs.Location = New Point(10, 25)
+        lblTodayJobs.Margin = New Padding(2, 0, 2, 0)
         lblTodayJobs.Name = "lblTodayJobs"
-        lblTodayJobs.Size = New Size(66, 78)
+        lblTodayJobs.Size = New Size(46, 47)
         lblTodayJobs.TabIndex = 1
         lblTodayJobs.Text = "-"
         ' 
         ' Label2
         ' 
-        Label2.Font = New Font("SimSun", 9F)
-        Label2.Location = New Point(14, 13)
+        Label2.Font = New Font("SimSun", 9.0F)
+        Label2.Location = New Point(10, 8)
+        Label2.Margin = New Padding(2, 0, 2, 0)
         Label2.Name = "Label2"
-        Label2.Size = New Size(109, 27)
+        Label2.Size = New Size(76, 16)
         Label2.TabIndex = 0
-        Label2.Text = "Today Jobs"
+        Label2.Text = "Jobs This Month"
         ' 
         ' Panel9
         ' 
@@ -260,7 +264,7 @@ Partial Class Dashboard
         ' 
         ' lblInProgress
         ' 
-        lblInProgress.Font = New Font("Bahnschrift Condensed", 28F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        lblInProgress.Font = New Font("Bahnschrift Condensed", 28.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         lblInProgress.ImageAlign = ContentAlignment.MiddleLeft
         lblInProgress.Location = New Point(21, 40)
         lblInProgress.Name = "lblInProgress"
@@ -271,8 +275,9 @@ Partial Class Dashboard
         ' 
         ' Label3
         ' 
-        Label3.Font = New Font("SimSun", 9F)
-        Label3.Location = New Point(21, 13)
+        Label3.Font = New Font("SimSun", 9.0F)
+        Label3.Location = New Point(15, 8)
+        Label3.Margin = New Padding(2, 0, 2, 0)
         Label3.Name = "Label3"
         Label3.Size = New Size(109, 27)
         Label3.TabIndex = 1
@@ -298,7 +303,7 @@ Partial Class Dashboard
         ' 
         ' lblDone
         ' 
-        lblDone.Font = New Font("Bahnschrift Condensed", 28F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        lblDone.Font = New Font("Bahnschrift Condensed", 28.0F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         lblDone.ImageAlign = ContentAlignment.MiddleLeft
         lblDone.Location = New Point(19, 40)
         lblDone.Name = "lblDone"
@@ -309,8 +314,9 @@ Partial Class Dashboard
         ' 
         ' Label4
         ' 
-        Label4.Font = New Font("SimSun", 9F)
-        Label4.Location = New Point(19, 13)
+        Label4.Font = New Font("SimSun", 9.0F)
+        Label4.Location = New Point(13, 8)
+        Label4.Margin = New Padding(2, 0, 2, 0)
         Label4.Name = "Label4"
         Label4.Size = New Size(109, 27)
         Label4.TabIndex = 2
@@ -396,8 +402,9 @@ Partial Class Dashboard
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Font = New Font("Bahnschrift Condensed", 16F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label5.Location = New Point(57, 0)
+        Label5.Font = New Font("Bahnschrift Condensed", 16.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label5.Location = New Point(40, 0)
+        Label5.Margin = New Padding(2, 0, 2, 0)
         Label5.Name = "Label5"
         Label5.Size = New Size(115, 39)
         Label5.TabIndex = 7
@@ -416,8 +423,8 @@ Partial Class Dashboard
         ' TableLayoutPanel2
         ' 
         TableLayoutPanel2.ColumnCount = 1
-        TableLayoutPanel2.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 100F))
-        TableLayoutPanel2.ColumnStyles.Add(New ColumnStyle(SizeType.Absolute, 29F))
+        TableLayoutPanel2.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 100.0F))
+        TableLayoutPanel2.ColumnStyles.Add(New ColumnStyle(SizeType.Absolute, 20.0F))
         TableLayoutPanel2.Controls.Add(btnLogout, 0, 6)
         TableLayoutPanel2.Controls.Add(btnWorkTracker, 0, 5)
         TableLayoutPanel2.Controls.Add(btnFinanceReport, 0, 4)
@@ -444,8 +451,9 @@ Partial Class Dashboard
         ' 
         btnLogout.BackColor = Color.Transparent
         btnLogout.FlatStyle = FlatStyle.Flat
-        btnLogout.Font = New Font("Agency FB", 12F)
-        btnLogout.Location = New Point(3, 853)
+        btnLogout.Font = New Font("Agency FB", 12.0F)
+        btnLogout.Location = New Point(2, 576)
+        btnLogout.Margin = New Padding(2)
         btnLogout.Name = "btnLogout"
         btnLogout.Size = New Size(84, 48)
         btnLogout.TabIndex = 8
@@ -457,8 +465,9 @@ Partial Class Dashboard
         ' 
         btnWorkTracker.BackColor = Color.Transparent
         btnWorkTracker.FlatStyle = FlatStyle.Flat
-        btnWorkTracker.Font = New Font("Agency FB", 12F)
-        btnWorkTracker.Location = New Point(3, 565)
+        btnWorkTracker.Font = New Font("Agency FB", 12.0F)
+        btnWorkTracker.Location = New Point(2, 382)
+        btnWorkTracker.Margin = New Padding(2)
         btnWorkTracker.Name = "btnWorkTracker"
         btnWorkTracker.Size = New Size(210, 63)
         btnWorkTracker.TabIndex = 7
@@ -470,8 +479,9 @@ Partial Class Dashboard
         ' 
         btnFinanceReport.BackColor = Color.Transparent
         btnFinanceReport.FlatStyle = FlatStyle.Flat
-        btnFinanceReport.Font = New Font("Agency FB", 12F)
-        btnFinanceReport.Location = New Point(3, 481)
+        btnFinanceReport.Font = New Font("Agency FB", 12.0F)
+        btnFinanceReport.Location = New Point(2, 325)
+        btnFinanceReport.Margin = New Padding(2)
         btnFinanceReport.Name = "btnFinanceReport"
         btnFinanceReport.Size = New Size(210, 63)
         btnFinanceReport.TabIndex = 6
@@ -483,8 +493,9 @@ Partial Class Dashboard
         ' 
         btnStock.BackColor = Color.Transparent
         btnStock.FlatStyle = FlatStyle.Flat
-        btnStock.Font = New Font("Agency FB", 12F)
-        btnStock.Location = New Point(3, 400)
+        btnStock.Font = New Font("Agency FB", 12.0F)
+        btnStock.Location = New Point(2, 270)
+        btnStock.Margin = New Padding(2)
         btnStock.Name = "btnStock"
         btnStock.Size = New Size(210, 63)
         btnStock.TabIndex = 5
@@ -496,8 +507,9 @@ Partial Class Dashboard
         ' 
         btnJob.BackColor = Color.Transparent
         btnJob.FlatStyle = FlatStyle.Flat
-        btnJob.Font = New Font("Agency FB", 12F)
-        btnJob.Location = New Point(3, 323)
+        btnJob.Font = New Font("Agency FB", 12.0F)
+        btnJob.Location = New Point(2, 218)
+        btnJob.Margin = New Padding(2)
         btnJob.Name = "btnJob"
         btnJob.Size = New Size(210, 63)
         btnJob.TabIndex = 4
@@ -509,8 +521,9 @@ Partial Class Dashboard
         ' 
         btnDashboard.BackColor = Color.Khaki
         btnDashboard.FlatStyle = FlatStyle.Flat
-        btnDashboard.Font = New Font("Agency FB", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnDashboard.Location = New Point(3, 243)
+        btnDashboard.Font = New Font("Agency FB", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnDashboard.Location = New Point(2, 164)
+        btnDashboard.Margin = New Padding(2)
         btnDashboard.Name = "btnDashboard"
         btnDashboard.Size = New Size(210, 63)
         btnDashboard.TabIndex = 3
@@ -541,8 +554,9 @@ Partial Class Dashboard
         ' 
         ' Label1
         ' 
-        Label1.Font = New Font("Agency FB", 11F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label1.Location = New Point(89, 0)
+        Label1.Font = New Font("Agency FB", 17.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Label1.Location = New Point(92, 0)
+        Label1.Margin = New Padding(2, 0, 2, 0)
         Label1.Name = "Label1"
         Label1.Size = New Size(189, 87)
         Label1.TabIndex = 5
@@ -550,7 +564,7 @@ Partial Class Dashboard
         ' 
         ' Dashboard
         ' 
-        AutoScaleDimensions = New SizeF(10F, 25F)
+        AutoScaleDimensions = New SizeF(7.0F, 15.0F)
         AutoScaleMode = AutoScaleMode.Font
         AutoSize = True
         BackColor = Color.White
@@ -601,7 +615,7 @@ Partial Class Dashboard
     Friend WithEvents lblDashboard As Label
     Friend WithEvents FlowLayoutPanel3 As FlowLayoutPanel
     Friend WithEvents Panel2 As Panel
-    Friend WithEvents lblTodayJobs As Label
+    Friend WithEvents lblMonthJob As Label
     Friend WithEvents Label2 As Label
     Friend WithEvents Panel5 As Panel
     Friend WithEvents Panel3 As Panel

@@ -27,6 +27,12 @@ Public Class Dashboard
         Next
 
         dgvNewJobs.ClearSelection()
+
+        lblMonthJob.Text = DatabaseManager.GetAggregateData("Job", "COUNT", "JobID", DashboardQueryTemplate.ThisMonth("StartDate"))
+        lblInProgress.Text = DatabaseManager.GetAggregateData("Job", "COUNT", "JobID", DashboardQueryTemplate.ThisMonth("StartDate") & " AND Status = 'In-Progress'")
+        lblDone.Text = DatabaseManager.GetAggregateData("Job", "COUNT", "JobID", DashboardQueryTemplate.ThisMonth("StartDate") & " AND Status = 'Completed'")
+
+
     End Sub
 
     ' Navigasi Sidebar
