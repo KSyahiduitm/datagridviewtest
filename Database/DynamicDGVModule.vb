@@ -51,8 +51,6 @@ Module DynamicDGVModule
             ApplyAllowedColumns(dgv, config.AllowedHeaders)
         End If
 
-        dgv.AutoResizeColumns()
-
         ' Populate search ComboBox
         cbxParameter.Items.Clear()
 

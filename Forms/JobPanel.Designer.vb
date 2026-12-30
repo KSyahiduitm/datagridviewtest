@@ -40,6 +40,7 @@ Partial Class JobPanel
         colWorkToDo = New DataGridViewTextBoxColumn()
         colStatus = New DataGridViewTextBoxColumn()
         txtSearch = New TextBox()
+        btnEditJob = New Button()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         Panel1.SuspendLayout()
         CType(dgvJobs, ComponentModel.ISupportInitialize).BeginInit()
@@ -249,12 +250,27 @@ Partial Class JobPanel
         txtSearch.Size = New Size(246, 23)
         txtSearch.TabIndex = 12
         ' 
+        ' btnEditJob
+        ' 
+        btnEditJob.BackColor = Color.Khaki
+        btnEditJob.FlatStyle = FlatStyle.Flat
+        btnEditJob.Font = New Font("Bahnschrift SemiBold", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnEditJob.Location = New Point(524, 19)
+        btnEditJob.Margin = New Padding(2)
+        btnEditJob.Name = "btnEditJob"
+        btnEditJob.Size = New Size(139, 32)
+        btnEditJob.TabIndex = 13
+        btnEditJob.Text = "Edit Jobs"
+        btnEditJob.UseMnemonic = False
+        btnEditJob.UseVisualStyleBackColor = False
+        ' 
         ' JobPanel
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.White
         ClientSize = New Size(828, 427)
+        Controls.Add(btnEditJob)
         Controls.Add(txtSearch)
         Controls.Add(dgvJobs)
         Controls.Add(btnNewJob)
@@ -289,4 +305,5 @@ Partial Class JobPanel
     Friend WithEvents colWorkToDo As DataGridViewTextBoxColumn
     Friend WithEvents colStatus As DataGridViewTextBoxColumn
     Friend WithEvents btnLogout As Button
+    Friend WithEvents btnEditJob As Button
 End Class

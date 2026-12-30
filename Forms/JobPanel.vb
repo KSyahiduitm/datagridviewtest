@@ -11,57 +11,28 @@ Public Class JobPanel
         dgvJobs.ColumnHeadersHeight = 40
         dgvJobs.RowTemplate.Height = 38
 
-        ' Add sample rows
-        dgvJobs.Rows.Add("JB-0123", "Customer Name", "Regular Servicing", "In Progress")
-        dgvJobs.Rows.Add("JB-0122", "Customer Name", "Change Brakes", "Waiting For The Part")
-        dgvJobs.Rows.Add("JB-0121", "Customer Name", "Change Oil", "Done")
-        dgvJobs.Rows.Add("JB-0120", "Customer Name", "Repair Engine", "Late")
-
 #If DEBUG Then
         DatabaseManager.StartDatabase()
 #End If
-        'searchable columns
-        '("Folio", "Folio"),
-        '("EntryDate", "Date"),
-        '("Particular", "Particular"),
-        '("Amount", "Amount")
         _searchConfig = New SearchConfig With {
             .TableName = "Job",
             .DefaultPlaceholder = txtSearch.PlaceholderText,
             .AllowedHeaders = New List(Of (Id As String, Name As String)) From {
                 ("JobID", "Job No"),
-                ("Date", "StartDate"),
-                ("Status", "Status")
+                ("StartDate", "StartDate"),
+                ("JobStatus", "Status")
             },
-            .SearchableColumns = New List(Of (Id As String, Name As String)) From {},
+            .SearchableColumns = New List(Of (Id As String, Name As String)) From {
+                ("JobID", "Job No"),
+                ("StartDate", "StartDate"),
+                ("JobStatus", "Status")
+            },
             .DateColumns = New HashSet(Of String)(StringComparer.OrdinalIgnoreCase) From {},
-            .BaseWhereCondition = DashboardQueryTemplate.ThisMonth("StartDate") & " OR EndDate = Null"
+            .BaseWhereCondition = "1=1"
         }
         DynamicDGVModule.InitializeSearch(_searchConfig, dgvJobs, New ComboBox(), New TextBox())
         dgvJobs.DefaultCellStyle.WrapMode = DataGridViewTriState.True
         dgvJobs.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells
-        Dim entities As New List(Of String) From {"Job", "Car", "Customer"}
-
-        Dim joins As New List(Of (fromKey As String, toKey As String)) From {
-    ("CarID", "CarID"),
-    ("OwnerID", "CustomerID")
-}
-
-        Dim targetCols As String() = {"CustomerName"}
-
-        Dim rawData = DatabaseManager.GetChainedRow(entities, joins, "JobID", dgvJobs.Rows(0).Cells("JobID").Value.ToString(), targetCols)
-
-        Dim data = rawData.ToDictionary(
-    Function(x) x.column,
-    Function(x) x.value,
-    StringComparer.OrdinalIgnoreCase
-)
-
-        'If data.Count > 0 Then
-        '    txtCustomerName.Text = data("CustomerName")
-        'End If
-        'data("CustomerName")
-
 
         ApplyStatusColors()
         dgvJobs.ClearSelection()
@@ -69,16 +40,16 @@ Public Class JobPanel
 
     Private Sub ApplyStatusColors()
         For Each row As DataGridViewRow In dgvJobs.Rows
-            Dim status As String = If(row.Cells("colStatus").Value?.ToString(), "")
-            Dim cell = row.Cells("colStatus").Style
+            Dim status As String = If(row.Cells("JobStatus").Value?.ToString(), "")
+            Dim cell = row.Cells("JobStatus").Style
 
-            If status = "In Progress" Then
+            If status = "In-Progress" Then
                 cell.BackColor = Color.FromArgb(255, 226, 122) ' Yellow
                 cell.ForeColor = Color.Black
             ElseIf status = "Waiting For The Part" Then
                 cell.BackColor = Color.FromArgb(217, 217, 217) ' Light Gray
                 cell.ForeColor = Color.Black
-            ElseIf status = "Done" Then
+            ElseIf status = "Completed" Then
                 cell.BackColor = Color.White
                 cell.ForeColor = Color.Black
             ElseIf status = "Late" Then
@@ -91,13 +62,13 @@ Public Class JobPanel
     Private Sub txtSearch_TextChanged(sender As Object, e As EventArgs) Handles txtSearch.TextChanged
         Dim keyword As String = txtSearch.Text.Trim().ToLower()
 
-        For Each row As DataGridViewRow In dgvJobs.Rows
-            Dim noJob As String = If(row.Cells("colNoJob").Value?.ToString().ToLower(), "")
-            Dim customer As String = If(row.Cells("colCustomer").Value?.ToString().ToLower(), "")
-            Dim work As String = If(row.Cells("colWorkToDo").Value?.ToString().ToLower(), "")
+        'For Each row As DataGridViewRow In dgvJobs.Rows
+        '    Dim noJob As String = If(row.Cells("colNoJob").Value?.ToString().ToLower(), "")
+        '    Dim customer As String = If(row.Cells("colCustomer").Value?.ToString().ToLower(), "")
+        '    Dim work As String = If(row.Cells("colWorkToDo").Value?.ToString().ToLower(), "")
 
-            row.Visible = noJob.Contains(keyword) OrElse customer.Contains(keyword) OrElse work.Contains(keyword)
-        Next
+        '    row.Visible = noJob.Contains(keyword) OrElse customer.Contains(keyword) OrElse work.Contains(keyword)
+        'Next
     End Sub
 
     ' Navigasi Sidebar

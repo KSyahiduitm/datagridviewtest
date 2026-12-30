@@ -62,10 +62,31 @@ Module DatabaseManager
         Return result
     End Function
     Public Sub StartDatabase()
+        Dim sourceDirectory As String = Path.Combine(Application.StartupPath, "Database")
+        Dim sourceMdfPath As String = Path.Combine(sourceDirectory, "WorkshopDatabase.mdf")
+        Dim sourceLogPath As String = Path.Combine(sourceDirectory, "WorkshopDatabase_log.ldf")
+        Dim persistentDirectory As String = Path.Combine(
+            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+            "MultipageTest",
+            "Database")
+        Dim persistentMdfPath As String = Path.Combine(persistentDirectory, "WorkshopDatabase.mdf")
+
+        Directory.CreateDirectory(persistentDirectory)
+
+        If Not File.Exists(persistentMdfPath) Then
+            If Not File.Exists(sourceMdfPath) Then
+                Throw New FileNotFoundException("The starter WorkshopDatabase.mdf file was not found.", sourceMdfPath)
+            End If
+
+            If File.Exists(sourceLogPath) Then
+                File.Copy(sourceLogPath, Path.Combine(persistentDirectory, "WorkshopDatabase_log.ldf"), True)
+            End If
+            File.Copy(sourceMdfPath, persistentMdfPath, False)
+        End If
+
         Dim builder As New SqlConnectionStringBuilder()
-        Dim dbPath As String = System.IO.Path.Combine(Application.StartupPath, "Database\WorkshopDatabase.mdf")
         builder.DataSource = "(LocalDB)\MSSQLLocalDB"
-        builder.AttachDBFilename = dbPath
+        builder.AttachDBFilename = persistentMdfPath
         builder.IntegratedSecurity = True
 
         ConnStr = builder.ConnectionString
@@ -96,7 +117,7 @@ Module DatabaseManager
                     cmd.Parameters.Add(param)
                 Next
 
-                cmd.ExecuteNonQuery()
+                If cmd.ExecuteNonQuery() <> 1 Then Throw New InvalidOperationException($"Insert into {entity} did not write exactly one row.")
             End Using
         End Using
     End Sub
@@ -128,10 +149,66 @@ Module DatabaseManager
 
                 cmd.Parameters.Add(New SqlParameter("@w0", If(whereValue Is Nothing, DBNull.Value, whereValue)))
 
-                cmd.ExecuteNonQuery()
+                If cmd.ExecuteNonQuery() <> 1 Then Throw New InvalidOperationException($"Update of {entity} did not affect exactly one row.")
             End Using
         End Using
     End Sub
+
+    Public Sub SaveStaff(employeeValues As List(Of (column As String, value As String)), compensationValues As List(Of (column As String, value As String)), authValues As List(Of (column As String, value As String)), employeeId As String, isEditMode As Boolean)
+        If employeeValues Is Nothing OrElse employeeValues.Count = 0 Then Throw New ArgumentException("Employee values are required.", NameOf(employeeValues))
+        If compensationValues Is Nothing OrElse compensationValues.Count = 0 Then Throw New ArgumentException("Compensation values are required.", NameOf(compensationValues))
+        If String.IsNullOrWhiteSpace(employeeId) Then Throw New ArgumentException("Employee ID is required.", NameOf(employeeId))
+        If Not isEditMode AndAlso (authValues Is Nothing OrElse authValues.Count = 0) Then Throw New ArgumentException("Authentication values are required for new staff.", NameOf(authValues))
+
+        Using conn As New SqlConnection(ConnStr)
+            conn.Open()
+            Using transaction As SqlTransaction = conn.BeginTransaction()
+                If isEditMode Then
+                    ExecuteStaffUpdate(conn, transaction, "Employee", employeeValues, employeeId)
+                    ExecuteStaffUpdate(conn, transaction, "EmployeeCompensation", compensationValues, employeeId)
+                Else
+                    ExecuteStaffInsert(conn, transaction, "Employee", employeeValues)
+                    ExecuteStaffInsert(conn, transaction, "EmployeeCompensation", compensationValues)
+                    ExecuteStaffInsert(conn, transaction, "EmployeeAuth", authValues)
+                End If
+                transaction.Commit()
+            End Using
+        End Using
+    End Sub
+
+    Private Sub ExecuteStaffInsert(conn As SqlConnection, transaction As SqlTransaction, tableName As String, values As List(Of (column As String, value As String)))
+        Dim columnList As String = String.Join(", ", values.Select(Function(item) QuoteIdentifier(item.column)))
+        Dim parameterList As String = String.Join(", ", values.Select(Function(item, index) $"@p{index}"))
+        Dim query As String = $"INSERT INTO {QuoteIdentifier(tableName)} ({columnList}) VALUES ({parameterList})"
+
+        Using cmd As New SqlCommand(query, conn, transaction)
+            AddStaffParameters(cmd, values)
+            If cmd.ExecuteNonQuery() <> 1 Then Throw New InvalidOperationException($"Insert into {tableName} did not write exactly one row.")
+        End Using
+    End Sub
+
+    Private Sub ExecuteStaffUpdate(conn As SqlConnection, transaction As SqlTransaction, tableName As String, values As List(Of (column As String, value As String)), employeeId As String)
+        Dim setClauses As String = String.Join(", ", values.Select(Function(item, index) $"{QuoteIdentifier(item.column)} = @p{index}"))
+        Dim query As String = $"UPDATE {QuoteIdentifier(tableName)} SET {setClauses} WHERE {QuoteIdentifier("EmployeeID")} = @employeeId"
+
+        Using cmd As New SqlCommand(query, conn, transaction)
+            AddStaffParameters(cmd, values)
+            cmd.Parameters.AddWithValue("@employeeId", employeeId)
+            If cmd.ExecuteNonQuery() <> 1 Then Throw New InvalidOperationException($"Update of {tableName} for employee {employeeId} did not affect exactly one row.")
+        End Using
+    End Sub
+
+    Private Sub AddStaffParameters(cmd As SqlCommand, values As List(Of (column As String, value As String)))
+        For index As Integer = 0 To values.Count - 1
+            Dim value As Object = values(index).value
+            cmd.Parameters.Add(New SqlParameter($"@p{index}", If(value Is Nothing, DBNull.Value, value)))
+        Next
+    End Sub
+
+    Private Function QuoteIdentifier(identifier As String) As String
+        If String.IsNullOrWhiteSpace(identifier) Then Throw New ArgumentException("Database identifier is required.", NameOf(identifier))
+        Return $"[{identifier.Replace("]", "]]")}]"
+    End Function
 
     Public Function GenerateNextPK(tableName As String, pkColumn As String, prefix As String, Optional padLength As Integer = 4) As String
         ' Extracts the numeric part after the prefix, gets the max, and adds 1
