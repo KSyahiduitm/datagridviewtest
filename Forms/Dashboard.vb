@@ -1,6 +1,22 @@
 ﻿Imports System.Windows.Forms.VisualStyles.VisualStyleElement
+Imports Microsoft.Data.SqlClient
 
 Public Class Dashboard
+    Private Sub MainForm_FormClosing(sender As Object, e As FormClosingEventArgs) Handles MyBase.FormClosing
+#If DEBUG Then
+        ' 1. Release LocalDB file locks cleanly before copying
+        SqlConnection.ClearAllPools()
+
+        ' 2. Copy runtime DB back to the project's Database folder
+        Dim runtimeDir As String = IO.Path.Combine(Application.StartupPath, "Database")
+        Dim projectDir As String = IO.Path.GetFullPath(IO.Path.Combine(Application.StartupPath, "..\..\..\Database"))
+
+        If IO.Directory.Exists(projectDir) Then
+            IO.File.Copy(IO.Path.Combine(runtimeDir, "WorkshopDatabase.mdf"), IO.Path.Combine(projectDir, "WorkshopDatabase.mdf"), True)
+            IO.File.Copy(IO.Path.Combine(runtimeDir, "WorkshopDatabase_log.ldf"), IO.Path.Combine(projectDir, "WorkshopDatabase_log.ldf"), True)
+        End If
+#End If
+    End Sub
     Private Sub Dashboard_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         ' Style the table header
         dgvNewJobs.EnableHeadersVisualStyles = False
@@ -8,11 +24,6 @@ Public Class Dashboard
         dgvNewJobs.ColumnHeadersDefaultCellStyle.Font = New Font("Segoe UI", 10, FontStyle.Bold)
         dgvNewJobs.ColumnHeadersHeight = 40
         dgvNewJobs.RowTemplate.Height = 38
-
-        ' Add sample rows
-        dgvNewJobs.Rows.Add("JB-0123", "Customer Name", "In Progress")
-        dgvNewJobs.Rows.Add("JB-0122", "Customer Name", "Waiting For The Part")
-        dgvNewJobs.Rows.Add("JB-0121", "Customer Name", "Done")
 
         ' Color-code the Status column
         For Each row As DataGridViewRow In dgvNewJobs.Rows
@@ -31,6 +42,7 @@ Public Class Dashboard
         lblMonthJob.Text = DatabaseManager.GetAggregateData("Job", "COUNT", "JobID", DashboardQueryTemplate.ThisMonth("StartDate"))
         lblInProgress.Text = DatabaseManager.GetAggregateData("Job", "COUNT", "JobID", DashboardQueryTemplate.ThisMonth("StartDate") & " AND Status = 'In-Progress'")
         lblDone.Text = DatabaseManager.GetAggregateData("Job", "COUNT", "JobID", DashboardQueryTemplate.ThisMonth("StartDate") & " AND Status = 'Completed'")
+
 
 
     End Sub

@@ -18,7 +18,6 @@ Module DebugDataLoader
         label.Text = label.Text & $"Path : {csvPath}" & Environment.NewLine
         label.Text = label.Text & $"Table : {tableName}" & Environment.NewLine
 
-
         Using parser As New TextFieldParser(csvPath)
             parser.TextFieldType = FieldType.Delimited
             parser.SetDelimiters(",")
@@ -44,7 +43,12 @@ Module DebugDataLoader
                         cmd.Parameters.AddWithValue($"@p{i}", If(String.IsNullOrEmpty(val), DBNull.Value, CObj(val)))
                     Next
                     Try
-                        Dim bruh As Integer = cmd.ExecuteNonQuery()
+                        Dim rows As Integer = cmd.ExecuteNonQuery()
+
+                        Using pathCmd As New SqlCommand("SELECT physical_name FROM sys.database_files", conn)
+                            Dim actualMdfPath As String = pathCmd.ExecuteScalar()?.ToString()
+                            'MessageBox.Show($"Rows affected: {rows}" & vbCrLf & "Actual MDF path:" & vbCrLf & actualMdfPath)
+                        End Using
                     Catch ex As Exception
                         My.Application.Log.WriteEntry(Environment.NewLine & $"Entity [{tableName}] " & Environment.NewLine & $"Columns: ({colList})" & Environment.NewLine & $"VALUES ({values}", TraceEventType.Information, 1)
                         My.Application.Log.WriteException(ex)

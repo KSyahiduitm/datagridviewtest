@@ -1,4 +1,7 @@
-﻿Public Class JobPanel
+﻿Imports MultipageTest.DynamicDGVModule
+
+Public Class JobPanel
+    Dim _searchConfig As SearchConfig
     Private Sub JobPanel_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
         ' Style the table header
@@ -13,6 +16,52 @@
         dgvJobs.Rows.Add("JB-0122", "Customer Name", "Change Brakes", "Waiting For The Part")
         dgvJobs.Rows.Add("JB-0121", "Customer Name", "Change Oil", "Done")
         dgvJobs.Rows.Add("JB-0120", "Customer Name", "Repair Engine", "Late")
+
+#If DEBUG Then
+        DatabaseManager.StartDatabase()
+#End If
+        'searchable columns
+        '("Folio", "Folio"),
+        '("EntryDate", "Date"),
+        '("Particular", "Particular"),
+        '("Amount", "Amount")
+        _searchConfig = New SearchConfig With {
+            .TableName = "Job",
+            .DefaultPlaceholder = txtSearch.PlaceholderText,
+            .AllowedHeaders = New List(Of (Id As String, Name As String)) From {
+                ("JobID", "Job No"),
+                ("Date", "StartDate"),
+                ("Status", "Status")
+            },
+            .SearchableColumns = New List(Of (Id As String, Name As String)) From {},
+            .DateColumns = New HashSet(Of String)(StringComparer.OrdinalIgnoreCase) From {},
+            .BaseWhereCondition = DashboardQueryTemplate.ThisMonth("StartDate") & " OR EndDate = Null"
+        }
+        DynamicDGVModule.InitializeSearch(_searchConfig, dgvJobs, New ComboBox(), New TextBox())
+        dgvJobs.DefaultCellStyle.WrapMode = DataGridViewTriState.True
+        dgvJobs.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells
+        Dim entities As New List(Of String) From {"Job", "Car", "Customer"}
+
+        Dim joins As New List(Of (fromKey As String, toKey As String)) From {
+    ("CarID", "CarID"),
+    ("OwnerID", "CustomerID")
+}
+
+        Dim targetCols As String() = {"CustomerName"}
+
+        Dim rawData = DatabaseManager.GetChainedRow(entities, joins, "JobID", dgvJobs.Rows(0).Cells("JobID").Value.ToString(), targetCols)
+
+        Dim data = rawData.ToDictionary(
+    Function(x) x.column,
+    Function(x) x.value,
+    StringComparer.OrdinalIgnoreCase
+)
+
+        'If data.Count > 0 Then
+        '    txtCustomerName.Text = data("CustomerName")
+        'End If
+        'data("CustomerName")
+
 
         ApplyStatusColors()
         dgvJobs.ClearSelection()

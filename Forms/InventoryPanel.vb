@@ -33,25 +33,6 @@ Public Class InventoryPanel
         DynamicDGVModule.InitializeSearch(_searchConfig, dgvStock, New ComboBox(), New TextBox())
     End Sub
 
-    Private Sub ApplyStatusColors()
-        'For Each row As DataGridViewRow In dgvStock.Rows
-        '    Dim status As String = If(row.Cells("colStatus").Value?.ToString(), "")
-        '    Dim cell = row.Cells("colStatus").Style
-
-        '    If status = "Low Stock" Then
-        '        cell.BackColor = Color.FromArgb(255, 226, 122) ' Kuning
-        '        cell.ForeColor = Color.Black
-        '    ElseIf status = "Sufficient Stock" Then
-        '        cell.BackColor = Color.White
-        '        cell.ForeColor = Color.Black
-        '    ElseIf status = "Out Of Stock" Then
-        '        cell.BackColor = Color.Red
-        '        cell.ForeColor = Color.Black
-        '    End If
-        'Next
-    End Sub
-
-
     ' Navigasi Sidebar
     Private Sub btnDashboard_Click(sender As Object, e As EventArgs) Handles btnDashboard.Click
         PageControl.OpenNewPage(Dashboard)
@@ -70,6 +51,10 @@ Public Class InventoryPanel
     End Sub
     Private Sub btnWorkTracker_Click(sender As Object, e As EventArgs) Handles btnWorkTracker.Click
         PageControl.OpenNewPage(WorkTrackerPanel)
+    End Sub
+
+    Private Sub btnNewItems_Click(sender As Object, e As EventArgs) Handles btnNewItems.Click
+
     End Sub
 End Class
 

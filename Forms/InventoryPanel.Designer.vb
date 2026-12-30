@@ -200,7 +200,7 @@ Partial Class InventoryPanel
         dgvStock.BorderStyle = BorderStyle.None
         dgvStock.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         dgvStock.Columns.AddRange(New DataGridViewColumn() {colItems, colCost, colBalance, colStatus})
-        dgvStock.Location = New Point(359, 113)
+        dgvStock.Location = New Point(242, 90)
         dgvStock.Name = "dgvStock"
         dgvStock.ReadOnly = True
         dgvStock.RowHeadersVisible = False

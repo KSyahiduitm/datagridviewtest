@@ -75,6 +75,9 @@
 		<None Update="TestingData\EmployeeAttendance.csv">
 		  <CopyToOutputDirectory>Always</CopyToOutputDirectory>
 		</None>
+		<None Update="TestingData\EmployeeAuth.csv">
+		  <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
 		<None Update="TestingData\EmployeeCompensation.csv">
 		  <CopyToOutputDirectory>Always</CopyToOutputDirectory>
 		</None>

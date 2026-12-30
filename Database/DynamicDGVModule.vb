@@ -55,7 +55,10 @@ Module DynamicDGVModule
 
         ' Populate search ComboBox
         cbxParameter.Items.Clear()
-        cbxParameter.Items.AddRange(config.SearchableColumns.Select(Function(c) c.Name).ToArray())
+
+        If config.SearchableColumns.Capacity > 0 And cbxParameter.Items.Count > 0 Then
+            cbxParameter.Items.AddRange(config.SearchableColumns.Select(Function(c) c.Name).ToArray())
+        End If
     End Sub
 
     ''' <summary>
