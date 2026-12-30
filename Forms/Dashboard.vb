@@ -40,18 +40,22 @@ Public Class Dashboard
     '    PageControl.OpenNewPage(Dashboard)
     'End Sub
 
-    Private Sub btnJob_Click(sender As Object, e As EventArgs) Handles btnJob.Click
-        PageControl.OpenNewPage(JobPanel)
+    Private Sub btnJob_Click(sender As Object, e As EventArgs)
+        OpenNewPage(JobPanel)
     End Sub
 
-    Private Sub btnStock_Click(sender As Object, e As EventArgs) Handles btnStock.Click
-        PageControl.OpenNewPage(InventoryPanel)
+    Private Sub btnStock_Click(sender As Object, e As EventArgs)
+        OpenNewPage(InventoryPanel)
     End Sub
 
-    Private Sub btnFinance_Click(sender As Object, e As EventArgs) Handles btnFinanceReport.Click
-        PageControl.OpenNewPage(FinanceReportPanel)
+    Private Sub btnFinance_Click(sender As Object, e As EventArgs)
+        OpenNewPage(FinanceReportPanel)
     End Sub
-    Private Sub btnWorkTracker_Click(sender As Object, e As EventArgs) Handles btnWorkTracker.Click
-        PageControl.OpenNewPage(WorkTrackerPanel)
+    Private Sub btnWorkTracker_Click(sender As Object, e As EventArgs)
+        OpenNewPage(WorkTrackerPanel)
+    End Sub
+
+    Private Sub Panel9_Paint(sender As Object, e As PaintEventArgs)
+
     End Sub
 End Class
