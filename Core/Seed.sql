@@ -91,6 +91,10 @@ VALUES
 -------------------------------------------------------------------------------
 -- 3. Seed EmployeeAttendance (Last 6 Months: 2026-06-30 to 2026-12-30, Mon-Fri)
 -------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
+-- 3. Add More EmployeeAttendance (6 Months: 2026-06-30 to 2026-12-30)
+--    Includes Saturday shifts (Mon-Sat) & safely skips existing rows
+-------------------------------------------------------------------------------
 ;WITH DateList AS (
     SELECT CAST('2026-06-30' AS DATE) AS AttendanceDate
     UNION ALL
@@ -101,21 +105,43 @@ VALUES
 WorkDays AS (
     SELECT AttendanceDate
     FROM DateList
-    WHERE ((DATEPART(WEEKDAY, AttendanceDate) + @@DATEFIRST - 1) % 7) NOT IN (0, 6)
+    -- Exclude ONLY Sunday (0 = Sun, 6 = Sat regardless of @@DATEFIRST)
+    WHERE ((DATEPART(WEEKDAY, AttendanceDate) + @@DATEFIRST - 1) % 7) <> 0
+),
+NewAttendance AS (
+    SELECT
+        e.[EmployeeID],
+        w.[AttendanceDate],
+        c.[StartHour],
+        -- Simulate 0, 1, 2, or 3 hours of overtime
+        DATEADD(HOUR, (ABS(CHECKSUM(e.[EmployeeID], w.[AttendanceDate])) % 4), c.[EndHour]) AS [HourEnd],
+        CAST(8.0 + (ABS(CHECKSUM(e.[EmployeeID], w.[AttendanceDate])) % 4) AS DECIMAL(5, 2)) AS [TotalHour],
+        c.[NormalRate],
+        c.[OvertimeRate],
+        CAST((ABS(CHECKSUM(e.[EmployeeID], w.[AttendanceDate])) % 4) AS DECIMAL(5, 2)) AS OTHours
+    FROM [dbo].[Employee] e
+    INNER JOIN [dbo].[EmployeeCompensation] c
+        ON c.[EmployeeID] = e.[EmployeeID]
+    CROSS JOIN WorkDays w
+    WHERE w.[AttendanceDate] >= e.[EmployeeStartDate]
+      AND NOT EXISTS (
+          SELECT 1
+          FROM [dbo].[EmployeeAttendance] a
+          WHERE a.[EmployeeID] = e.[EmployeeID]
+            AND a.[AttendanceDate] = w.[AttendanceDate]
+      )
 )
 INSERT INTO [dbo].[EmployeeAttendance] (
     [EmployeeID], [AttendanceDate], [HourStart], [HourEnd], [TotalHour], [TotalPay]
 )
 SELECT
-    e.[EmployeeID],
-    w.[AttendanceDate],
-    c.[StartHour],
-    DATEADD(HOUR, (ABS(CHECKSUM(e.[EmployeeID], w.[AttendanceDate])) % 3), c.[EndHour]),
-    CAST(8.0 + (ABS(CHECKSUM(e.[EmployeeID], w.[AttendanceDate])) % 3) AS DECIMAL(5, 2)),
-    CAST((8.0 * c.[NormalRate]) + ((ABS(CHECKSUM(e.[EmployeeID], w.[AttendanceDate])) % 3) * c.[OvertimeRate]) AS DECIMAL(10, 2))
-FROM [dbo].[Employee] e
-INNER JOIN [dbo].[EmployeeCompensation] c ON c.[EmployeeID] = e.[EmployeeID]
-CROSS JOIN WorkDays w
+    [EmployeeID],
+    [AttendanceDate],
+    [StartHour],
+    [HourEnd],
+    [TotalHour],
+    CAST((8.0 * [NormalRate]) + (OTHours * [OvertimeRate]) AS DECIMAL(10, 2))
+FROM NewAttendance
 OPTION (MAXRECURSION 366);
 
 -------------------------------------------------------------------------------
