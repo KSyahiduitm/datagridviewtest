@@ -41,12 +41,10 @@ Public Class Dashboard
                 ("JobStatus", "Status")
             },
             .SearchableColumns = New List(Of (Id As String, Name As String)) From {
-                ("JobID", "Job No"),
-                ("StartDate", "StartDate"),
-                ("JobStatus", "Status")
+                ("JobID", "Job No")
             },
             .DateColumns = New HashSet(Of String)(StringComparer.OrdinalIgnoreCase) From {},
-            .BaseWhereCondition = DashboardQueryTemplate.ThisMonth("StartDate") & " AND EndDate = Null"
+            .BaseWhereCondition = DashboardQueryTemplate.ThisMonth("StartDate") & " AND JobStatus = 'Completed'"
         }
         DynamicDGVModule.InitializeSearch(_searchConfig, dgvNewJobs, New System.Windows.Forms.ComboBox(), New System.Windows.Forms.TextBox())
         dgvNewJobs.DefaultCellStyle.WrapMode = DataGridViewTriState.True

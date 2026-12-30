@@ -31,6 +31,8 @@ Public Class InventoryPanel
             .BaseWhereCondition = $"1=1"
         }
         DynamicDGVModule.InitializeSearch(_searchConfig, dgvStock, New ComboBox(), New TextBox())
+
+        dgvStock.ClearSelection()
     End Sub
 
     ' Navigasi Sidebar
@@ -54,7 +56,32 @@ Public Class InventoryPanel
     End Sub
 
     Private Sub btnNewItems_Click(sender As Object, e As EventArgs) Handles btnNewItems.Click
+        Using frm As New NewItemsPanel()
+            If frm.ShowDialog() = DialogResult.OK Then RefreshInventory()
+        End Using
+    End Sub
 
+    Private Sub btnEditItems_Click(sender As Object, e As EventArgs) Handles Button1.Click
+        If dgvStock.SelectedRows.Count = 0 Then
+            MessageBox.Show("Please select an item to edit.", "No Item Selected", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            Return
+        End If
+
+        Dim selectedRow As DataGridViewRow = dgvStock.SelectedRows(0)
+        Dim itemId As String = If(selectedRow.Cells("PartId").Value?.ToString(), String.Empty)
+        If String.IsNullOrWhiteSpace(itemId) Then
+            MessageBox.Show("Could not read the selected item's ID.", "Unable to Edit Item", MessageBoxButtons.OK, MessageBoxIcon.Error)
+            Return
+        End If
+
+        Using frm As New NewItemsPanel With {.IsEditMode = True, .ItemID = itemId}
+            If frm.ShowDialog() = DialogResult.OK Then RefreshInventory()
+        End Using
+    End Sub
+
+    Private Sub RefreshInventory()
+        DynamicDGVModule.InitializeSearch(_searchConfig, dgvStock, New ComboBox(), New TextBox())
+        dgvStock.ClearSelection()
     End Sub
 End Class
 

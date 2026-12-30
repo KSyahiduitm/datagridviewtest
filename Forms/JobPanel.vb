@@ -14,11 +14,6 @@ Public Class JobPanel
 #If DEBUG Then
         DatabaseManager.StartDatabase()
 #End If
-        'searchable columns
-        '("Folio", "Folio"),
-        '("EntryDate", "Date"),
-        '("Particular", "Particular"),
-        '("Amount", "Amount")
         _searchConfig = New SearchConfig With {
             .TableName = "Job",
             .DefaultPlaceholder = txtSearch.PlaceholderText,
@@ -33,28 +28,28 @@ Public Class JobPanel
                 ("JobStatus", "Status")
             },
             .DateColumns = New HashSet(Of String)(StringComparer.OrdinalIgnoreCase) From {},
-            .BaseWhereCondition = DashboardQueryTemplate.ThisMonth("StartDate") & " OR EndDate = Null"
+            .BaseWhereCondition = "1=1"
         }
         DynamicDGVModule.InitializeSearch(_searchConfig, dgvJobs, New ComboBox(), New TextBox())
         dgvJobs.DefaultCellStyle.WrapMode = DataGridViewTriState.True
         dgvJobs.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells
 
-        'ApplyStatusColors()
+        ApplyStatusColors()
         dgvJobs.ClearSelection()
     End Sub
 
     Private Sub ApplyStatusColors()
         For Each row As DataGridViewRow In dgvJobs.Rows
-            Dim status As String = If(row.Cells("colStatus").Value?.ToString(), "")
-            Dim cell = row.Cells("colStatus").Style
+            Dim status As String = If(row.Cells("JobStatus").Value?.ToString(), "")
+            Dim cell = row.Cells("JobStatus").Style
 
-            If status = "In Progress" Then
+            If status = "In-Progress" Then
                 cell.BackColor = Color.FromArgb(255, 226, 122) ' Yellow
                 cell.ForeColor = Color.Black
             ElseIf status = "Waiting For The Part" Then
                 cell.BackColor = Color.FromArgb(217, 217, 217) ' Light Gray
                 cell.ForeColor = Color.Black
-            ElseIf status = "Done" Then
+            ElseIf status = "Completed" Then
                 cell.BackColor = Color.White
                 cell.ForeColor = Color.Black
             ElseIf status = "Late" Then

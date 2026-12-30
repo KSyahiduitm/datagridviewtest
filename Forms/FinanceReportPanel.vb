@@ -61,7 +61,7 @@ Public Class FinanceReportPanel
 
         DynamicDGVModule.InitializeSearch(_sc, dgvLatestJobs, New ComboBox(), New TextBox())
 
-        Dim sum As Integer = 1
+        dgvLatestJobs.ClearSelection()
     End Sub
 
     Private Sub LoadSalesChart()
